@@ -1,21 +1,77 @@
 {
  "news": {
-  "fetchedAt": "2026-11-30T09:43:55.752Z",
+  "fetchedAt": "2026-11-30T21:50:10.460Z",
   "since": "2026-11-30T13:30+08:00",
   "stock": [
    {
-    "title": "數發部、智慧局與鴻海台達電齊聚！德勤攜手台灣商標協會12/15剖析AI智財管理新局",
-    "source": "北美智權",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PZjk0LWZYTnRCbGRkN3M0YUsxY0V2S2JZMGQ5cHRQdGlDQTBKRlJDN3JyeHh0Uk5FTUJZX0c5WkxTTm85dUdibg?oc=5",
-    "time": "2026-11-30T06:00:55.000Z",
+    "title": "2317 鴻海 - 馬斯克合成AI 巨獸SpaceX 合併特斯拉快了鴻海、緯創等利多- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HUE5xd1F4azlLRkwtZTN3dHBZZjB3SFpFM3dvdmpTVVVZcTl1NFBhMVNLeWRDMlA0UnBaV1VRa2RHT2c0LW1jaFcxc0E5RWZxY2pyMlp3aWw?oc=5",
+    "time": "2026-11-30T19:06:42.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "2317 鴻海 - 悲慘的11月終於過了！ 認賠18.2萬，哭哭😭😭！ - 股市爆料同學會",
+    "title": "集團股發威鴻海、國巨權證火- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwLUV4ckNWaDhYWlFGd0RyUE5WVTN0SS1NWnBaNGZyQWZwVUtlcDZQVDZzd2s0VnBNdWx2ZDNwM3M4MzcwMWNTeDJtSG1MTDMzdlFDVkJJMVNZVnpNUDNj?oc=5",
+    "time": "2026-11-30T19:00:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "鴻海加碼越南伺服器產能- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ObTdfbThmQ2RGZ25EbnBFRm1NT19kLThQSURZbTRnamlBd0s4QUNMOVl4TWRyV3pNemRlMVE4THNiNkNwQzhad0xyTzBxeEg5Z21adEhyMGxZR1h0OEFv?oc=5",
+    "time": "2026-11-30T19:00:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "鴻海遭新興勒索集團WhiteArmor點名，索討1,500萬美元比特幣",
+    "source": "BigGo 財經",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RZjY0OWNWcTVMc3BuRGtQSE9zODVTMk9NWFhYX1E0QmZQNThxT3FySzR0cjNwdU1adTQzRDYwRnI1NzRkQkloQXhtWHhmX2h0T3V0SE5sLXAtOW83X21sajl6bDR0UjRGMlM5aTBPbjZTeHN2Y1RLS3pn?oc=5",
+    "time": "2026-11-30T18:55:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海擴大越南布局 擬斥25.7億元取得北寧土地使用權",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xWmZtdThEbEpENzJ0Z2xmOENNbUZYeUNnSVZGcEhOVURFcmR0MEZPZlBJOWdReGR2Y2phcE5DbjF1NU5KNEdFdTdESVlQZUE?oc=5",
+    "time": "2026-11-30T14:19:07.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "鴻海子公司取得越南北寧市寧坊光州二工業區土地使用權資產，上限7800萬美元",
+    "source": "台視全球資訊網",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWZTcHVRakZvNk81b1ppMHIyT0VoREN2Q1J6dTNSSTQwQm15U0huWnFMZUtNOVI2bm9kV25vVGw3S2VCbjU4czFfSWxzYmFhajlrZDE1dkd3VHBIQW0zU24wVWREQXVNOV9XZXN5RWJnNExoZTc3elZmOUM1S3oxWkJtLXZ1WFZNdmRVX24wYnROUQ?oc=5",
+    "time": "2026-11-30T13:05:15.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海擴大越南布局 砸25.68億元取得土地使用權",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IYVZsenFCSEZqcGdDdXphOF9hQjdBRG0tWTM0MC1mZTRyRzRXejhJbVNIU1BESHpWRTRkWjA1eEZGY2ZBa3N6R3AtdVZqRG9RaVE2ckV4bk4xcF9mTTZJ0gFkQVVfeXFMUDRIMTFkT1FOMGxfaDVqcjk1S1JSa2gtS2VHZGREMGxPaGNGS1hzdGZlS2pxT1d6Z2xNOU5leGpLZGxlY3R6TndDLU5vSHAwRGRLQWlEU3JfX3NndzJFRUpsVU5PZg?oc=5",
+    "time": "2026-11-30T10:19:05.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "2317 鴻海 - 投信-614 緯創-82 廣達-1,408 - 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tRFZWc2xvNXd3Q3kzOXFPdVFZcmdacF83VlE0Zkh4bmRuRjg5TWo2aTVyQkpfRGg1U3FWeVdES2pIZmNnQ2szaVNFOGRCVjNtcEdXVXVQTUk?oc=5",
-    "time": "2026-11-30T05:47:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9icnlnSmxfNjctLTlma1BYVGFhTzhLYng2aWdQZXlTbUlBOGNvLXdBQmQzRkRYcmw0QnB1dTNHYm1Ja0FYa1J0anY5cEZxbVYtWVNuVmpBQnM?oc=5",
+    "time": "2026-11-30T06:51:44.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "【北美智權報】數發部、智慧局與鴻海台達電齊聚！德勤攜手台灣商標協會12/15剖析AI智財管理新局| 2026 年 11 月 30 日",
+    "source": "北美智權",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PZjk0LWZYTnRCbGRkN3M0YUsxY0V2S2JZMGQ5cHRQdGlDQTBKRlJDN3JyeHh0Uk5FTUJZX0c5WkxTTm85dUdibg?oc=5",
+    "time": "2026-11-30T06:00:55.000Z",
     "tags": [],
     "trusted": false
    },
@@ -28,7 +84,36 @@
     "trusted": false
    }
   ],
-  "market": []
+  "market": [
+   {
+    "title": "當「別與聯準會作對」遇上罕見買進信號 美股會怎麼走？",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPeGg4Q3cyc2tCc0s0OFZzbzJocEh3Vmhjcm45dmxTRS1oTlhpTTF3Z1VBNnZrX3pydFZoaXR4Zkt3Q0lQaWkya1BlMk9rbDV5OXdHcFd0S0lKclRtZlBHQjVPOVc3cVg2SVhKMHNYT2VXbzNQc3IxUlpEVEVTMjloSmVNSGVEcll1cm9hUmRQeVdrTk81b3dmNXZEZ3BiSXozQl9IcnFJYzBBdUZWa3lIb0JhVGE4Z09ZOXY2b1JfWGR6ZkRQUFdGZmtEVWd2NmhqWjJ4cDhxUkNFc1MzbmNxelJLNnB0ODdibDhhcTdYeEh0OUQyZjE4ekJuQzV5UVVwcUM2OFI4UkdCMzc1NjdaR1lTQl9NZUNmaUtjdURBRUJ0X0tvMDFwY3RCb29lbEI0ZDlqM0xRak5TTkV5bGdzVGZWMHpwVlFFbGNyMXNkRVUtUXhoWnlXYktaMVJQV0RHbmtTV0NoOA?oc=5",
+    "time": "2026-11-30T11:10:03.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "九合一選舉後，台股狂漲 1,811 點創史上第 4 大漲點！台積電漲百元、外資終結連 10 賣",
+    "source": "果仁家",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00STRoMUZCRm9aRmp6R01zNThqRzExYTg1SENTUDR6eW5COWlRVmtHTFF0M1lpSTdHQmRhQWJlaGdkZE9KdGpKNkVyODIyN3JTbkdF?oc=5",
+    "time": "2026-11-30T09:55:21.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "AI題材熱度降溫、美國關稅與通膨添變數，美股短線震盪加劇",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQRUtrODhLbTdTbUxLWGlHU254YndVYnlCZXR2b0lWSlBidi1lRzVvLU9xb2hFTFFKVG1KQlhQRmhRWWFiYXdpZWZxUTFTZ040cGt2S0RnZjNiUHlocDlrc0lMTjF1ZENWOFhGcHFSWDlRbTJuZm8tR2lveXFKOV9rRnVkMEpsUTJNVG5ESGQ4TUVmWmRwUWhvN05qNDdnTklWUDE3WXdJeEhPZFhlYnFqeC1kMmxRS2s5alNwcHk2aWdOZ1lVN0RzMVZpalpmaTMtVmxfOHFTSXpWWEh4RGZLUG51bEN5Z0NZaEtLelRacnFLelkwNEZOLVYtQm5heWUyQ19KTVRkWjBxMldsYmFsNEhSbG14aDVraUk3RC1MempUZ1EyS3VXUW1HdEEyOGh0MHJmOXZ3dDIwMkJTa2xFU0xiV2t3WWJmd0hYa1JIeEJXOVI3bEdUMHUxMElsUUxwUWNLd3VyVHRjQWt2bDR1RUt0VGtGR2lMUlFsQkpQV0E?oc=5",
+    "time": "2026-11-30T09:32:06.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   }
+  ]
  },
  "meta": {
   "code": "2317",
@@ -37,17 +122,11 @@
   "basedOn": "2026-11-30",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-11-30T09:43:55.752Z",
+  "fetchedAt": "2026-11-30T21:50:10.460Z",
   "newsSince": "2026-11-30T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-11-27）早於台股最後收盤日 2026-11-30"
-  ],
-  "warnings": [
-   "證交所尚未公布 2026-11-30 借券賣出餘額",
-   "證交所尚未公布 2026-11-30 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-11-27）早於台股最後收盤日 2026-11-30。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4721,8 +4800,21 @@
    "dealerHedge": -134
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-11-30",
+  "marginPrev": 47492,
+  "marginToday": 46969,
+  "shortPrev": 583,
+  "shortToday": 635
+ },
+ "lending": {
+  "date": "2026-11-30",
+  "prev": 105979,
+  "today": 99073,
+  "change": -6906,
+  "sold": 10,
+  "returned": 6916
+ },
  "revenue": {
   "month": "2026-10",
   "revenue": 1305319612,
@@ -4737,12 +4829,12 @@
  "market": {
   "institutional": {
    "date": "2026-11-30",
-   "foreign": 342.9,
-   "trust": 116,
+   "foreign": 342.5,
+   "trust": 124.4,
    "dealer": 69.9,
    "dealerSelf": 4.3,
    "dealerHedge": 65.7,
-   "total": 528.8
+   "total": 536.8
   },
   "txf": {
    "date": "2026-11-30",
@@ -4757,9 +4849,9 @@
    "night": {
     "session": "2026-11-30",
     "contract": "臺指期126",
-    "close": 41111,
+    "close": 41130,
     "ref": 41250,
-    "changePct": -0.34
+    "changePct": -0.29
    }
   },
   "foreignFuturesOI": {
@@ -4785,9 +4877,9 @@
       "dealerSelf": 44,
       "dealerHedge": 125454
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -14532,
+     "marginBalance": 396280,
+     "lendingChange": -3408
     },
     {
      "code": "00632R",
@@ -4805,9 +4897,9 @@
       "dealerSelf": -22073,
       "dealerHedge": 31455
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -4698,
+     "marginBalance": 226516,
+     "lendingChange": -400
     }
    ]
   },
@@ -4927,49 +5019,49 @@
    {
     "date": "2026-11-30",
     "foreign": 342.9,
-    "usdtwd": 32.917
+    "usdtwd": null
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-11-27",
-   "close": 9186.71,
-   "prevClose": 8774.86,
-   "changePct": 4.69,
+   "date": "2026-11-30",
+   "close": 9438.71,
+   "prevClose": 9186.71,
+   "changePct": 2.74,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-11-27",
-   "close": 24129.5,
-   "prevClose": 23585.8,
-   "changePct": 2.31,
+   "date": "2026-11-30",
+   "close": 24479.21,
+   "prevClose": 24129.5,
+   "changePct": 1.45,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-11-27",
-   "close": 7297.49,
-   "prevClose": 7182.78,
-   "changePct": 1.6,
+   "date": "2026-11-30",
+   "close": 7344.73,
+   "prevClose": 7297.49,
+   "changePct": 0.65,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-11-27",
-   "close": 50774.94,
-   "prevClose": 50182.95,
-   "changePct": 1.18,
+   "date": "2026-11-30",
+   "close": 50823.73,
+   "prevClose": 50774.94,
+   "changePct": 0.1,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-11-27",
-   "close": 23.81,
-   "prevClose": 26.8,
-   "changePct": -11.16,
+   "date": "2026-11-30",
+   "close": 21.96,
+   "prevClose": 23.81,
+   "changePct": -7.77,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -4991,16 +5083,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-11-30",
-   "close": 32.92,
+   "close": 32.84,
    "prevClose": 32.92,
-   "changePct": 0,
+   "changePct": -0.23,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.927,
-    "to": 32.919,
+    "to": 32.842,
     "fromTime": "2026-11-30 14:00",
-    "toTime": "2026-11-30 17:43",
-    "changePct": -0.02
+    "toTime": "2026-12-01 05:49",
+    "changePct": -0.26
    }
   },
   "taiex": {
@@ -5057,15 +5149,15 @@
    "source": "證交所 T86，2026-11-30"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-11-30 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 46,969 張（-1.1%），融券餘額 635 張",
+   "source": "證交所 MI_MARGN，2026-11-30"
   },
   "txf": {
    "signal": "偏空",
    "strength": "弱",
-   "data": "臺指期126夜盤 41111（-0.34%，相對日盤收盤 41250）",
+   "data": "臺指期126夜盤 41130（-0.29%，相對日盤收盤 41250）",
    "source": "期交所即時行情，夜盤 2026-11-30"
   },
   "futures_oi": {
@@ -5075,9 +5167,9 @@
    "source": "期交所 OpenAPI，2026-11-27"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-11-30 晚間的美股收盤（最新為 2026-11-27，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +2.74%、那指 +1.45%、標普 +0.65%（2026-11-30 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5093,10 +5185,10 @@
    "source": "公開資訊觀測站 月營收，2026-10"
   },
   "fx": {
-   "signal": "中性",
-   "strength": null,
-   "data": "台股收盤後新台幣升值 0.02%（美元兌台幣 32.927 → 32.919）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-11-30 14:00～2026-11-30 17:43"
+   "signal": "偏多",
+   "strength": "弱",
+   "data": "台股收盤後新台幣升值 0.26%（美元兌台幣 32.927 → 32.842）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-11-30 14:00～2026-12-01 05:49"
   }
  }
 }
