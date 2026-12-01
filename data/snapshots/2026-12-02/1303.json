@@ -1,71 +1,103 @@
 {
  "news": {
-  "fetchedAt": "2026-12-01T09:44:21.077Z",
+  "fetchedAt": "2026-12-01T21:47:11.224Z",
   "since": "2026-12-01T13:30+08:00",
   "stock": [
    {
-    "title": "三大法人買賣超 – 外資買超(3653)健策、(3008)大立光，投信買超(3665)貿聯-KY、(2330)台積電，法人合計賣超461.03億元",
-    "source": "永豐金證券",
-    "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPM3NPYkQ4c0Iyd09yekFaeVdrQTBDNUt1OFBIZ1Eya0puLWdwSEdpajZaaGZoaG9HVjRlQy1qcnNGdW9ZZ3VTenNQU1hxaFhQQktsaFZWd1Bwem9TTGJPbG0xQ1pYbWJmcGVadTlMQ2FNM2pZYnZpeDZxeXA4UUJ5MFFnTGZpQTVNcDRjQVhoVF9WLVhDRUE0YVhFaVd0c1pCeTloNy0yVmdiLWdmTUpfNWVkYWpWTkhzN2wtVkJUMnlhemhKSkYtdk5hVDVtT0pZcTBQeWZWM3V3dkR3X3NmV1RMUi1jYkllWmJ0SXZ2Uk1lWlFaV08wNFg5Q1dRR0xvNW5nUjJWQkt4elQ3NFk1TVlRcFVfcXBiZXRCeHpfRVV6OFQ0cUhzZkFMRVZPMV9qUEF1b1ZuRjVQYk5uV2UwZjBueHg2Z0E1N3hCdFhTcDhacUFGVE9MdFlUWTA1cDl1dlpWSzJFRHh3dkUxcm9oZlMxRG4wMW81X2xGMzhpY2p3VmQ3dGxNaHR5dHBjMDRfMWxOZVMta001ZERlblhCVTFEVjc2MEdRdDlVdXhQWTB0bGJ1VHlrLVNmdTJfUDRlZlJFWU0yN2R6WlRfZ2IwNDk4U2F3U2lxcXFPNVVIUlBFLXlHQ0lIazBvREswQ0pPZTZnN0JGNVdVWkZfNzkxVzZoTjhOYmd3aV9pd3ZqQTFDcEo1TlBDUUFFdUFVY1djbC1XOE5VODBuRHpTUWFpUFVnLWpIbTJTYk5DdUc2Tms3djh1djQ1NmRDUW0tWnZ6dGpqNVFFNA?oc=5",
-    "time": "2026-12-01T08:41:52.000Z",
+    "title": "熱門股》外資大買 南亞科站穩月線",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tc2w0Zy1oZTJRUldlVmt6Y1NUNmJxbThqcUZma1FKM25BNlc0aGlXdklXSEg4dnFtT2t2QnJRMU9SaFBYVTV1dXRpQjBTZkpDel9LcHR0SUU?oc=5",
+    "time": "2026-12-01T21:30:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "三大法人買賣超– 外資買超(2408)南亞科、(3008)大立光，投信買超(2330)台積電、(2383)台光電，法人合計賣超1140.07億元(1106)｜豐雲學堂2026 年 11 月",
-    "source": "永豐金證券",
-    "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPMDhRVVBBMWNxSzJPRy1uNUhob2Iyb2RZMHlXbGRpWUFJaFR5VnExSTFCZUhsSmc0NlZhR3RBQmNsbEJjQ213dXdaUVhLa1JPTE13cjhqempDYjNCSzBWeFhHT3BzNmg0SVhZTFpfSFN0QVRfamdhdEUxNjA0ejUtRXB6bUZtVEpOQ0dnMzZzRUhrN0VlZk5rcXRCZ3FfUzJZcndja0I0TWs5bVJYZ1ZjZ1kyUGUxQ3h2U1hLWFpRcVVzUTlSRHIzVFhHd1dWbHUtWi1YWWVGTGFycE9mcS13Y0x2LXVseDM4cUhUWThkR3ZnNnhGOU90QkxkY0otZ0F4VThmaFFIdTRxWFcxT0Q0Znh0bFdoUkRmWXFweEh0Mk5uX2FJWHNXWlpycGxIYzJ0N3RGWmt4VUhkdlk5RVMwQTZqUV9SR0hKdzZrdnNKa1JFNEUxeFFZeEJTMDlZeFdrRW9vU1pIbmR3LTliRHcyaGxSTm5OaDYxQ0hyRHRKNS1mWU1NaXl2R1VNX0h6dEJKTEhVTGVoc0x2eU5zNHJORnNJSW1tS01Rcm1hbVlNXzlNTWl2WUtjVGRCa0w4bEsyUTE4aUJtcXJLYWRCdHBVN2hDSTJVcEhkUnE1ZVV6QWFsSTNjUXQyQ3dSOTZrQ3FrbjJyNkNTOW1iMGRqejlGS3B2dEUtcl9ZN0lGeUdFT2VYRWtOTmRwUkItNWhERWVhQk5QMXBJcWZ3RE81Um9Fbm9ZTEpybXNUSFJzdV9UTzNMQW9hemxITVpHZkFBZGhaN2FkUEVOTnVuMWFYS1pXVTNBUW9qSDlhX2pfbg?oc=5",
-    "time": "2026-12-01T08:19:14.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "TWA00 加權指數- 11月慘跌近3成！南亞科、華邦電真的反轉了？ - 股市爆料同學會",
-    "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VVUtxZVYtSTZWSEQ2WjR4eWY5WURhMmVmV0RZQnh5VG9aUGcxeHpycXpsUzlYQXRWeHpNYzZMZDF6Sk56YjRBN3lmOEVOaU5PYzZQNXZWeC0?oc=5",
-    "time": "2026-12-01T07:42:49.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "記憶體回溫續揚！DRAM雙雄領漲「南亞科噴9%」、旺宏也漲半根「這通路商」成盤面唯一漲停個股",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQdUtYRk1PODBWSzhRenNvQW4yNXlPQUFjeUdiTlNaRHB0dE1ZbC1kZ3BRYjYzZjhtZ05NNzZZYkZFb2Q5QU9NMFNCYjRzUGJNSXlFM2VLV0lHNF9ROTlBYzFveWJPTjFEWmlPaEdnc1RuTzIzUHJtUy1lM1paVFQ5d2lDdUt3OVFUaTkwOFBVTEhuaHZUTEVHUFFHVmhGYkRNZGgwTHFRSGhYTDVwalV2ZWRYRF9PVUpHR1Q1R3htajRsM3E0RzlXNjBhT1l2ZFlGQVhPME85OVVmaG11ei1NV0h6bThvUlpvcEh6Y3FtcjdfWDR5MzVsMFdQWjhoQ0d0TG9zd21IVGlpR0VYV2xFMk9KZFhGNWIwcFV0VGh2cTRmU1g0ZUpiWE40LWtPa2wxSXVDcTBCZGRXRGFHNkctMTNicDFVZUVHbVVfSHJfdUl4NkdpbE5DMl91RlBxZHNsbW0wcmIwVllhbFQ1M01sWU9UMUQyV1VtMzBuRDZ1YVVxLURGeFJUZUdEajZuV0RBdzJV?oc=5",
-    "time": "2026-12-01T07:34:26.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "長榮航空台北直飛德里開航 搶台廠商務、南亞轉機市場商機",
-    "source": "DIGITIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jZEJmSHBDeXBLYU1LRy0xc0QtRzUyUGZ0anQ4RkplMnJPTFlSTnFBRlVfMllhYjU4UU42emRobk9XQUc3U09zSnJrN2ZpOF92QVlweENzclBoVEN4ekxxbzlfeG43OEFqbGNn?oc=5",
-    "time": "2026-12-01T07:24:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "2408 南亞科- 互相互惠缺觀看率感恩- 股市爆料同學會",
-    "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zVy1URlJHLThUbEE2MU1kZzlCSEJnOEJVeGJ0T1J1S2tERElhM1VWaGZsT1FDWXlVNE5OUEFiMHNWLXR3UTF2Q2VOOEgxQU1fV3R1eXBvVzI?oc=5",
-    "time": "2026-12-01T07:09:52.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "南亞(1303) 個股概覽 | 個股 - 股市",
-    "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yelBjeGNXN0VNamlxcExWaWVCWWV2Mkg1VklGT0dsWkNVWG5YUVRwWlNRbDhPNjdwX0k2bGtVOE9WLUoyQkxETEdoQkhZQmRVQ2FJ?oc=5",
-    "time": "2026-12-01T06:07:39.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "《價值型投資 最新產業研究報告》南亞科 (2408-TW) 記憶體報價分化，產品升級與新廠接力",
-    "source": "鉅亨網",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJd1hQSzNTdGsxcjVUOE1SWnAyd2VzY1RFNTJabmw3TG9YdkZNZEstYlBMLTNObURCaUoxY3hyNVoxRVlVMEZhT0hHSQ?oc=5",
-    "time": "2026-12-01T05:56:45.000Z",
+    "title": "長榮航直飛印度人氣旺 乘勝追擊開闢南亞新戰場 | 產業熱點 | 產業",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DTzVnbmx4Qm1oSmlwT2RZQ01XZHJpNW5ySEFya05JbHoySEFoWUxtZ0hmMkN1c2xJUlVsa1NNa0lGdTd5RW15amswOTRPXzEyOWtyZXRhemcyQQ?oc=5",
+    "time": "2026-12-01T19:24:20.000Z",
     "tags": [],
     "trusted": true
+   },
+   {
+    "title": "集邦：本季 DRAM 合約價看增 南亞科、華邦、力積電等市占同步向上",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpU2Z3ZHF1QllRc1lpdm10M210Mk1NS3dSZmNEb1F6Z2xHM2h6UEJCN2NhcGFkaUhSXzRJSjB0NVlWRUdoTENPeEVhNjMxYWp1eWdEZEFLZGtwUdIBX0FVX3lxTE1xVDBySVdnTHFNVmJuQnkxRVlId2ZoOE1fdEVUUXhXSmpRcm90NGpuc0p3WnMwX0cteHlzYUhGdHo1enMxWm0xYUg1MnAwNlhsNXFfTkdSN1lOZGlCRzE0?oc=5",
+    "time": "2026-12-01T19:22:01.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "最牛一輪／南亞報喜 群益65拉砲",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52R0s5Ym5DTlhseVIyUEt3ZlNmeTBLYVp5bGJ3LXVsWmh4TGFGdXJHaWg5M3dPUnZWU3ZzSTduMTNkS1h4T3B3RFdxMEZ0ZHlR0gFWQVVfeXFMTl9QOFVvdmdmWjR5Mi1PcXlIaXA2Y3FvcVFVWGd3VmJzaV95RENVNl9wOEJqN3pQZjNJa0hkbUFka25jMTJfcWdfNEJUREp6VzVuMkcycFE?oc=5",
+    "time": "2026-12-01T18:20:29.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "2408 南亞科 - 2026/12/01 ➡️ 南亞科籌碼【謹供參考｜部分資訊未... - 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPdXNwZnprLVp2ZTI4bG9KYnEwRVhRRldlMTlHcnZVVUZkZ0Q0WkktSXhuZUVWX3NneEVDaXQwMlNSU3NVOXVDU2UzWVBsWHdXTGczdks3dU8?oc=5",
+    "time": "2026-12-01T14:42:45.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "南亞科取得屏東縣屏東市大溪段土地使用權資產，合計約6.5億元",
+    "source": "台視全球資訊網",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObmFfQkdjLTR3bWs2VU01VEIwdWxQYnR4c01qQkE5QTZiX1k4Q3AybThoOTMtVFY0dFVJVlZUakZJSUZmVmVaN09Nc3BDNjkxMWNnci00amw0RHhWZzlxZzJnS3FTYkNxUkxVTWJNdnNqWEdqd1lZZENBbVBrRGVxcEZNTFdzdmphVk0xODJOZ3k4QQ?oc=5",
+    "time": "2026-12-01T12:19:03.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "記憶體行情還在燒！「這2檔」被外資狂掃逾2.6萬張 連4買南亞科再加碼1.3萬張、投入49.4億元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNRkF5YkFvWmFqZXhZY1RDdVp1NjdqcXQ2R0VfNkd3dFN3V3hKOWxvM0xzeWt3UmlfRHpJbzZiR0NxcWszdVBBN2d2VUwwakhEQ0t5RWNIN2s1WUJMMnFwNHE3R1l3bkRXVEZCTnZwdUp0RUU5NE8tM3I4NGI5anhVVlduMGRBYno4U0w3Zkk3OGFoUzRQZDNlRmpFaEdiaVc5QUJOQ0VJZjE2dnlxTERUTDRYT2lvY0FXeU1VYlJvLUE4S0xHZWNLU3UxSkNGbG9JaVdjUTl2VkJQT0VzQ0phVEJ2T3dUN2I5eGtINmNJTndTR084Q1AzdzdvTlhQb0Zab1F5aFdLYkJyRnB0LTlsbWFTLWl0U253TGoxTTM1Z1lBSm1wemFDQVMyZE95REwyX0VWWHdKLXBiR0doLTdoLTF5QW5aTmkySmtfbGFOWmJYN1NXemRGMU96ZVVvcDNRQ0pQeVZreG12dDhwT2lkVGJuV3ZsekIyOV82MWswQzBvSnNlQmV6ckxBNldGQmxUWEFMVkxTY19uemhMVVFv?oc=5",
+    "time": "2026-12-01T12:00:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台塑化一年砸8.03億元向南亞買設備 97%預算全押配電盤",
+    "source": "BigGo 財經",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qVUh3WmpmczR3bkxuSXg0MnM2RlBqNTZicjVFV3I1aDVwLTVzc3FCcFh6bVdfbEpBNHltaWVndmhxdzZfakxaU2Fzbjg0bWxMQ1VsZW9yQnpWUFBwaW5rUkpFQmxoRGhuTkVhTEhOLVhFSzViMlBNUVJ3?oc=5",
+    "time": "2026-12-01T11:55:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "12／1台股雷達｜大盤續上攻南亞科、華通、永光強勢漲停原因曝- 證券",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UamxkR055bENXS0YzYnhhWnU3MUNYVlplT2JfUEFnUE1XQms1cG1ITm5UZWtpSXBUUnpPdnVKaS1XaU5fLUNFdk5nUjdndXl6ZUlQVlJPOURaeGpBZ3Bj?oc=5",
+    "time": "2026-12-01T11:42:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "台塑化：因應業務需求斥資8.03億元 向南亞採購電力生產設備",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WU0M3ajRUNjZMbVVwQ1k1MFBMZE1lU0hDa3VCaEZCcHNqTy1mdjV5ZTdrNURNcUhoaW1DZ2hxRUtGaW1CZEc3MWFvV1I2UEk?oc=5",
+    "time": "2026-12-01T11:34:07.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "今日漲停股｜大盤報復性強彈1960點，面板、記憶體與傳產龍頭強勢領軍，群創、南亞、華邦電連袂亮燈 1109",
+    "source": "永豐金證券",
+    "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxOTmJjVC1UQXQweXd0Q1pQSm54RS02QXloMVd6Y3pYRldvUEdhcjVVamhEcmV0MHEzNkJOS3c5OVZYamM5YXRFbVFUVVVKUEZkNTRFYWpPUkNXR2tsSkpldmZXSThOTWtFZWRoa3NwY0RfR0VHRlNPZjNXc0VBWXdzVnZ1NnlTSUp4dS10RG5BYlNnOUtSRVNzMzRLR0JLODVHT2g5Vk9KcjVweHg2QjIwZ05wX1JpYkdoUlZ0OXRjajdnOFp0ODBDbHRCdFNfOWVnYkZ6T0N3aUZ3UXRrWE1RMEhUQ1dNNDhmUzJGVnV1dGJDNGw3a19UTmkyQ0FTZEZtOFJ5bmRaZGhlaExXNWkzZUFQWDlESlNMMjN4bThOMFR2TE1tbVlZR3ZYcURxYmZWdGx1WTI1SG1qT3pZaVpBWkhYZUVLeW5iZUtEOWR2aXdpbTlKNUdWdHNNZEx6eTk0cmlMUWdNYjdEZFNfMjZZMHZhS2FlTTlvM1Q0cDlXLWVwejhHYlBOQmxTbk1scVR2N2JaN3Nic1p5RmRGUVkzRUNjV3pOM0xrYmNnOTZSS19NUWlScGVLNFI5cVVadzNpUnMzQ3BpMmJsbmd3OWNXdkRGOGpoa1RpbzBvN0lhS2xfbTh6ejhJS0d1YnI4cVVKU005V1NTZl80bFFKaURMdVl2V1VpVGV4LUlVdk92bk1KOUNaZWo1dFFnM2o3ZXBLSV9iMHpzU052ZlBNbkZJek91OF8tOFZnX3BPM2ZsTnBoTkhnN05RV1pHY3Q0b09veURHeFZmcVBpRzF3RFE?oc=5",
+    "time": "2026-12-01T11:28:10.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "長榮航空新航線直達印度德里 打造桃園往返南亞新選擇",
+    "source": "墨新聞-MORE News",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wV2ozWjNuY0M1Y1FGVFNMdHVkYktwS0pUYTJwTl9LSHJEbTJHT08ycDBINnF2MFVNQ3JiRHkyLXM1QQ?oc=5",
+    "time": "2026-12-01T10:31:38.000Z",
+    "tags": [],
+    "trusted": false
    }
   ],
   "market": []
@@ -77,17 +109,11 @@
   "basedOn": "2026-12-01",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-01T09:44:21.077Z",
+  "fetchedAt": "2026-12-01T21:47:11.224Z",
   "newsSince": "2026-12-01T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-11-30）早於台股最後收盤日 2026-12-01"
-  ],
-  "warnings": [
-   "證交所尚未公布 2026-12-01 借券賣出餘額",
-   "證交所尚未公布 2026-12-01 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-11-30）早於台股最後收盤日 2026-12-01。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4771,14 +4797,27 @@
   {
    "date": "2026-12-01",
    "foreign": -2043,
-   "trust": 2146,
+   "trust": 2123,
    "dealer": -538,
    "dealerSelf": -527,
    "dealerHedge": -11
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-01",
+  "marginPrev": 37309,
+  "marginToday": 38774,
+  "shortPrev": 1569,
+  "shortToday": 1323
+ },
+ "lending": {
+  "date": "2026-12-01",
+  "prev": 197911,
+  "today": 198908,
+  "change": 997,
+  "sold": 997,
+  "returned": 0
+ },
  "revenue": {
   "month": "2026-10",
   "revenue": 34942477,
@@ -4793,12 +4832,12 @@
  "market": {
   "institutional": {
    "date": "2026-12-01",
-   "foreign": 17,
-   "trust": 238.3,
+   "foreign": 17.6,
+   "trust": 245.8,
    "dealer": 2,
    "dealerSelf": -11.3,
    "dealerHedge": 13.3,
-   "total": 257.3
+   "total": 265.4
   },
   "txf": {
    "date": "2026-12-01",
@@ -4813,9 +4852,9 @@
    "night": {
     "session": "2026-12-01",
     "contract": "臺指期126",
-    "close": 41542,
+    "close": 42279,
     "ref": 41536,
-    "changePct": 0.01
+    "changePct": 1.79
    }
   },
   "foreignFuturesOI": {
@@ -4841,9 +4880,9 @@
       "dealerSelf": 2,
       "dealerHedge": 90814
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -16757,
+     "marginBalance": 379523,
+     "lendingChange": 0
     },
     {
      "code": "00632R",
@@ -4861,9 +4900,9 @@
       "dealerSelf": -15515,
       "dealerHedge": -17809
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -4011,
+     "marginBalance": 222505,
+     "lendingChange": -1000
     }
    ]
   },
@@ -4983,49 +5022,49 @@
    {
     "date": "2026-12-01",
     "foreign": 17,
-    "usdtwd": 32.903
+    "usdtwd": 32.931
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-11-30",
-   "close": 9438.71,
-   "prevClose": 9186.71,
-   "changePct": 2.74,
+   "date": "2026-12-01",
+   "close": 9883.19,
+   "prevClose": 9438.71,
+   "changePct": 4.71,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-11-30",
-   "close": 24479.21,
-   "prevClose": 24129.5,
-   "changePct": 1.45,
+   "date": "2026-12-01",
+   "close": 24800.05,
+   "prevClose": 24479.21,
+   "changePct": 1.31,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-11-30",
-   "close": 7344.73,
-   "prevClose": 7297.49,
-   "changePct": 0.65,
+   "date": "2026-12-01",
+   "close": 7404.2,
+   "prevClose": 7344.73,
+   "changePct": 0.81,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-11-30",
-   "close": 50823.73,
-   "prevClose": 50774.94,
-   "changePct": 0.1,
+   "date": "2026-12-01",
+   "close": 50935.33,
+   "prevClose": 50823.73,
+   "changePct": 0.22,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-11-30",
-   "close": 21.96,
-   "prevClose": 23.81,
-   "changePct": -7.77,
+   "date": "2026-12-01",
+   "close": 19.26,
+   "prevClose": 21.96,
+   "changePct": -12.3,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5047,16 +5086,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-01",
-   "close": 32.9,
+   "close": 32.93,
    "prevClose": 32.99,
-   "changePct": -0.25,
+   "changePct": -0.17,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.847,
-    "to": 32.898,
+    "to": 32.931,
     "fromTime": "2026-12-01 14:00",
-    "toTime": "2026-12-01 17:43",
-    "changePct": 0.16
+    "toTime": "2026-12-02 05:46",
+    "changePct": 0.26
    }
   },
   "taiex": {
@@ -5103,7 +5142,7 @@
   "trust": {
    "signal": "偏多",
    "strength": "中",
-   "data": "2026-12-01 投信買超 2,146 張（占成交量 1.8%），連 3 日同向；近 5 日合計買超 16,125 張",
+   "data": "2026-12-01 投信買超 2,123 張（占成交量 1.8%），連 3 日同向；近 5 日合計買超 16,102 張",
    "source": "證交所 T86，2026-12-01"
   },
   "dealer": {
@@ -5113,15 +5152,15 @@
    "source": "證交所 T86，2026-12-01"
   },
   "margin": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "證交所尚未公布 2026-12-01 融資融券資料",
-   "source": "證交所 MI_MARGN"
-  },
-  "txf": {
    "signal": "中性",
    "strength": null,
-   "data": "臺指期126夜盤 41542（+0.01%，相對日盤收盤 41536）",
+   "data": "融資餘額 38,774 張（+3.93%），融券餘額 1,323 張",
+   "source": "證交所 MI_MARGN，2026-12-01"
+  },
+  "txf": {
+   "signal": "偏多",
+   "strength": "強",
+   "data": "臺指期126夜盤 42279（+1.79%，相對日盤收盤 41536）",
    "source": "期交所即時行情，夜盤 2026-12-01"
   },
   "futures_oi": {
@@ -5131,9 +5170,9 @@
    "source": "期交所 OpenAPI，2026-11-30"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-01 晚間的美股收盤（最新為 2026-11-30，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +4.71%、那指 +1.31%、標普 +0.81%（2026-12-01 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5149,10 +5188,10 @@
    "source": "公開資訊觀測站 月營收，2026-10"
   },
   "fx": {
-   "signal": "中性",
-   "strength": null,
-   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 32.847 → 32.898）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-01 14:00～2026-12-01 17:43"
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "台股收盤後新台幣貶值 0.26%（美元兌台幣 32.847 → 32.931）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-01 14:00～2026-12-02 05:46"
   }
  }
 }

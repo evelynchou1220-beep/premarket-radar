@@ -1,29 +1,53 @@
 {
  "news": {
-  "fetchedAt": "2026-12-01T09:44:12.549Z",
+  "fetchedAt": "2026-12-01T21:47:01.610Z",
   "since": "2026-12-01T13:30+08:00",
   "stock": [
+   {
+    "title": "台達電(2308) 個股概覽 | 個股 - 股市",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYSC1FOXZmSnVKcWVpck5EYjRvcjRCWjE0eDVtaUQ1cFpvRmEyb2VGNlZvdEwtUXg1OUM0aVNrNmFlWkF1eWwtMmtTM2x0OEVvUFVn?oc=5",
+    "time": "2026-12-01T19:23:48.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」",
     "source": "今周刊",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3Z4VDZRNDZQalVsM1FUUDNTV0RReTRBcjlaRVJZaXZnRnk2U05WcWhvQXBUdHMwRnI2cFVfYlpCMFJsWkpXUDlKb0ZVY3FKcGZmeEdlM1lyTkp5aThVeDVwZ05fdGoyVVN0VkJMUU1HaU14WmlDS2x4alNUcDlWbw?oc=5",
-    "time": "2026-12-01T09:27:28.000Z",
+    "time": "2026-12-01T18:46:02.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "徐韶慧代表拜會台灣知名企業台達電墨西哥營運公司，由該司區域經理Alberto Sosa親自接待",
-    "source": "ROC-Taiwan.org",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NeTlMcmNSTXB5WXRzbXBxSW56cV9CbHoxRTdnTE0tMzMwUC0yQ2xIS2hwcXpqbC1NTzRDSWY1R1d5bDQ1OWMwTkR4WXQ5cXZmOGl5OXhYUHJGS0J0?oc=5",
-    "time": "2026-12-01T07:17:13.000Z",
+    "title": "台達電、上銀 權證認購熱",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuOTI4VWlDd2t2VkpCTFJJQXlqM3VwZlJjUjV5QXh5VUUtUlRQMGJyNXhjTERjcWhXY0p0RkZzUVp5d2NFdlVTLTJfREFfa0hK0gFWQVVfeXFMUDlBeG5oZWNtb254ekZWN2t3bUdHWDJkZlBDQ1RIbkdXeDVuZ2Nfb09vNm13ekhoTE9NOF9ycnNjN043UmFmTUdnWTF6N0Z3d0MwWlFhdGc?oc=5",
+    "time": "2026-12-01T18:20:29.000Z",
     "tags": [],
-    "trusted": false
+    "trusted": true
    },
    {
-    "title": "2308 台達電- 今天1170又接回來!! - 股市爆料同學會",
+    "title": "台達電 本公司代子公司Delta International Holding LimitedB.V.公告決議召集115年股東常會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQSHFrVDJaZE9zOVBRblRMUkJvdlpWOVc1LVpld3RTcHB1VExuM1BVcWk5b2VKQU1HWlZUZTlnakxUb1ZCSk5WZ0V5Tkt3TDZzSW1CaTFIQVE?oc=5",
-    "time": "2026-12-01T06:28:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ea3BLWXdyeS1IRjZxcG5peFd0cmstdFpET29ZWTZrUmtHYlprbFhPU1Vld09KTFhsUnBIRGk3S2VpSVFPZlg5NDZaVGVJeTlVMWNtaXIyT0c?oc=5",
+    "time": "2026-12-01T10:17:43.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台達電 本公司代子公司Delta International Holding LimitedB.V.公告115年股東常會重要決議事項",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR2ZWYThIaDMxem4yZ0hPbHl3ZXp5S3k2T1pUOHFValNSdVBfaVV2cFAxQklUb2xfYnV6WFhEVndhYUxvZ1h1TnliNWUyQVpNelhpOGNrMXE?oc=5",
+    "time": "2026-12-01T10:17:40.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "《自營商賣超29-23》台達電(20)、美國科(19)、美元指(19)",
+    "source": "富聯網",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnZfVjQ3RERhQTRoSmhuOUUxMnJaYl90T0JMcnBsb3V4VDI4cm1BMFBRdUxLU0NXelZ4c1BlS2Z6dnFXXzc5TXBHaW5POHhlemoteF9FZkkyU29ySjc5ZFNxdjM4YTk3OENrYVZsMGlvekJEQnJNTHF2WDNkZzF4RlcyUmp3aXJH?oc=5",
+    "time": "2026-12-01T08:30:00.000Z",
     "tags": [],
     "trusted": false
    },
@@ -32,14 +56,6 @@
     "source": "卡優新聞網",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CYk1aQUc5eW5sX0lHa3lXWS0zVEFmTVRyblRydG9PS1BUWllKd2hvc2ZjSU01czZ3V2gzNHhIN3NYOG5tRnFtcXNjbVlTclJ0Yy15elMwdFZnWmFL?oc=5",
     "time": "2026-12-01T06:00:19.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台股續揚420點！盤中42K曇花一現 台積電收平、聯發科漲4%再回4000大關",
-    "source": "FTNN新聞",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LTDVpM0xFd2xRTEd4cVJNWFIxU1RjMEJqQWo0LVN1aUlJTTJtSEJXOXNwd3RWeUFjM2lXdklPVUdoN19GejB6dTRMMA?oc=5",
-    "time": "2026-12-01T05:55:00.000Z",
     "tags": [],
     "trusted": false
    }
@@ -53,17 +69,11 @@
   "basedOn": "2026-12-01",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-01T09:44:12.549Z",
+  "fetchedAt": "2026-12-01T21:47:01.610Z",
   "newsSince": "2026-12-01T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-11-30）早於台股最後收盤日 2026-12-01"
-  ],
-  "warnings": [
-   "證交所尚未公布 2026-12-01 借券賣出餘額",
-   "證交所尚未公布 2026-12-01 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-11-30）早於台股最後收盤日 2026-12-01。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4747,14 +4757,27 @@
   {
    "date": "2026-12-01",
    "foreign": -25,
-   "trust": -430,
+   "trust": -421,
    "dealer": -20,
    "dealerSelf": -11,
    "dealerHedge": -9
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-01",
+  "marginPrev": 9634,
+  "marginToday": 9494,
+  "shortPrev": 55,
+  "shortToday": 105
+ },
+ "lending": {
+  "date": "2026-12-01",
+  "prev": 11540,
+  "today": 11424,
+  "change": -116,
+  "sold": 186,
+  "returned": 302
+ },
  "revenue": {
   "month": "2026-10",
   "revenue": 74666163,
@@ -4769,12 +4792,12 @@
  "market": {
   "institutional": {
    "date": "2026-12-01",
-   "foreign": 17,
-   "trust": 238.3,
+   "foreign": 17.6,
+   "trust": 245.8,
    "dealer": 2,
    "dealerSelf": -11.3,
    "dealerHedge": 13.3,
-   "total": 257.3
+   "total": 265.4
   },
   "txf": {
    "date": "2026-12-01",
@@ -4789,9 +4812,9 @@
    "night": {
     "session": "2026-12-01",
     "contract": "臺指期126",
-    "close": 41542,
+    "close": 42279,
     "ref": 41536,
-    "changePct": 0.01
+    "changePct": 1.79
    }
   },
   "foreignFuturesOI": {
@@ -4817,9 +4840,9 @@
       "dealerSelf": 2,
       "dealerHedge": 90814
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -16757,
+     "marginBalance": 379523,
+     "lendingChange": 0
     },
     {
      "code": "00632R",
@@ -4837,9 +4860,9 @@
       "dealerSelf": -15515,
       "dealerHedge": -17809
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -4011,
+     "marginBalance": 222505,
+     "lendingChange": -1000
     }
    ]
   },
@@ -4959,49 +4982,49 @@
    {
     "date": "2026-12-01",
     "foreign": 17,
-    "usdtwd": 32.903
+    "usdtwd": 32.931
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-11-30",
-   "close": 9438.71,
-   "prevClose": 9186.71,
-   "changePct": 2.74,
+   "date": "2026-12-01",
+   "close": 9883.19,
+   "prevClose": 9438.71,
+   "changePct": 4.71,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-11-30",
-   "close": 24479.21,
-   "prevClose": 24129.5,
-   "changePct": 1.45,
+   "date": "2026-12-01",
+   "close": 24800.05,
+   "prevClose": 24479.21,
+   "changePct": 1.31,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-11-30",
-   "close": 7344.73,
-   "prevClose": 7297.49,
-   "changePct": 0.65,
+   "date": "2026-12-01",
+   "close": 7404.2,
+   "prevClose": 7344.73,
+   "changePct": 0.81,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-11-30",
-   "close": 50823.73,
-   "prevClose": 50774.94,
-   "changePct": 0.1,
+   "date": "2026-12-01",
+   "close": 50935.33,
+   "prevClose": 50823.73,
+   "changePct": 0.22,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-11-30",
-   "close": 21.96,
-   "prevClose": 23.81,
-   "changePct": -7.77,
+   "date": "2026-12-01",
+   "close": 19.26,
+   "prevClose": 21.96,
+   "changePct": -12.3,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5023,16 +5046,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-01",
-   "close": 32.9,
+   "close": 32.93,
    "prevClose": 32.99,
-   "changePct": -0.25,
+   "changePct": -0.17,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.847,
-    "to": 32.898,
+    "to": 32.931,
     "fromTime": "2026-12-01 14:00",
-    "toTime": "2026-12-01 17:43",
-    "changePct": 0.16
+    "toTime": "2026-12-02 05:46",
+    "changePct": 0.26
    }
   },
   "taiex": {
@@ -5079,7 +5102,7 @@
   "trust": {
    "signal": "偏空",
    "strength": "弱",
-   "data": "2026-12-01 投信賣超 430 張（占成交量 2.3%）；近 5 日合計買超 2,709 張",
+   "data": "2026-12-01 投信賣超 421 張（占成交量 2.3%）；近 5 日合計買超 2,718 張",
    "source": "證交所 T86，2026-12-01"
   },
   "dealer": {
@@ -5089,15 +5112,15 @@
    "source": "證交所 T86，2026-12-01"
   },
   "margin": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "證交所尚未公布 2026-12-01 融資融券資料",
-   "source": "證交所 MI_MARGN"
-  },
-  "txf": {
    "signal": "中性",
    "strength": null,
-   "data": "臺指期126夜盤 41542（+0.01%，相對日盤收盤 41536）",
+   "data": "融資餘額 9,494 張（-1.45%），融券餘額 105 張",
+   "source": "證交所 MI_MARGN，2026-12-01"
+  },
+  "txf": {
+   "signal": "偏多",
+   "strength": "強",
+   "data": "臺指期126夜盤 42279（+1.79%，相對日盤收盤 41536）",
    "source": "期交所即時行情，夜盤 2026-12-01"
   },
   "futures_oi": {
@@ -5107,9 +5130,9 @@
    "source": "期交所 OpenAPI，2026-11-30"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-01 晚間的美股收盤（最新為 2026-11-30，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +4.71%、那指 +1.31%、標普 +0.81%（2026-12-01 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5125,10 +5148,10 @@
    "source": "公開資訊觀測站 月營收，2026-10"
   },
   "fx": {
-   "signal": "中性",
-   "strength": null,
-   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 32.847 → 32.898）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-01 14:00～2026-12-01 17:43"
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "台股收盤後新台幣貶值 0.26%（美元兌台幣 32.847 → 32.931）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-01 14:00～2026-12-02 05:46"
   }
  }
 }

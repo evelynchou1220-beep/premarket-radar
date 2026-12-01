@@ -1,47 +1,103 @@
 {
  "news": {
-  "fetchedAt": "2026-12-01T09:44:08.380Z",
+  "fetchedAt": "2026-12-01T21:46:56.951Z",
   "since": "2026-12-01T13:30+08:00",
   "stock": [
    {
-    "title": "「00919妹妹」00946換股！「12進12出」砍鴻海、廣達 增群聯、元太",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNOU82aFMyU215NmdUSzhxeVM4MEpNbkt1XzJ6Wmtwb0dxWkNXVTl4Y2dlREV0UXJ5Uy1WTlVKbHprelpUdXh3bEFVelVFc3BCbk5ZSl9MMW5UVTh4LWJCWDNDSDRaNnA2RW9lemV4bGJMcVFrSzl0QzhRczhfQ2QxVVE1NXBCUEhQWDdPM1ZKc1RfNzVzNFRpblEyazJyR0hRSW5uZmZyYlpZU1JJX29YbElmQnBjMnpieVgxazRDdlVERk1aQ0NZNzlpRGE5OUhDdzJuRFVHTko0N0xlR3ZKQjlTMzJZS0dfOGRaRldueGtlakhMa0JIYlBoaF9qVDVnMW9odC1nSVhmUExiMXlNWXVldklyLW5uUk12N3VGTjZjTUVwX0k4TjdpLXhSYXZ3dEM0RHJXZXFSNzRUcUdvY2NmWHV1UUZkeVhUYkIzeWExYVNaVG9uTzJqRDVDX3M2b2wyU2hKTEluQzhiOFVsVDdrUkN4MzRSQVQ0ZDViZURacjQ?oc=5",
-    "time": "2026-12-01T09:28:50.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "2317 鴻海 - 不妙，漲4天了！還沒賺到錢- 股市爆料同學會",
+    "title": "2317 鴻海 - 輝達布局AI 工廠力推貨櫃式運算系統DSX POD 獨家釋單鴻海- 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5UTg5VFNBa1dyeWxUV0ZZWHoyVDAtMGJHUW5jTFEzRlY2LW1SdTZ5Vjc1eEJ4TVpDY05YTi1JbnRSa0J6cl8yT2piSFppVUdsN3c0VEZ6YkE?oc=5",
-    "time": "2026-12-01T08:19:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaLWViaFZXN2Q0akgwXzhRQWNTTkhEeFpoZHltTFQ2REp2ZnpOb1ZKU29La0Q4dlBNZ3pvSU5lYWJOUjEyeGQzMDFtRTFqU2JzOVE5cU5zTHU?oc=5",
+    "time": "2026-12-01T20:16:07.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "鴻海EV事業面臨考驗 關潤表態不放棄進軍日本乘用車",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQMFhhbEQ2eEUyeEEtMUNCZUk3bkphdTV6STBCSVJJVHVqdVo5NTB5M0FyT1lRVDFCa2QxNnVhRFNlX2tQME9JaWZ3bVJ4emR2TlRNWExpdXZmaERERDJEbjgzd01TcFpxWnVZcWk2OEVGLW9UQ045X3lxNVh3QUpyVDE1X3V1YnZiVXM2MHlsZU5iTHFVbWFpN0RhcEJITlFSTV93N2hFMkx2UG9LdDZpUFJVMHQ1em5IcWFjRFQ0ekZ5aVFhOHJ4RjRfWUJJXzBOVmo1MTVsS1ZXOGpBZmlseW1mVC1yMVM5Z1RTZm40MzhlcktsZjFzOWM5ZERMdXVGdktKVjJnY0NQcnhYMlg4cFN0T0V0OE5rU0dNSjRldTRYSkNmTFJBSzA3ckpObDgzSUcxaE56S1Bqa2tjdWN0ZG1zX3U0empiUS1pMDZxOWZhN0duZFVIM29PMkFOUzJSb2Z0UlJrOA?oc=5",
-    "time": "2026-12-01T08:06:05.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "2317 鴻海 - 投信+87 緯創+3,246 廣達+1,991 - 股市爆料同學會",
+    "title": "2317 鴻海 - AI 明年上太空！輝達、SpaceX 重磅合作台鏈跟著起飛- 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14VnA4YTYxdGZCY2pmYkNic0RaN2c5bGdvNGVHNFBNOXMyZk93ZkU4Q1hCWmd5SHhaQ290Z2xOWGNqSWtlY0JMcG8wbkFWMTJCeVhXanFlRkI?oc=5",
-    "time": "2026-12-01T06:52:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bXcydWhMV0pISE9Udl90eTI5aEtSMl9FWjZCQ2ZPUTYySEY2b3cyOFF2bXdkampLVGV1NWxzdDN2U1E5ZzR3ZG00enVqNVZhUUNYS3dQbHo?oc=5",
+    "time": "2026-12-01T20:16:02.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "2317 鴻海 - 牛市持續- 股市爆料同學會",
-    "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pM25UV3F5SlBHQTI5UnVZYVRrQURPUkczM0VuVUNxeGhxSE84bndkSmFQRVR0N3hQNzl0R3J5M3VkM3VsV2FoaUJsZjlCWFFFdUk4c2RJQ3c?oc=5",
-    "time": "2026-12-01T05:55:18.000Z",
+    "title": "輝達布局 AI 工廠 力推貨櫃式運算系統 DSX POD 獨家釋單鴻海 | 產業熱點 | 產業",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVnp3Zk1femt4NFdQbWpramlZeDF1WUE5R1lIT0NBWXFlMEpwOWdBMkpjbWhDb1JOTXdVV05aYnJqSmo4YVZhTlBuRzQ4dlFmQzBvUEQyeG5SZw?oc=5",
+    "time": "2026-12-01T19:58:17.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "鴻海兩大優勢 獨家奪下輝達模組化 AI 工廠貨櫃大單",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xakwySW9NUERPdFpBNXBRT2NWUkp5aEk0NEZtMzNMdUJOYTJZUU1zNVd4OFZfUnpIUTI2c0s5blY5MXFsWkpOSWp1S20wUi1pWVl0elRIQTdrUdIBX0FVX3lxTE9icFNpSGt1cEN4Y2NCeDM5dkdNdTFlXzRrMWhPYkFqbjNXd042S1J3SVFuSWFoVW9OMHA4czZEOFdrV0NRVDFZV3hzSE4tNlAzd0JWT2xBNWYwNFY4MDZJ?oc=5",
+    "time": "2026-12-01T19:56:37.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "輝達AI模組工廠鴻海搶頭香- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZamdodEU1NHlzTU9Ec09Lalh2aVhxZ25lZXVSbllyaUJibGtEZ2phSWl5SXpWT0hKRVpEVEEzbHBzRWI3YW9mdVF6RW04akZRNks4ZUxCREtpRUtpYWdZ?oc=5",
+    "time": "2026-12-01T19:00:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "輝達擴大美國AI製造！鴻海率先生產DSX POD，模組化AI工廠拚2027年初推出",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQUnF2cXF0V0R5OHRsZWVJbFNTTUNLaGZuQ1p4cFpQLTg3amdjdUdSX1J6Z0dMV1NFVDJuVUYtUnhRRjBDZFc2TEFDYU5HY21yRENlTGJJd2JZZzJxTGN3NVU1RnNRaVpDb3VVNnZERlo3eENzMmJpWUdrend4Q0k5OWFhT0ZBWm45NldCQ0I5R1RHTkJTd0o1OHI1MjVvMG9uMEVmNVBMTW9RcVZkaUVEV1RXelBJQmVrR01QX2lIUWFVTWdvQUZxaUJfRDIxdGFJOHF2MV9jS3VHVWNxV0NtMmp2a2ZFbEFaVnBGa1FwWlphd3RBS0FBRFZQNzUzNUFYblJmeDhLOVhQYzhnbzBlVjdpNGVLV0tpaWNqSmhJNEp5MEFLWTh2Z1JwcEpZemk2Tzd4X0R5UTZkdWJSeV9PWWJMVDdQX0pDNS1haVotV1hIczlyNWxpTnJZSmhLdTRZQ3R4OHhrWkRadVllRmFxWFVMaXNlTm5KRXJSbjlwUi0wcF95ek1UeXN3?oc=5",
+    "time": "2026-12-01T16:53:01.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "關於鴻海電動車, 我滿意外還有人期待?",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qNFVrWVV5bmYzWGhybnRkSFc0UWhiYmIzSXpOajd4S0ZqMm5yYmJBYk56RlNPMF82ZHJDOUJ3bDhYenBmVU91WWpQME1KWGF0US1pQ2w5ZEM?oc=5",
+    "time": "2026-12-01T16:15:14.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "2317 鴻海 - 鴻海越南北寧買地48公頃！「上限7800萬美元」法人看AI伺服器- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42cG9uY0RQejRnSVJwSW4yVjNpWmxybjFsQ2pIN3IwQ2szZmJ6eFVYME13SXpnRU51bXZXSzI2X3hob3V2SUNNa0ZMQ2xOd3RWcjNULV9KcG4?oc=5",
+    "time": "2026-12-01T15:00:14.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "2330 台積電 - 輝達美國製造衝16兆！ 點名台積電、鴻海、緯創3台廠- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12UnNmdEI1OXhXNThIMDFxNGJUd1IyXzFlSzN5bGR3ZWlkVHktUHlSQnhJYjJWZ0JEcHR0YVVBdDNlYzV6WmRwNzVLeXpWdEJSSXdaMy1ibFY?oc=5",
+    "time": "2026-12-01T14:50:15.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海將在休斯頓率先生產輝達AI機房模組2027年初推出、現場最快14天部署",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4UHROX2FPb2IwZUNGMVAzamFXYlljbkpZRTNIODhKRVdmYWIwX1JxYUx4ZVllVVJkb2NfMDRiMGJ5dkdFVUtIeXdnRUtwTkE?oc=5",
+    "time": "2026-12-01T14:30:25.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "輝達美國製造衝16兆！　點名台積電、鴻海、緯創3台廠",
+    "source": "ETtoday財經雲",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Jd016VU5CWERLLVhtSnViRDNTQTNxbGNBWUZKZ1lVd3VmcGVRVThOMFFIT2dQRG5LRHA3cmQ5WFE3aTNJQ2NrQlB0bUR0RnAzNnfSAVBBVV95cUxPYWJuVjlLd2VPZHZVQWdlRUxxT0h4a0V6cjZON3E1UFZWMVRNVDJmdzJoZ2tkdmY5QUJoaU05SGFpTmE5WHYxNUlENmFoX19Obw?oc=5",
+    "time": "2026-12-01T13:25:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "NVIDIA宣布 與夥伴美光、台積電、鴻海、緯創等擴大美國製造規模",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yYjFXelhELVlVYmpSVGZFLUE0eXprN1llc19MQXFkYkhiWDJ5N2xSbjRCeEo1WDdxZHZEQkVWY1UyMTF6TG40MUFWM0RNekI00gFWQVVfeXFMUEFhSWZfU0R6OWttYkFBSlBqcHg0MWVlUGZyNXdvMDZleWg4S01FYmdVbV9TeXNBdHktSjZNd25waW8zYnQ0Q1ZxMDJHRHZFa3dnMFhvNVE?oc=5",
+    "time": "2026-12-01T12:54:48.000Z",
+    "tags": [],
+    "trusted": true
    }
   ],
   "market": []
@@ -53,17 +109,11 @@
   "basedOn": "2026-12-01",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-01T09:44:08.380Z",
+  "fetchedAt": "2026-12-01T21:46:56.951Z",
   "newsSince": "2026-12-01T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-11-30）早於台股最後收盤日 2026-12-01"
-  ],
-  "warnings": [
-   "證交所尚未公布 2026-12-01 借券賣出餘額",
-   "證交所尚未公布 2026-12-01 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-11-30）早於台股最後收盤日 2026-12-01。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4745,8 +4795,21 @@
    "dealerHedge": -226
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-01",
+  "marginPrev": 46969,
+  "marginToday": 46726,
+  "shortPrev": 635,
+  "shortToday": 578
+ },
+ "lending": {
+  "date": "2026-12-01",
+  "prev": 99073,
+  "today": 98882,
+  "change": -191,
+  "sold": 5,
+  "returned": 196
+ },
  "revenue": {
   "month": "2026-10",
   "revenue": 1305319612,
@@ -4761,12 +4824,12 @@
  "market": {
   "institutional": {
    "date": "2026-12-01",
-   "foreign": 17,
-   "trust": 238.3,
+   "foreign": 17.6,
+   "trust": 245.8,
    "dealer": 2,
    "dealerSelf": -11.3,
    "dealerHedge": 13.3,
-   "total": 257.3
+   "total": 265.4
   },
   "txf": {
    "date": "2026-12-01",
@@ -4781,9 +4844,9 @@
    "night": {
     "session": "2026-12-01",
     "contract": "臺指期126",
-    "close": 41542,
+    "close": 42279,
     "ref": 41536,
-    "changePct": 0.01
+    "changePct": 1.79
    }
   },
   "foreignFuturesOI": {
@@ -4809,9 +4872,9 @@
       "dealerSelf": 2,
       "dealerHedge": 90814
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -16757,
+     "marginBalance": 379523,
+     "lendingChange": 0
     },
     {
      "code": "00632R",
@@ -4829,9 +4892,9 @@
       "dealerSelf": -15515,
       "dealerHedge": -17809
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -4011,
+     "marginBalance": 222505,
+     "lendingChange": -1000
     }
    ]
   },
@@ -4951,49 +5014,49 @@
    {
     "date": "2026-12-01",
     "foreign": 17,
-    "usdtwd": 32.903
+    "usdtwd": 32.931
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-11-30",
-   "close": 9438.71,
-   "prevClose": 9186.71,
-   "changePct": 2.74,
+   "date": "2026-12-01",
+   "close": 9883.19,
+   "prevClose": 9438.71,
+   "changePct": 4.71,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-11-30",
-   "close": 24479.21,
-   "prevClose": 24129.5,
-   "changePct": 1.45,
+   "date": "2026-12-01",
+   "close": 24800.05,
+   "prevClose": 24479.21,
+   "changePct": 1.31,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-11-30",
-   "close": 7344.73,
-   "prevClose": 7297.49,
-   "changePct": 0.65,
+   "date": "2026-12-01",
+   "close": 7404.2,
+   "prevClose": 7344.73,
+   "changePct": 0.81,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-11-30",
-   "close": 50823.73,
-   "prevClose": 50774.94,
-   "changePct": 0.1,
+   "date": "2026-12-01",
+   "close": 50935.33,
+   "prevClose": 50823.73,
+   "changePct": 0.22,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-11-30",
-   "close": 21.96,
-   "prevClose": 23.81,
-   "changePct": -7.77,
+   "date": "2026-12-01",
+   "close": 19.26,
+   "prevClose": 21.96,
+   "changePct": -12.3,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5015,16 +5078,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-01",
-   "close": 32.9,
+   "close": 32.93,
    "prevClose": 32.99,
-   "changePct": -0.25,
+   "changePct": -0.17,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.847,
-    "to": 32.898,
+    "to": 32.931,
     "fromTime": "2026-12-01 14:00",
-    "toTime": "2026-12-01 17:43",
-    "changePct": 0.16
+    "toTime": "2026-12-02 05:46",
+    "changePct": 0.26
    }
   },
   "taiex": {
@@ -5081,15 +5144,15 @@
    "source": "證交所 T86，2026-12-01"
   },
   "margin": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "證交所尚未公布 2026-12-01 融資融券資料",
-   "source": "證交所 MI_MARGN"
-  },
-  "txf": {
    "signal": "中性",
    "strength": null,
-   "data": "臺指期126夜盤 41542（+0.01%，相對日盤收盤 41536）",
+   "data": "融資餘額 46,726 張（-0.52%），融券餘額 578 張",
+   "source": "證交所 MI_MARGN，2026-12-01"
+  },
+  "txf": {
+   "signal": "偏多",
+   "strength": "強",
+   "data": "臺指期126夜盤 42279（+1.79%，相對日盤收盤 41536）",
    "source": "期交所即時行情，夜盤 2026-12-01"
   },
   "futures_oi": {
@@ -5099,9 +5162,9 @@
    "source": "期交所 OpenAPI，2026-11-30"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-01 晚間的美股收盤（最新為 2026-11-30，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +4.71%、那指 +1.31%、標普 +0.81%（2026-12-01 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5117,10 +5180,10 @@
    "source": "公開資訊觀測站 月營收，2026-10"
   },
   "fx": {
-   "signal": "中性",
-   "strength": null,
-   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 32.847 → 32.898）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-01 14:00～2026-12-01 17:43"
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "台股收盤後新台幣貶值 0.26%（美元兌台幣 32.847 → 32.931）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-01 14:00～2026-12-02 05:46"
   }
  }
 }
