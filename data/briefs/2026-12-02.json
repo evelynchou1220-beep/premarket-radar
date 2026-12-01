@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "createdAt": "2026-12-02T07:40+08:00",
+  "items": [
+    {
+      "title": "台積電擴大美國 AI 布局",
+      "point": "先進製程與美國產能擴張，對台積電中長期營運偏正面，短線影響有限",
+      "impact": "偏多",
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlcEFPa3lXUkE5cVhqMTZyWjE5Zm5yeExTOEE5YXA1SEFSY3liaW4tRUd4LU5KUnd2N0xhMFRtc083RTkwdEppQ0kyZ1BZZ2h2QzZMY3JMdEZCeUJ1WXlF?oc=5"
+    },
+    {
+      "title": "傳蘋果搶下台積電 A14 首單，2028 年料重返最大客戶",
+      "point": "屬傳聞，只作為先進製程需求背景，不單獨決定方向",
+      "impact": "中性",
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15R2RFbk50VFNhd3BVbmxqS2NRN0RxUXVXREZvWlhaaDhOZ19PNGNuNEJ5dnV0UWU5S0JnNHI5LWhENlFPVzBTRFhXemtwZHlaVE0ySWdYSE5ydFF1dXRr0gFkQVVfeXFMUGZQdVlpUFNsbFVoQmY3TnY4YzByaVlHMFRadjZkVndOSzVOTC16NGxqeHRkaFlBMGhkUW9xSHRleHoyZ2JpUjBsTjNXQ0ZRbGhQZEdPb1dpT3o4ekdWRDd5eTVmbw?oc=5"
+    },
+    {
+      "title": "國安基金第 10 次護盤 11/9 起進場，尚未退場",
+      "point": "搜尋至今早未見退場公告，視為下檔支撐，對權值股弱偏多",
+      "impact": "偏多",
+      "source": "中央社",
+      "url": "https://cna.com.tw/news/afe/202611095002.aspx"
+    },
+    {
+      "title": "中共 20 機艦船台海周邊活動，國軍監控應處",
+      "point": "屬日常水準，12/1 收盤後無新的軍演事件",
+      "impact": "中性",
+      "source": "中央社",
+      "url": "https://cna.com.tw/news/aipl/202611060046.aspx"
+    }
+  ]
+}
