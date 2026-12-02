@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "createdAt": "2026-12-03T07:45+08:00",
+  "items": [
+    {
+      "title": "美股收盤：AI 股賣壓重，費半下挫 2.59%、台積電 ADR 跌逾 2%",
+      "point": "費半 -2.59%、ADR -2.04%，電子權值股開盤承壓；夜盤 +0.67% 部分抵銷",
+      "impact": "偏空",
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sVE9zMEtVaWNiM04tUEM3UGRZSHFiNUxIaDVKRkJnVkVUT0s4SmRiejd3dVdVVmFSNlQwNDhrdEJadU1zWWxjUzlDREhZN2d2R1JyQ2cyRXI?oc=5"
+    },
+    {
+      "title": "輝達重摔 3.91% 至 150.31 美元，美股四大指數跌多漲少",
+      "point": "AI 供應鏈情緒轉弱，鴻海、台達電、日月光等 AI 相關股開盤易受牽動",
+      "impact": "偏空",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOZnVfRmpzMTNWby1ENFdoS0RaOEdnOEJoQ2UweDdlcG1qZWxSZmUzTTYxZkllTEJjUDEwY09GTURXWGhheWo5azE3SlpocXJiSWdZMk1OQ0hUN1FENTBCT2JJMjVHTEV0ZVQ2ckxHQmRndUpzT21EWnFrNUxjOGpjb2x5RDBrRXJONUFZRUsxY1U4TjgwZ0xhNmdxeUhCaEItRVV6Tk5uNmY1OG1ESHhUTnRoNk9mOEZHR2tEVnl1SnhsbmhFTWNpMU85ZVVHU0g1Q3gzaWJXTUV2dFFZS1owUi1RckxtNldSYXJ4RnhmU3lpclBoak5OUEVidjBGbDZRNUV0R3Z1YUM0QUEyUHpSUnFYVDNMNDJYQ19MM2VWdU5WZll5ZWsyTmNDQnpuRjcyZEEzczRtNEtHMlpkb3FSaDJlR295N21nZmxSS294REg5dVJIcXBCMTdJMEt3X01zSUlncU9YZ1N4d2RCV2prbXphT1E2ekN4cG4wZk1EWGVwQUhPWlhmaTlYbG44c3lxdU5meWtOYkFCZDg?oc=5"
+    },
+    {
+      "title": "國安基金第 10 次進場，搜尋至今早未見退場公告",
+      "point": "護盤中視為下檔支撐，對權值股弱偏多，已反映在昨日收盤",
+      "impact": "偏多",
+      "source": "中央社",
+      "url": "https://cna.com.tw/news/afe/202611095002.aspx"
+    },
+    {
+      "title": "台指期夜盤反彈，本週關注美國非農數據與聯準會動向",
+      "point": "本週尚無新的利率決策，12/2 收盤後未見新關稅或兩岸事件",
+      "impact": "中性",
+      "source": "中天新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvRmtwZC1MQkFnOC1FRTd2a2dBVE1HT3BZQ3BXT0tfN3BZVXVMbC1JUjgtRnB4elpsTmRkS3o1YWw4S25OUVYwUFQybFBjMjBVTzVB?oc=5"
+    }
+  ]
+}
