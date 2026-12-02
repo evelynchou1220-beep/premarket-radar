@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "createdAt": "2026-12-02T18:00+08:00",
+  "headline": "聯發科重挫 5.65%，加權收 41,252（−0.69%）",
+  "points": [
+    "加權指數收 41,252.01（−0.69%），台指期日盤收 41,159（−0.91%）",
+    "三大法人合計賣超 10.6 億元：投信買超 49 億，自營商自行買賣賣超 32.1 億，外資僅賣超 2.7 億",
+    "六檔中聯發科收 3,925（−5.65%）、南亞 254（−4.87%）、台達電 1,125（−3.43%）跌幅最大；台積電收 2,310（+1.32%），外資買超 6,172 張",
+    "聯發科外資賣超 1,120 張、南亞外資賣超 4,507 張；台達電投信賣超 2,220 張",
+    "外資台指期淨部位 −110,584 口（12/1）；正2 −1.41%、外資買超 25,684 張，反1 +1.13%、外資賣超 12,099 張"
+  ],
+  "watch": [
+    "今晚費半與美股收盤，是否延續今天電子股分歧",
+    "台積電能否守住 MA60 2,366.83 之下的反彈，與 2,310 收盤價的關係",
+    "聯發科 3,925 與 MA20 3,792.75 的距離"
+  ],
+  "news": [
+    { "title": "國安基金5千億不夠用？ 立委喊擴編至2兆 楊金龍回應了", "source": "東森電視", "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CeFJhc2ViU1R6aDNSYzJQbUl0aHNSUHhGazJ1Rkgwc29JYlhycllTd2R6ZHJHYk9zMU9sRENJRno4Qjl2RC1KMDNQT2cxalE0Y01WZFBoTzNXQQ?oc=5" },
+    { "title": "影音／股神巴菲特辭世 央行總裁楊金龍緬懷「他非常了不起」", "source": "TVBS新聞", "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTb3daYjdXdkREWGdHYkluTkJjeGp5bkFOY0VuVGdmclNCN1BManMwbnhVU2NXekFEWExsV3RRdnBOaGZ1VDhZLVdsMTdMZw?oc=5" }
+  ]
+}
