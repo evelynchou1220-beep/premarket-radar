@@ -1,108 +1,169 @@
 {
  "news": {
-  "fetchedAt": "2026-12-03T10:08:41.563Z",
+  "fetchedAt": "2026-12-03T21:10:36.646Z",
   "since": "2026-12-03T13:30+08:00",
   "stock": [
    {
-    "title": "AI股撐盤3日台股收復42000點 電源雙雄強反彈均收在漲停",
-    "source": "蕃新聞",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fcnFWWEdpNFFoeHlkejhJcVg1aWtkdENrNVR5MkZLRklLS0wwOFhUbUtlTWFBcXZHOG5jbmthazFabVZwUGhyMU5jUmJ2LU9RYkE?oc=5",
-    "time": "2026-12-03T09:47:16.000Z",
+    "title": "台達電攻上1,235元漲停 外資喊目標價2,150元看好施耐德合作",
+    "source": "BigGo 財經",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0VDJIYVVYUmVkMm9uQWxfN3EyZ2lIbENEVzlFMEdZSlVxdFViWlhfYm9xY0JjcmQtSzRLYjladlJhaWVkUXhJaV9pMFhEY3phdl9XbUt5czVoazZxa1lnWmluaFBVNUZNLTE4QUFxcUVQZm9lVHIxVFBn?oc=5",
+    "time": "2026-12-03T20:25:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "量價榜20席僅1檔收黑！台達電、台光電飆漲停 台玻唯一雙榜有名",
-    "source": "UDN",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Hc29vWWF1RWpxemcxb2tIY3VDUzBRVmhoM0pNZWxjcU9SbTBhLTdPeWJWYlp4dnA5MlVpRmNRMkNVbkppdUNDdy1xZVZJOTBh0gFWQVVfeXFMTVlacllaRV9sU21TNU5jcExpQlRkOEdULTY1R2ZpOG82NFp3R0MxYmZCb2l0MjBwajBnQ3V3c0pWQ1NWQzVlQXZVSzMzR3d6VGtWTVlIbXc?oc=5",
-    "time": "2026-12-03T09:32:21.000Z",
+    "title": "台達電漲停原因找到了！小摩「看好這項合作」喊加碼：目標價2150元",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOQjhpTF9oMDZCSU1Ed1VPUDIzQUY0SlZfY3o0ck50NThWV0VRV2xPaFR1SVVVVFZvcHQ0aHN3TjN4dzdYUURGRnRiS0IydFpmY2g0Zk1EYmQxU0pXTGNiUDQ0MmZsejBLdFQ1T0Fnc0dQU1R5dENYaXNGUEVzcXd0OW5NQm50X0xMdXQxV0pJRUdCMzBiN0tncDliV21jMjJpa1lDUm00cGNmVlk3cG9ESl9LUl9JdTVtbGp2bEZCeDd3UWVvRVRpTHYxN082d2JxbmZkWms0WWlST01oQzNuSXdxWU1TaEZKdXZwQ0UtWTlLaGlJU05BdWcyOFR4SktNTTlpdjRiaWd4ZW1nelBrMFBzNE54SzJKVnp5M09meDI1ZURTaWxOeHBhSHl6ckU1b05aalk2TVNXcGVUaHdQTUFvOHozRGxjaGhXQnVsallhQ2V1eDQ1N0tqT05MZkx0bjhJMEZvQnAwamRsRTlacTlkRWdBcnMtRVZyRnQ1aXRvMVMyLXJFemFB?oc=5",
+    "time": "2026-12-03T19:05:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "HVDC、BBU全線爆發！「這大廠」迎漲價潮 目標價喊1870元",
+    "source": "三立新聞",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYT3ZNSkZxOFMyekp2bmQ0TmZZNjNIYkFVZFZzYUZnWVNMTzVWRHN0bXlTYWY2WHM2UTdDUjI5TjlXVjRmRHR3dWRURQ?oc=5",
+    "time": "2026-12-03T18:01:29.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "HVDC、BBU全線爆發 它目標價喊1870元",
+    "source": "鏡週刊Mirror Media",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kWWY3cGdiakp6UkVkZUQ3STduQVJzWnFVaGxXUUtveWRZN2Z2bzVsX1BZVnZqcS1ZaWlpbnBBSnhJaHBQRDVXSW93ZVBfTnR4S1JqY2VHWTlDRlNL?oc=5",
+    "time": "2026-12-03T18:00:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台股大漲791點！台達電零股買氣增幅奪冠 第一金搭00878換股題材升溫",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPaHd5c0x1dTM5eGJXYUtPY1djMmJWNDVRT2hzMGgtenJkSjc1WDhfZllVVGMzNGJRN1E4S1pFdDNzcWgzekFFVnk5V0ctQ3I3bGRKbm1CZTRGdF82eGFSdmpFZWdla3NuUDZWVFBpVnRYMmIxQmtUV1hsSXE3cmZ0UU55T1VwVTBISG5saElGYTJCTVU1dlNUOE9WSFg3SWJheV9WMmhYZFNweFY2Sm1NZDBweDd6dEdKRjJDWDRuQnU0UDR4WFBBWU5yX0Y0SVozVVhWazVmd2laVW9icGstNlA4T3Jtb1V0SDBRLWIzdWEtWXptOWlGeEVyYVo4N25pYkZDQ25xVjB3SGlPOXZtcDQwdXNIMlN4RksyeU80dnVqY2pxTlo4M2J3N2R5dEcxb05vaHlheFhSX2pISTM1eng2MHhtUV9aSllUdlJvYmlTUlBXcHNHRlhCNW8yTHN1alJzVnJPcFdHbHl5bWpNRENiUlY2YkRUdE9FbGVDNkxES1BrTnRacTMwZUVNQQ?oc=5",
+    "time": "2026-12-03T16:27:02.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台達電(2308) 個股概覽 | 個股 - 股市",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYSC1FOXZmSnVKcWVpck5EYjRvcjRCWjE0eDVtaUQ1cFpvRmEyb2VGNlZvdEwtUXg1OUM0aVNrNmFlWkF1eWwtMmtTM2x0OEVvUFVn?oc=5",
+    "time": "2026-12-03T16:11:42.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "【即時新聞】台達電3日強勢亮燈漲停收1235元，外資買盤湧入推升股價！",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2Y4VVhrWkJtX1RBN3JVVmctUUNrM3B5cEV4SWt1eVBTVGRNUnNqQ2ZBQ21GWmpWY2NVVWNSc2t1TXBkVUhPR2Z6R2F0T21TSjhhazBnQjM5Z2paWkF3c2UySHFOVlpkck1HNVZ2bUo0MVpGR2JXLTJkRmpVUllDSU9lLUJUUk1TRkRpMkd0MHY?oc=5",
+    "time": "2026-12-03T13:56:21.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經",
+    "source": "中央社 CNA",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc?oc=5",
+    "time": "2026-12-03T13:36:00.000Z",
     "tags": [],
     "trusted": true
    },
    {
-    "title": "三大法人買賣超 – 外資買超(2308)台達電、(2603)長榮，投信買超(2383)台光電、(2313)華通，法人合計買超526.47億元",
-    "source": "永豐金證券",
-    "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNRWhPQVpyTF9YM29oVXIxZi1YOHRvMDFUb1NTQTNaek5kdVpGOXk2QjNqdmRiQXZNSndvYTVhSnJNNHNJTFpNSXZVaWFFQXNVeFRrR2JFUHZGLVY3Q3lPZnlWRDNuWkw4VjFySkxyUllwbl9fM3luWVo1bDdBMlJueEJ2bjctZ1dFSllnRlRDZEE3czdsYWk4eGpEeUd3eDUxMHExb3VoVEZ1T2xYeG5scm1ESmU4UjBiS21ITUtKU0M0cEFINTllMkd6ZUxPTlowbUhpM2dTWHVBZjdTWHhRcmc0VUtPWTlydUxQQ1owcW9ZbGVuNFVoVlRUd3hxdHAxcE5DTHE5R2twTjJRVFhWREUxR3BoMFNSd2tFVW5Va1VNNEp6MVZic3VoWVVfZTEyQnZrUVpJR28zS1VQbmt2alQ3UHREajVWZ2hrUE5MN0JlbW5CMzNRU3VzWXRxblRWbHZVLWFrZWpLWDRVLU9KcUlYbnQtX3JSR3B2cWwzR3pUS1NMXzRKcjIwQzgwblpjVlExZnkwQ2M4a3pBckNBU1h1dEtkUEJLVFhPaDZYSXI2TlFSTW5RQWdmYURfT0xneVJiWlBkbEM0TGRXal9IX0paSFJudDl6Njh2UW1lN2t5T3FmakFUWmR1RWxmYkxMQXRhWkF0OVFTTjVKb3JVUnJFN3ZFRUltb2x5UUtmSmxLc2ZoU2dTbi1nYWczNHRqTFBIM1U2ZWxGSy1jdWxlZFc1aTcwMWRjNGtYbDBvRnpRUWFLNDRvVVliUzE4MVM0NDNn?oc=5",
-    "time": "2026-12-03T09:10:41.000Z",
+    "title": "台達電 (2308) 本公司受邀參加法人說明會之相關資訊",
+    "source": "GeneOnline",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPekFBd05aa1FTNlhuR3YyY1FoQkNDQXE2NmZ3QW1ZVDhLaXZrOFNqUGZPM1ZjbTZnUERmYUNWQzA3Q2NGRGFxU192MXBaYVlGYVhpUjljckFmMlJXRTZSN1hibU9PeUhWVG5BLXJxYWhDUGgyRUdRbzNQazA4VVNqMzV4bGhNamEwdGdKSm5FdGZlN1JEOXpKRHRPYWFqdExGY1RDV1FlZ2VnSTRyZElEbjFCNU1uS0JfQlJCelJ1a05XNzNWOS0tZkx1elhvOU9rbzdkUlNlU2pWcjlaR3hFQmtRUDRjbEJROUV3M3Zha1BicWQ4NVFhZGJzZnlpZGZNU0FSTHhPRm1makh1MmxuOXQ3XzZtZHcxNzdXOVRzVWg0OG5Na2dYRVZmT3BqVWxWcUVNV3h6emtWUQ?oc=5",
+    "time": "2026-12-03T13:31:35.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "目標價2150元！小摩喊「電力與散熱龍頭」Q4營收將衝破2000億與施耐德合作效益＋AI資料中心需求爆發",
-    "source": "FTNN新聞",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kQy04TU9EcTRrbmJyb0tQZFl6LWdUSXVqOEhBNFRRNUhUVHJ5THQzYkVnTUplV051MzdXYkdKSHZKNWdDVDlzVjQ0NA?oc=5",
-    "time": "2026-12-03T08:57:00.000Z",
+    "title": "不敗教主-陳重銘. . 台達電亮燈漲停，但是有趣的是，這段時間外資持續賣超3萬多張。 第三季營收達1,970.59億元，法人預估第四季營收有機會季增10%至15%，挑戰2,000億元，有望連續三季改寫歷史紀錄。 很快就到2027年，預估全年營收有機會挑戰兆元大關！ 只是",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxOcVoxSTBudVhpc2VaOHdrLS0wWGF4RTVGZ0FfZ1QwN0UzRWtSQmFNSGF2b3BsYV9LS1NlQy0wZXhxM0JqT3B4aEJWUVExam15SHhRT01CeVhDNFJwa3BMTDR2Rm5zQ0hSWFZpWEt0Y25laUZQQ3V2bElXUDRjLV9Cb3FIYlRDN2hWYXRLSF9nS201V21DUWtaQ0xHRndiOEd3dGpsNWQ5d2FnSEdVcGdTR3gzd2FkT1k0aVl4bFJlc1N1eHZ0V3k1ZXRYdS1fSzNpTlN6cEE1Vm5tc2swR1FNV0lKY3gyR2xVekM1dG9lTmFuWmk1aWl1SWJMYmw5cVAyYnhtYTNTVnBIWjk5YUVvOHJTbDZOcnJkT3IzMUJiNVJjbnM2RTRxVjVHc0o4dTY3M2dobnpicW5LMHY5cEZxeHR6NjN5T1FxNmtHaHVHSUg0Wkt0cm56UGpvcjhhM2RJQlpTX2taMlJkNjhmRnNQRFdGdmZTaGhDQTh6eGFqMDNVR2R1WHlvSzBaNFktWjNabHVBRjdjbW1lUV96ajZQb1FVZW9ZMTN2Uno1bmJsMldzcWVBc1puVVFRSE1HZTZhdDNEYk5zWHNQOEZTLWtHMWtaMFItOFlCWnpnRHpZeHdhTzkzQ3EzbHdnb3BLdDhQVlBUa29lbFJqY2RvcERQLXRiUUhTcGIwcDlBRGR0T0htc3VCbzNaOTMwaG1rUFo2WXpaOXRaOWJNOXY5dFdNblJFczZZeG40bjdZZ2tuQ25DZVhuazg4QmZmekVJY3c2Mkd3S2I1WlpWc3Q0SXFqa3REYVd6NzgwWlFNelBXWmZVYXhPQ2dsY0U2cmdYS2plX1BzaWlHdUVLdWFFN0c0RjBXS2w0Nk14VndiSHZMWHdOb195MU5LcTNlbFc5SE5nbUEtWHNISkNfZVNyNVdCaFotTExFemlKRU9Ga2MzcGdOcUw3QjlWSkUwb3RSaUxCcTcyNURWOTNfNzFVVmVwU1VLcmxsaFpKcVpQWUh2RWFVRUlYQW9QMlZhc19Ial9JOUJuSHVZQnZoZHJrRmszWEI5eV9IM1k0U0xwSXM4ZFRnTjlrdzRxWnU0bkVaclk2T3RRdXFSM2RGemtJS0wtcERaOHpMaDQ2bEJBbjZPQ0xpZWNyYXRTRHQzdmFvLWx2Uzl1VDhIQ3Fqa1hhUjlsMlVR?oc=5",
+    "time": "2026-12-03T12:59:57.000Z",
     "tags": [
      "公司事件"
     ],
     "trusted": false
    },
    {
-    "title": "【即時新聞】台達電攻上漲停1235元單日貢獻大盤近97點，外資法人強力買盤推升！",
+    "title": "【即時新聞】台達電(2308)強勢攻上漲停1235元，單日貢獻大盤近97點，成推升指數最大功臣！",
     "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWm5tbEhUdHZuU1lYLW1xVDh1QjViVFQ1YVdCRWUwUEdJTDhiSDNpSV9vRFVQQkFxZmZBeXdsTlVjSnh2bjMxY3doNnI2N3c5TExLdGdkeGI1a0VEa1Z4SG5USnVrTFlqd0JqOTNyb1M3WnVWbkYwRTlaOEs2a0JLT096VVZ0dkFzUk1lVjN2Rnk?oc=5",
-    "time": "2026-12-03T08:56:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbldIWVl3WVJPMnV2ekJJUDdwMkRyUDdiX1RULWxVXzhGUXVGMk9SMU5GYWNlRkNRUHJuamRWYkRQMF9zbk9GYkpkbW1KMlAzaE9uOFhZUHdLRTRCTVdJc1Q5bnJxeG9rOWVSZXJvV1g2MlFRdmdGVnFqSkhieGZZN203c0k3Zk9mTU5BRFdyNHk?oc=5",
+    "time": "2026-12-03T11:57:36.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "【即時新聞】台達電強勢表態亮燈漲停，台股震盪洗盤後分析師點名看好！",
+    "title": "【即時新聞】台達電3日強勢亮燈漲停，帶動股價表現，台股大盤狂飆791點收復四萬二！",
     "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTJpMFVYdzFtMExFRzZlNU80bW43eGFaaUhpOS11Y2JLVGtXNFVUaVNRak9Hb0hRMHBseUVZX2hvN2FmSlBFdzAtYmt0WFp6NzA0WTFnbTEyZUNTUThtc29ONS1YTUNxOTQwOHEzRFhjSUhnOVhBOGRNX1dEWS1QWUNxVjRRS2VrcGV4UXRpSU0?oc=5",
-    "time": "2026-12-03T08:55:14.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台達電攻上1235漲停價 台股漲791點收復4萬2",
-    "source": "非凡新聞台",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Rc2RnUWY2SThEOVNNWldFajhXcWg0bE1xY0JjNkFERmxTa2syTExvU1NEV0dGZ2dKN01YOVI0TGg5UFhaZWdrV29mX3BLRkVBanBTZ0YtR0J1OTZm?oc=5",
-    "time": "2026-12-03T08:54:33.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "外資買超363億也救不了！鎖定「這檔」金融股 狂砍4.91萬張霸榜",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jd0tFbF9CWTl0blhXYzBLWjVnRGdCTURoME1reHF5eXFDMU1zbDd6T1E2Z21JSjUwSGpPMEVTMElVaVlTY3VqbFZOcnZHaUFCTkVNdVgzdWNsY1JPQ19r0gFkQVVfeXFMTlY0cVBUZ0hsdExHVXFFbjlMQjJjNDRJUW96Q2tBLXlRWFdNNmxqaFhaVE1ncW8wcldIUF9oUDQzOG51X1JHUkRKQ1pGbjhWZWtJakR5Z3lRTDNaekxJWll2M1Z1Mw?oc=5",
-    "time": "2026-12-03T08:36:09.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "39萬股東皮繃緊！台股大漲791點「這檔」金融卻遭投信連10砍 倒貨18.46萬張",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10aG5tWHZUMmhQQldESXhQWDhtYThaZlJUOE1yY3FqdlFSQVRKbExmOEwtQ0VNbUlsWW83QkExdWc0OUdSU0pMb280T1ZReWRyLXlMZTNRdGlSa25xTFRR0gFkQVVfeXFMTV9SZXNod3NKZzhmTmdCd3ZWekN5UjJXZjM3R000N1RoMDVaX2tuUlA1dTFDelVic1hzd2gxT0N1V2lTX01nYUV4Q2RkWHpPYUd5ajRid2otRGQxN0tJYVJ6Ry03MA?oc=5",
-    "time": "2026-12-03T08:03:27.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "43萬股東抱緊！00878換股爆買「這檔」金融股 投信4天狂掃近20萬張",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MWkFPM0NIWXV1c2ZPZ1gxVmEyLUFncExHXzBLeHJZaDlJQWhfdmZxTG83YVNPRnRYMUZmeWw4VlozaXFNMlJpNEw1czFKek4wNi1NWDBaaFNhSGVLX3RV0gFkQVVfeXFMTUk1ZGo5ZGJWd3U5WGJIakdEVHF3X1F1S3k2ZVZzNWZNMkNRekdORXdiaDFvclVFWUc0VHdqSEdRZkE2bU5TcC15TmNRVVozY3Q5MzJLVG9sWUdUaFZfS21GeG8xUA?oc=5",
-    "time": "2026-12-03T07:43:01.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "永豐台指期貨評論：台達電、台光電亮燈漲停！大盤大漲791點、站上42,000點",
-    "source": "富聯網",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOck0xUXUxeWUyM2N5NWlNRFBUZVRBQ1VaSEhZSnB1ZEk0NXktN2RRV0VEZVpHRllmWmYwR2huMklQd1JLdWxUREdVVHFHQVFmeTNyeExQWjZ1SGZLeEFfMzV0NE05bUQwV3JZcHQ1Vi00TUxUZmZGQ0txczBjVElEcDhmdVlEcWZ6?oc=5",
-    "time": "2026-12-03T07:30:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "外資大買363億點火！台達電、PCB雙雄漲停 領軍上市櫃逾2000家收紅",
-    "source": "三立新聞",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QbTN4TFpmakxpNWZNaFB6U1ZsdWNSWXNYU0dsZVVPN1A2T2FjWG5LME5iNldkMThQQ2hHZ3NmaWtmcHF0YnJYMkNBZw?oc=5",
-    "time": "2026-12-03T07:25:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnBSMGZmVEJJWWF3MDN4N0RaZmI4SktDX3FZRFdnbFFYb0Ixb2VXRVNQRGlpU2hXcW1PVXFrXzZlaEEtbUZmNEtqc2Q2WVhWYUZJNTRNSVI3c3hCWTVsVzZudEh1Z1o1dEgzVkNSSVdMR1hSNXNsN2x1UllQX0NNNTR1bElCaV9iUF9DQjl6cWs?oc=5",
+    "time": "2026-12-03T11:56:36.000Z",
     "tags": [],
     "trusted": false
    }
   ],
-  "market": []
+  "market": [
+   {
+    "title": "國安基金護盤銀彈不夠法人喊要2兆元- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCZXVvY09BRHJQVmxjVl92V1MyWkthM1Q3cnRON3VhdElReUlZOGdfZjNyelRUSGpabTdHdmpNWFJVV055QUk4YU05UHpUTGRDLXFERVhBTjF5VHlqRERv?oc=5",
+    "time": "2026-12-03T19:00:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "國安基金護盤最愛六檔- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMckNmSG1mMk1QeVpzbjZZbFNhRENTWnBFMFlCWDBVbHlMd3cwelZ6b285M1ZrYWkzenQzbXYyMWNTQVdyUlpjRDJRWDBYd2l2NElwM3VKbUJiaFlCSWFJ?oc=5",
+    "time": "2026-12-03T19:00:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "中共解放軍使用輝達算力？黃仁勳坦言「掌握多層下游用戶有難度」",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOd0tGajZ2OXotSXYxaW1jLWlhUGVxNHBFaUpjeGF0TmRJNHJBaHNHRENMT3ZVeWQtQUx3N0pqc2NBbFNZd1g3Y2xsVGhKSnJMUGl6SVVVSWRxMnRsYUFlalpSQlkyWEJVcnF3bjNBRlZvOEdkb2hUOEktY3pwWExtbUpLdGJnbGx0ZVUxUHVwcm5rdmZOTnlLRFJCQ09tQWpQeVRxZjF4ZkRiM0FXWU9SWWdvd3VWX1J5b2ktcC1UbkRLRzhkNmtodnFtS0dtZk44aHhqUkJSV1FQc0JYc01VSjMtY1VobmNvY3UwakprVFFBbjgtZHFlSV9fVklkSVNienZQSHhvUXpYcHNWbjlTcWNiZ0FOLXc0VDV2eWMwb0Y3cWV3SUwzbEFtWkVMN25iRGNSVFJ1T3VPSXlmSFZWd1FkOUFqRVJuZkNLdmNKR2NJOWR2SkhLWGRJR3RadGppX0EzbWpuVy1oX3g3MFNKeGVCei1Qc3o0WjZ1VHduR3lrMGRwbHdKdlIyVFlDR1JMNkpOYk52QUJjclQzTTNJUmhwNWxhejlmS1FrOXphODlVODJ2aURIVDl4RmVtYTFuY1hR?oc=5",
+    "time": "2026-12-03T17:40:44.000Z",
+    "tags": [
+     "兩岸國防"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "AI霸主遭出口管制風暴重擊：Nvidia成華府焦點，亞洲晶片股高燒不退",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRi1hY3RpRnVTOTdSVGxwTm12Q1N3eXZaczJEY2ZuRzA4QUN6U3FYdm1LR3FVRWg5VVREbXlfbnRZRU1jRTFpLUR5NmhROWI3c2pRbzVMclFqbzFvSXFyM3phS2hfX0Zmd25FQlhYUU5qRnJhX3hqREFROW1nUXBvVzVxSGpoZEVMdmtuYUJR?oc=5",
+    "time": "2026-12-03T06:00:24.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金護盤，自營商為何大賣？周玉蔻追問，李鎮宇回應：賣超原因還要再查 證交所曾說明，11月24日避險賣超多為履行提供流動量義務",
+    "source": "放言Fount Media",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kTE1RSVFmWXR1Q0pLZnlTbGxaTVplbnNkcm1mLWZFcmdUTHNkc2lJLTk0clhYTEJfb19IWlpYYkpBMWx3T3BFZ0loTWMtTzZLdVE?oc=5",
+    "time": "2026-12-03T05:52:56.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擴編喊到2 兆！12月7日立院逐條審查1 兆、2 兆兩版本，處置股鬆綁年底揭曉｜股市話題｜豐雲學堂2026 年 12 月",
+    "source": "永豐金證券",
+    "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxQeGwtdFY3bWFYVXJNRTY0bDNjdlFaMHdkSDFDS0JoajJGajhibmxEY0d0NnF1dkgxcUU1U3RrcWFlVmlFdkdkcW8zZTNRejFxUlV4dDRyakNaVTJYUXU3MkxzandUVTJQZ21HVzNseDltdHhraHhFaU4xN083TVdFbEpiZFVUaWY2a21MNGRzVmJGS3JzOFp5RXRzZ2tpV3FtbkVfVWxsLUR0dW0yRjJudUViM3B3czJvSGtwTnFNWGZkN1BPRXRDX0J4YTF4b0dQMWZpY3JjcUFhR0NxNEc5a0JpZUZhRkoyRHc4WFV3V1k4Sl9zU1hHOTBIdzU1cjZ0THQxMjVObVR3N01vV3cwbE01NkZGSkRUQlZvTEVFNWoyV0prVjQxQ0RvZVJtcFBUNkc3TEduWVI2WVk1Z0oxMGVCRGE1c0Zra2VCWldlSXlYQ2pwT3djckVka2ctTW1uenozQ3UwMy1TOVhCNDJGRDZnQzdYc0JabWhJQVdxdldQbG81c0VCUG5EYXYwNmEyZW1uWXJ5a0RtY2JGVWtaNmZPcE9VOFlmTTZUcEpwUHdPcTFPTTdSTm9ZWExBbmEtMV9pQzNhSFN6WVp5bGJiUHVlVEpONmRsUk9adi1OaG9fZ25Oc3FkQVJ3enlZOWNVaV9odVBoODR5UmVwQmQ3YmxWaUJ4MW5Hcmp0Z0l4c000R3VvVklYa0lLN2VxMThTOUtNZWN5MzhjM2JqMzVVTU9kTzc?oc=5",
+    "time": "2026-12-03T05:40:25.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   }
+  ]
  },
  "meta": {
   "code": "2308",
@@ -111,17 +172,11 @@
   "basedOn": "2026-12-03",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-03T10:08:41.563Z",
+  "fetchedAt": "2026-12-03T21:10:36.646Z",
   "newsSince": "2026-12-03T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-02）早於台股最後收盤日 2026-12-03"
-  ],
-  "warnings": [
-   "證交所尚未公布 2026-12-03 借券賣出餘額",
-   "證交所尚未公布 2026-12-03 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-12-02）早於台股最後收盤日 2026-12-03。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4261,7 +4316,7 @@
   {
    "time": "09:00",
    "ts": 1796259600,
-   "open": 1155,
+   "open": 1150,
    "high": 1170,
    "low": 1145,
    "close": 1155,
@@ -4827,8 +4882,21 @@
    "dealerHedge": 35
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-03",
+  "marginPrev": 9292,
+  "marginToday": 10201,
+  "shortPrev": 110,
+  "shortToday": 174
+ },
+ "lending": {
+  "date": "2026-12-03",
+  "prev": 11288,
+  "today": 11329,
+  "change": 41,
+  "sold": 49,
+  "returned": 8
+ },
  "revenue": {
   "month": "2026-10",
   "revenue": 74666163,
@@ -4843,12 +4911,12 @@
  "market": {
   "institutional": {
    "date": "2026-12-03",
-   "foreign": 363.2,
-   "trust": 91,
+   "foreign": 343.8,
+   "trust": 92.3,
    "dealer": 72.3,
    "dealerSelf": 42.2,
    "dealerHedge": 30.1,
-   "total": 526.5
+   "total": 508.4
   },
   "txf": {
    "date": "2026-12-03",
@@ -4863,9 +4931,9 @@
    "night": {
     "session": "2026-12-03",
     "contract": "臺指期126",
-    "close": 41600,
+    "close": 42261,
     "ref": 42022,
-    "changePct": -1
+    "changePct": 0.57
    }
   },
   "foreignFuturesOI": {
@@ -4891,9 +4959,9 @@
       "dealerSelf": 0,
       "dealerHedge": 41701
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -2940,
+     "marginBalance": 366091,
+     "lendingChange": -10
     },
     {
      "code": "00632R",
@@ -4911,9 +4979,9 @@
       "dealerSelf": -17884,
       "dealerHedge": -18927
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -2449,
+     "marginBalance": 257565,
+     "lendingChange": -200
     }
    ]
   },
@@ -5033,41 +5101,41 @@
    {
     "date": "2026-12-03",
     "foreign": 363.2,
-    "usdtwd": 32.951
+    "usdtwd": 32.913
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-02",
-   "close": 9626.8,
-   "prevClose": 9883.19,
-   "changePct": -2.59,
+   "date": "2026-12-03",
+   "close": 10002.29,
+   "prevClose": 9626.8,
+   "changePct": 3.9,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-02",
-   "close": 24689.01,
-   "prevClose": 24800.05,
-   "changePct": -0.45,
+   "date": "2026-12-03",
+   "close": 24773.02,
+   "prevClose": 24689.01,
+   "changePct": 0.34,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-02",
-   "close": 7401.26,
-   "prevClose": 7404.2,
-   "changePct": -0.04,
+   "date": "2026-12-03",
+   "close": 7405.98,
+   "prevClose": 7401.26,
+   "changePct": 0.06,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-02",
-   "close": 51257.32,
-   "prevClose": 50935.33,
-   "changePct": 0.63,
+   "date": "2026-12-03",
+   "close": 51156.87,
+   "prevClose": 51257.32,
+   "changePct": -0.2,
    "label": "道瓊"
   },
   "vix": {
@@ -5097,16 +5165,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-03",
-   "close": 32.95,
+   "close": 32.91,
    "prevClose": 32.9,
-   "changePct": 0.15,
+   "changePct": 0.04,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.965,
-    "to": 32.951,
+    "to": 32.913,
     "fromTime": "2026-12-03 14:00",
-    "toTime": "2026-12-03 18:08",
-    "changePct": -0.04
+    "toTime": "2026-12-04 05:07",
+    "changePct": -0.16
    }
   },
   "taiex": {
@@ -5163,15 +5231,15 @@
    "source": "證交所 T86，2026-12-03"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-03 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 10,201 張（+9.78%），融券餘額 174 張",
+   "source": "證交所 MI_MARGN，2026-12-03"
   },
   "txf": {
-   "signal": "偏空",
-   "strength": "強",
-   "data": "臺指期126夜盤 41600（-1%，相對日盤收盤 42022）",
+   "signal": "偏多",
+   "strength": "中",
+   "data": "臺指期126夜盤 42261（+0.57%，相對日盤收盤 42022）",
    "source": "期交所即時行情，夜盤 2026-12-03"
   },
   "futures_oi": {
@@ -5181,9 +5249,9 @@
    "source": "期交所 OpenAPI，2026-12-02"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-03 晚間的美股收盤（最新為 2026-12-02，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +3.9%、那指 +0.34%、標普 +0.06%（2026-12-03 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5201,8 +5269,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.04%（美元兌台幣 32.965 → 32.951）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-03 14:00～2026-12-03 18:08"
+   "data": "台股收盤後新台幣升值 0.16%（美元兌台幣 32.965 → 32.913）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-03 14:00～2026-12-04 05:07"
   }
  }
 }
