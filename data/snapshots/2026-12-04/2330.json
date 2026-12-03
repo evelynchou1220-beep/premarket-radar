@@ -1,8 +1,16 @@
 {
  "news": {
-  "fetchedAt": "2026-12-03T09:43:55.545Z",
+  "fetchedAt": "2026-12-03T10:08:27.248Z",
   "since": "2026-12-03T13:30+08:00",
   "stock": [
+   {
+    "title": "年末送禮直接送台積電股票！萊爾富「羊年發財卡」12/9開賣",
+    "source": "中華新聞雲／中華日報",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kYXgtbVdPNHY4bkxyVFNuX2oyUFNQNGd6TjBPOEEwVVdSTWdQT2d1YXpMTGs0Q1Y2YWpucnhlWEZxajFYalFHYjgxNnRRWW9CaHc?oc=5",
+    "time": "2026-12-03T09:45:09.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "花百元有望當台積電股東！萊爾富推限量發財卡12/9開賣",
     "source": "Yahoo股市",
@@ -10,6 +18,14 @@
     "time": "2026-12-03T09:38:02.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "萊爾富「羊年發財卡」將開賣！花100元抽台積電股票",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15TUQ0Y3NabUxieDlkRV9xZHpHUzY0TnFGeFU5WVZVNW4tYUU5UGJOVHFPOTRfR0t3SnZVVkszbFgwYmNaT0FOZ2lrU1oxMk9RNjVueG9KdlpwVGZEcEdB0gFkQVVfeXFMTkxKSDhEUEN1SXFZeEtFV1VRUlh2am4yajRUY3JxV2FGNHlDb3Y4TGdYeUNxUEc3UUl0V0lic1pTY2JfUGY3QjJBLTRvOUFRX3B5aGVMZVJ3d1RFZTQzSld3RGd6cw?oc=5",
+    "time": "2026-12-03T09:29:40.000Z",
+    "tags": [],
+    "trusted": true
    },
    {
     "title": "龍科三期延宕3年過關了 台積電兆元設廠迎轉機",
@@ -82,28 +98,9 @@
     "time": "2026-12-03T05:49:48.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "台股站回42K！收漲791點　台積電漲5元至2315",
-    "source": "ETtoday財經雲",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44QWZSU1ZjVmpjczJXRWk3OHpUbTlxU09yck5maU5iZ1dCV0g3STJLNUp6QXhSTV9zWkc0MXdTWkF6dzgya2dqQVFCNzRVdEFkMWfSAVBBVV95cUxQZThWNG9ZcVdJUFFuVE05ckVzaHZoWlVIdjNFVDhKTjkwOE9BMXhPYnVQVEF3V3dMdWtsUENpSTJydVRhMUkzcll5NWJ6Z1VpNw?oc=5",
-    "time": "2026-12-03T05:34:00.000Z",
-    "tags": [],
-    "trusted": false
    }
   ],
-  "market": [
-   {
-    "title": "AI霸主遭出口管制風暴重擊：Nvidia成華府焦點，亞洲晶片股高燒不退",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRi1hY3RpRnVTOTdSVGxwTm12Q1N3eXZaczJEY2ZuRzA4QUN6U3FYdm1LR3FVRWg5VVREbXlfbnRZRU1jRTFpLUR5NmhROWI3c2pRbzVMclFqbzFvSXFyM3phS2hfX0Zmd25FQlhYUU5qRnJhX3hqREFROW1nUXBvVzVxSGpoZEVMdmtuYUJR?oc=5",
-    "time": "2026-12-03T06:00:24.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   }
-  ]
+  "market": []
  },
  "meta": {
   "code": "2330",
@@ -112,7 +109,7 @@
   "basedOn": "2026-12-03",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-03T09:43:55.545Z",
+  "fetchedAt": "2026-12-03T10:08:27.248Z",
   "newsSince": "2026-12-03T13:30+08:00",
   "timingOk": false,
   "stale": [
@@ -4865,9 +4862,9 @@
    "night": {
     "session": "2026-12-03",
     "contract": "臺指期126",
-    "close": 41667,
+    "close": 41600,
     "ref": 42022,
-    "changePct": -0.84
+    "changePct": -1
    }
   },
   "foreignFuturesOI": {
@@ -5035,7 +5032,7 @@
    {
     "date": "2026-12-03",
     "foreign": 363.2,
-    "usdtwd": 32.963
+    "usdtwd": 32.951
    }
   ]
  },
@@ -5099,16 +5096,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-03",
-   "close": 32.96,
+   "close": 32.95,
    "prevClose": 32.9,
-   "changePct": 0.19,
+   "changePct": 0.15,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.965,
-    "to": 32.963,
+    "to": 32.951,
     "fromTime": "2026-12-03 14:00",
-    "toTime": "2026-12-03 17:40",
-    "changePct": -0.01
+    "toTime": "2026-12-03 18:08",
+    "changePct": -0.04
    }
   },
   "taiex": {
@@ -5128,7 +5125,7 @@
   "changePct": -2.04,
   "name": "台積電 ADR",
   "ratio": 5,
-  "impliedTwd": 2443.1
+  "impliedTwd": 2442.3
  },
  "hints": {
   "kline": {
@@ -5181,8 +5178,8 @@
   },
   "txf": {
    "signal": "偏空",
-   "strength": "中",
-   "data": "臺指期126夜盤 41667（-0.84%，相對日盤收盤 42022）",
+   "strength": "強",
+   "data": "臺指期126夜盤 41600（-1%，相對日盤收盤 42022）",
    "source": "期交所即時行情，夜盤 2026-12-03"
   },
   "futures_oi": {
@@ -5218,8 +5215,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.01%（美元兌台幣 32.965 → 32.963）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-03 14:00～2026-12-03 17:40"
+   "data": "台股收盤後新台幣升值 0.04%（美元兌台幣 32.965 → 32.951）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-03 14:00～2026-12-03 18:08"
   }
  }
 }
