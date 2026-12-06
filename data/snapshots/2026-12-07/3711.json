@@ -1,81 +1,219 @@
 {
  "news": {
-  "fetchedAt": "2026-12-04T09:43:23.203Z",
+  "fetchedAt": "2026-12-06T21:47:09.128Z",
   "since": "2026-12-04T13:30+08:00",
   "stock": [
    {
+    "title": "明年CPO相關業務營收拚破5億美元！「這檔」加速擴充先進封裝產能八大公股大買31.5億逾5千張",
+    "source": "FTNN新聞",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01djhjTW0ybFNITUk3UkVOYUdPSkt6NlpkS05GMm9JYl81bWNmY0s2OVlNcVduUW5VeU54T2FnbTJBN2NqZE5Cdllrdw?oc=5",
+    "time": "2026-12-06T12:00:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "3711 日月光投控- 〔財經頻道／綜合報導〕輝達先進AI晶片流入中國的疑雲持續擴大... - 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6QnFYS2V6WnROTUtyR0UwV1EwcUFQSVNScWZ5b0hGUjBkU1hqVUlZNTVQZU8tMzU3Ukw2TUlWSV9yOEhnOEFXaUloZlUzdlR6QzQ2RU9TYU0?oc=5",
+    "time": "2026-12-05T23:25:15.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "日月光投控 逢低買進",
+    "source": "中時新聞網",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1weXpSOHVXeVQ0MmhaSlhqYmlIbjVRU1ZPY3oxcWdMV1UwOUc5M2V2UW0yQW51RHdtSENKVTJzNEI5eE5DOGI2TXlELWdGZG11cmpFeVA5XzhkSG1pT05WaHBjZ1dXT2RpcEU4?oc=5",
+    "time": "2026-12-05T20:10:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "3711 日月光投控- 下週一開盤各50張賣下去- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03T2FNTDc3bTZpUTJoeTI1RGpyalVZektMR25pMEZGVlgxVC05enFnTUpDRDZtZkFSS05KUW12Qkd5aDFWRVc1R19nY1pOXzBaMGdMNzFJcDk?oc=5",
+    "time": "2026-12-05T03:27:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "《日月光投控》12/4 誰在大買？【大和國泰】買超 2,243 張居冠",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hSGlVUkZRVG1rQW5QbldxUm9LZFRCdVR6dkhzV0Yyak1WQm0xcl9mbFhHWEQyVWR0czRWQ3d6VmxNalZQMXlpRGNxbFc0cVdMdVhyMzBJVjA?oc=5",
+    "time": "2026-12-04T21:45:13.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "0050換股增台塑、刪京元電 0056大舉增持AI股 12/18盤後生效",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuTHh2S2pLenQ4OEpYenhJUHRZbHlveWptbGptVmZIcmo4cUs0U2ZOeG5LdU5GWV9ud0xzdXhzc3kydkpIOWx6cGl4SUhwU1E2MnJ2WkF1TEpsM2QydG96WDFrQXI?oc=5",
+    "time": "2026-12-04T10:19:29.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "日月光投控：矽品精密工業11/23~12/4自聖暉*取得廠務工程，計約6.26億元",
+    "source": "台視全球資訊網",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVRIeTdBRWFHcnRmMWE5THF2cE1NYmRYdHNPM3FQRHlBU19leTZpUURJVloxc24xekd1UnJDbkhPN1hacGdKSGVEdmgwRmNWUkhXb3BsR1FCRWMzdlVUdFY1aDJ0elY0WWtRWEt3ZVp4dHNROHZKMUNjbm9KdlZCWWNyWm95MVdwb0thNEEyYjJvZw?oc=5",
+    "time": "2026-12-04T10:16:23.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
     "title": "0050換股了！增台塑、刪京元電 0056五進五出、12/18生效",
-    "source": "TVBS新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3RkpPN3lWdW1JT1A5RGJHMlNzLUF1M0tpUkg4Y2hnZV9RUFhJbUNJc1MxY0tqa3c2dXVlVTh1eldrOU9paWI3b3doRmJJYjg?oc=5",
+    "source": "TVBS",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51MGlGemVOTFBGZ3N0YjJGMXRKUkMzZDVLY2NZT1pTZ285dGZaRElOUy00Y2RDaG00NzRHOUxrdEdzcE53UllJeG83dl9IbU0?oc=5",
     "time": "2026-12-04T09:35:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "個股：日月光投控子公司矽品11/23-12/4向聖暉取得廠務工程，總額約6.26億元",
-    "source": "富聯網",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFMyZWdheXNIOVZVY1Y0YzVER3M1cF9mNUpGVmZxUU5wcmlaRTNSWm9VV1NUOE9zVEZjRFNIZkh5dXRReGpteHdTREV2dkozTkhNQlM4T092aGtBbFhsaWZlTDV2dmZDNFJmWG5JOF92cGM0dHRGS09xdVg2cGtXYVk1SzBfZkxp?oc=5",
-    "time": "2026-12-04T08:02:00.000Z",
+    "title": "12/4 00981A 日月光投控加碼最多",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wV19sZzZXT29jZDZKd25jNXFpbWRDMFB4UUZoM29IUXF3MTJ1RTVYeER6WktvcGhfMVc0MGNvRG1Md044M1BMNGJaeG15bXFlMDI5UGpMdUE?oc=5",
+    "time": "2026-12-04T09:15:27.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "討論牆 | 日月光投控早盤衝高後回落 外資終止連25賣",
-    "source": "LINE TODAY",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lV1BsZ2dCeDB6SVhGYmtqZVlOTjJneHZZaFBNR0NIZTRtbzhQVWllQzVfSGV6RE1XakRoM0dkSEhVYkVSNlEySEUtQWR6NzF5NFVxdWJPbUt1SzF0S0FvenhmenE?oc=5",
-    "time": "2026-12-04T05:31:53.000Z",
+    "title": "3711 日月光投控- 當沖完整教學（上篇）｜想做好當沖，這10個核心觀念一定要學會- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JMXlxRGo0N0hNMjBkcTljZjhCek5CLWluNDg5ZnpzRlNQcGQzMEkwUXprYXViRGpmZ0pqYXRGbUkzSVlUbGxiOTFlZVlkQl9xV3Z0ZWN3M0g?oc=5",
+    "time": "2026-12-04T08:55:57.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "日月光投控:代子公司矽品精密工業(股)公司公告取得廠務工程",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiTUk0QjIwQWdnZlZqNDZDdXB0bmdpSHc2X1ZQbkJBUmJub1l3S0ZCaVBEeVR2UXktcTRKWGJGYU41WWt6SHFBZUFtWTJ3NWM?oc=5",
+    "time": "2026-12-04T07:58:01.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "日月光投控:代子公司ASE Singapore Pte. Ltd.公告取得Tokyo Electron Limited供營業用之機器設備",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YT1JLWm9DS2VxTlNGRXZHYTlJZnFidmM3bFhRdGxXZkFUcldvdlNkWnNTelpWSlFwREl6UzU1aVM3eElnWFFWMVlYWEprMFU?oc=5",
+    "time": "2026-12-04T05:36:35.000Z",
+    "tags": [],
+    "trusted": true
    }
   ],
   "market": [
    {
-    "title": "〈台幣〉股匯雙殺力守33元內 外匯局長：聯準會恐一路升息到明年Q1",
-    "source": "鉅亨網",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ySEdyMndQclhmc3JrYjBfZXVwWnhiREptYmwwb1E0VWZXQWM3c2loTzAxZnk0NWdoRHJWWEczdmpRblotMUFNZXhPN2RSWlk?oc=5",
-    "time": "2026-12-04T09:23:04.000Z",
+    "title": "加碼國安基金護盤銀彈 立院今審查",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBla3UzdU1weE5CbjJCdjZXTzhjNk5vQ095cXpFR2NpQ3l5R3RvOHVRT01OR1BNMnVGaE5OUVV3N3NtY3RrYUE5a0xnT3BibVZOa2hscUJTRXk?oc=5",
+    "time": "2026-12-06T21:30:46.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "〈財經週報-國際展望〉留意聯準會升息、美中貿易休戰 AI多頭格局2027轉慢牛",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUHMxSnBTaVhrU1ppd3lYdDI5ZnQ4NTVSYUk2VFdOcmlZay1zYTE4LVo4LVUzNzdGbkZqVjBCZXlRcXNEcjgzV0hDNUN6R0xlMTlieXotU0k?oc=5",
+    "time": "2026-12-06T21:30:00.000Z",
     "tags": [
      "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擴充規模 更要強化治理",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03YjZwaWdWazJPeFlzcWV4UWZxbEtNcDdDVm51Z0hNZjFLSWVIMDJ2MGZURTNGekgtNTdaWURIZ2tzd0x4MU44bkxoY2pSd2wwMkJicHRidDRhZ9IBX0FVX3lxTE1UZUg3d090S01UMHNPcnlQS0JQU0tIbURkaEpSSzd0OHZBekVTbURDd1VOMERQTkZJMThxbzZLVWF5Uk5jc3ZlVW4xakttSmMxSGt2RHdEb0pDTnNtZWo0?oc=5",
+    "time": "2026-12-06T18:59:31.000Z",
+    "tags": [
+     "國安基金"
     ],
     "trusted": true
    },
    {
-    "title": "台股總市值150兆! 立委主張國安基金規模2兆",
-    "source": "非凡新聞台",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZHFxRkR4UHhBY3E4czVWYUdqUDlJTGZmT3ZxWGRSYlE3ZmFycXlKSVVMRmM3dHpRVTE2RHpKV0FlaHhYekIzbzBFa0dEa1ZhV0dRNHZmMDlFVVpP?oc=5",
-    "time": "2026-12-04T08:37:24.000Z",
+    "title": "台股週一會出事？財經專家點名「週末3大鬼故事」",
+    "source": "ETtoday財經雲",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Jd0I3eEktSVMzTjFRSE5BY3ZhQ3BFSDdjQWFFeXBIeDlTUll4MmtBSXFqLVladnNaZU13aGZEUHFINmNTTjh6Zkd2YUtkeml3QkHSAVBBVV95cUxQdEhUeTA3T0JTUjUzQ2dxbUl1TGVPaGtNR19namVsZVZsZmRhOGdGdkxfeHNTNXhseTE5ZWtLMFBDcldQaHRNN3hJcU92S0YtQQ?oc=5",
+    "time": "2026-12-06T16:04:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "直播列表",
+    "source": "台視新聞網",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xVktKdXVlano3OGpmM2lSeUMyeDdFYnBnelhEemZ2bDNtT0RlSGxsMkpQNFRFNTJwNktLUlVhQTgyc0pYcHdDNEgyWTEyei02b2c?oc=5",
+    "time": "2026-12-06T12:32:07.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "外資單月賣超近兆元！國安基金擴大規模1.5兆或2兆都是可能選項- 要聞",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10aGU2dGh1djFrLWlWSnR5Z0ZBUWwzd1NYRXg2UWhvWWlrM0UwdThEcG5RemhlcjlUYUlZYmx4VFNZT1NsUHBldFNHU0E2WlhvbHNWSDlqR1UwWGkzbVpF?oc=5",
+    "time": "2026-12-06T11:13:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "國安基金規模擬擴大綠委提1兆、藍委喊2兆明闖立院初審| 財經",
+    "source": "Newtalk新聞",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yaWVLSWc5WEptSHJJNGFlQk5RN2taMS11azZDYXVueTRRUmtVckRreUVMNDBsclNHVndyVjRkUjB6VV96RU5HMEtqOXVGSUVJZUhDcXVaVTNFc0U?oc=5",
+    "time": "2026-12-06T10:58:32.000Z",
     "tags": [
      "國安基金"
     ],
     "trusted": false
    },
    {
-    "title": "擴大國安基金規模？卓榮泰：提高至1兆應可因應 | 中央廣播電臺",
-    "source": "LINE TODAY",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50b3pzTmM4ajd3SnNCVjRqSmRSRDdvSW1BbGk1VmlhMm5YVnpoNk9vRUdPcUdxWklacmxRUE50Qi1KdGgzaEFZRUpMZ0pZakRMZFdITEpn?oc=5",
-    "time": "2026-12-04T07:23:41.000Z",
+    "title": "影音／台股月波動近萬點！國安基金拚擴編 藍喊2兆、綠主張1兆",
+    "source": "TVBS新聞",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wNnBEdlJNcmFmcXVqUWtMNjJsRzJOcWJ6b29aYzYtbEswWEdISWt5bXJkSXJBTXNvWVNnNWg4TnZmbHd5cXMzaS0tb3o5UQ?oc=5",
+    "time": "2026-12-06T10:56:00.000Z",
     "tags": [
      "國安基金"
     ],
     "trusted": false
    },
    {
-    "title": "財長︰支持國安基金子彈增至兆元",
-    "source": "自由時報",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oSDB5Y1RkdzNPWExCeU11TV9nYWJaNzJxQXJEMVY0TFhzbjdUVFR6WVNvY3V1ejBxVmE1YVlLcTIwOUszdjN0NzBFSlI0X25XVnJvc1BNc2E?oc=5",
-    "time": "2026-12-04T07:19:44.000Z",
+    "title": "快新聞／護盤銀彈加碼！立院財委會明審議「國安基金擴至2兆」法案",
+    "source": "民視財經網",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xMld3RmpXdy10NzFCcmhsZk04ZnMxNExmN0FCUUh4RkoyUnZ6c055TzBTUC0wMUJxN2lTbEQyVWxnWGlyZ1ZfSXdPVW9wd3BmaHZrMFhPRHhBMkRqSjhxaEtyQ0xDZw?oc=5",
+    "time": "2026-12-06T10:35:42.000Z",
     "tags": [
      "國安基金"
     ],
     "trusted": false
    },
    {
-    "title": "國安基金擬擴增至2兆元　卓榮泰認為1兆元足以因應：願與立院討論 | 政治 | CTWANT",
-    "source": "CTWANT",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yNWphOWhQcjJYU2VkaENqMkV5b3gxcUVxeVpjTjZybXVrenRnNUtRaUZqVG1TemNxY0VMaGhVRng5NHBMS2JlSUN1Wm5KTFnSAVRBVV95cUxQOVRmd2gzbERyRmItNlJReGMwVm9sY2ZFQU9jQXhvRmN1Tmk4Y05rTFd2eWdJVHV3QXdwLThXbm5uSDI2ajczYkxYUGJ4Y0w4TEJHank?oc=5",
-    "time": "2026-12-04T06:33:32.000Z",
+    "title": "反彈行情結束？分析師預告「本周台股正式大跌」：血腥聖誕節來了",
+    "source": "ETtoday財經雲",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WakRIdTZUNWtrdlF2dW5YZnQyMTJzdjUwRXFRakJ6bEZtZHBqUHZUVUdyRGtMMHFLUWVZN2lKaHRJVE40YmJSM2lPZGhkby1sSkHSAVBBVV95cUxQcW5rSlBZV1ZEMXBTRzZUYTI2djNsYV9aR3dXUjQ0ZUdsSVpEclFZSmRneWd2OFlvTm9VRV9ZZFJGUG5QWmdNdUVrV0hka0I0aA?oc=5",
+    "time": "2026-12-06T08:00:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "加碼護盤銀彈！立院財委會明審查 國安基金規模最高擴大至2兆",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PaC1rSHdmamo5R1Q3bzNMd0xRZEZjQ0lxMWxSOFlLSmNmekVleGZTd0lFZVh5ZC1SR2ZzMGt2ZkpuWTlWQnFyU01oNU9uM0tJUFBHSW5CVGVCYklpanE4QVNlbVfSAWRBVV95cUxPT2gta0h3ZmpqOUdUN28zTHdMUWRGY0NJcTFsUjhZS0pjZnpFZXhmU3dJRWVYeWQtUkdmczBrdmZKblk5VkJxclNNaDVPbjNLSVBQR0luQlRlQmJJaWpxOEFTZW1X?oc=5",
+    "time": "2026-12-06T07:30:11.000Z",
     "tags": [
      "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "影音／川普揚言課300%關稅！再轟台灣「搶走晶片」 黃仁勳下台機率又增",
+    "source": "TVBS新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoWW1PN00wSVhCMjVTanY3ZkVUOGwtODZ1eDZ4WWxha1BMVTlmUGxZeHJXdExRRmsxZWIyNGc3WG5IXzZtQ1pzdmlQMGFrc2s?oc=5",
+    "time": "2026-12-06T07:07:00.000Z",
+    "tags": [
+     "關稅貿易"
     ],
     "trusted": false
    }
@@ -91,17 +229,12 @@
    "2026-12-06"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-04T09:43:23.203Z",
+  "fetchedAt": "2026-12-06T21:47:09.128Z",
   "newsSince": "2026-12-04T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-03）早於台股最後收盤日 2026-12-04",
-   "ADR（2026-12-03）早於台股最後收盤日 2026-12-04"
-  ],
+  "timingOk": true,
+  "stale": [],
   "warnings": [
-   "證交所尚未公布 2026-12-04 借券賣出餘額",
-   "證交所尚未公布 2026-12-04 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-12-03）早於台股最後收盤日 2026-12-04；ADR（2026-12-03）早於台股最後收盤日 2026-12-04。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
+   "外資期貨未平倉取得失敗：抓取失敗 https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate：Unexpected token '日', \"日期,商品名稱,身份\"... is not valid JSON"
   ],
   "sources": [
    {
@@ -4254,7 +4387,7 @@
    "high": 617,
    "low": 606,
    "close": 612,
-   "volume": 0
+   "volume": 2771000
   },
   {
    "time": "09:05",
@@ -4263,7 +4396,7 @@
    "high": 618,
    "low": 610,
    "close": 617,
-   "volume": 1427000
+   "volume": 1426000
   },
   {
    "time": "09:10",
@@ -4272,7 +4405,7 @@
    "high": 617,
    "low": 602,
    "close": 604,
-   "volume": 1323717
+   "volume": 1324717
   },
   {
    "time": "09:15",
@@ -4816,8 +4949,21 @@
    "dealerHedge": -225
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-04",
+  "marginPrev": 9432,
+  "marginToday": 9171,
+  "shortPrev": 298,
+  "shortToday": 325
+ },
+ "lending": {
+  "date": "2026-12-04",
+  "prev": 28320,
+  "today": 28554,
+  "change": 234,
+  "sold": 234,
+  "returned": 0
+ },
  "revenue": {
   "month": "2026-10",
   "revenue": 88615136,
@@ -4833,11 +4979,11 @@
   "institutional": {
    "date": "2026-12-04",
    "foreign": -412.2,
-   "trust": 49.9,
+   "trust": 74.1,
    "dealer": -49.2,
    "dealerSelf": -27.5,
    "dealerHedge": -21.8,
-   "total": -411.5
+   "total": -387.3
   },
   "txf": {
    "date": "2026-12-04",
@@ -4852,15 +4998,12 @@
    "night": {
     "session": "2026-12-04",
     "contract": "臺指期126",
-    "close": 40624,
+    "close": 40698,
     "ref": 40682,
-    "changePct": -0.14
+    "changePct": 0.04
    }
   },
-  "foreignFuturesOI": {
-   "date": "2026-12-03",
-   "net": -106688
-  },
+  "foreignFuturesOI": null,
   "leveraged": {
    "date": "2026-12-04",
    "items": [
@@ -4880,9 +5023,9 @@
       "dealerSelf": 599,
       "dealerHedge": -18033
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -7384,
+     "marginBalance": 358707,
+     "lendingChange": -83
     },
     {
      "code": "00632R",
@@ -4900,28 +5043,28 @@
       "dealerSelf": 94,
       "dealerHedge": -17815
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 23274,
+     "marginBalance": 280840,
+     "lendingChange": 143
     }
    ]
   },
   "options": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "foreign": {
-    "callOI": 13390,
-    "callValue": 1311202,
-    "putOI": 555,
-    "putValue": 39376
+    "callOI": 11902,
+    "callValue": 535251,
+    "putOI": 1536,
+    "putValue": 45612
    },
    "dealer": {
-    "callOI": 9517,
-    "callValue": 842263,
-    "putOI": -7284,
-    "putValue": 94450
+    "callOI": 4988,
+    "callValue": 259298,
+    "putOI": -4246,
+    "putValue": 95856
    },
-   "putCallOIRatio": 71.83,
-   "putCallVolumeRatio": 120.91
+   "putCallOIRatio": 57.9,
+   "putCallVolumeRatio": 99.04
   },
   "flows": [
    {
@@ -5022,49 +5165,49 @@
    {
     "date": "2026-12-04",
     "foreign": -412.2,
-    "usdtwd": 33.019
+    "usdtwd": 32.918
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-03",
-   "close": 10002.29,
-   "prevClose": 9626.8,
-   "changePct": 3.9,
+   "date": "2026-12-04",
+   "close": 9362.48,
+   "prevClose": 10002.29,
+   "changePct": -6.4,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-03",
-   "close": 24773.02,
-   "prevClose": 24689.01,
-   "changePct": 0.34,
+   "date": "2026-12-04",
+   "close": 24186.78,
+   "prevClose": 24773.02,
+   "changePct": -2.37,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-03",
-   "close": 7405.98,
-   "prevClose": 7401.26,
-   "changePct": 0.06,
+   "date": "2026-12-04",
+   "close": 7297.07,
+   "prevClose": 7405.98,
+   "changePct": -1.47,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-03",
-   "close": 51156.87,
-   "prevClose": 51257.32,
-   "changePct": -0.2,
+   "date": "2026-12-04",
+   "close": 50760.79,
+   "prevClose": 51156.87,
+   "changePct": -0.77,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-03",
-   "close": 18.46,
-   "prevClose": 18.38,
-   "changePct": 0.44,
+   "date": "2026-12-04",
+   "close": 21.67,
+   "prevClose": 18.46,
+   "changePct": 17.39,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5085,17 +5228,17 @@
   },
   "usdtwd": {
    "symbol": "TWD=X",
-   "date": "2026-12-04",
-   "close": 33.02,
-   "prevClose": 32.96,
-   "changePct": 0.17,
+   "date": "2026-12-06",
+   "close": 33.04,
+   "prevClose": 32.92,
+   "changePct": 0.37,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 32.982,
-    "to": 33.019,
+    "to": 33.039,
     "fromTime": "2026-12-04 14:00",
-    "toTime": "2026-12-04 17:43",
-    "changePct": 0.11
+    "toTime": "2026-12-05 06:00",
+    "changePct": 0.17
    }
   },
   "taiex": {
@@ -5109,13 +5252,13 @@
  },
  "adr": {
   "symbol": "ASX",
-  "date": "2026-12-03",
-  "close": 35.69,
-  "prevClose": 33.96,
-  "changePct": 5.09,
+  "date": "2026-12-04",
+  "close": 34.17,
+  "prevClose": 35.69,
+  "changePct": -4.26,
   "name": "日月光投控 ADR",
   "ratio": 2,
-  "impliedTwd": 589.2
+  "impliedTwd": 564.5
  },
  "hints": {
   "kline": {
@@ -5161,34 +5304,34 @@
    "source": "證交所 T86，2026-12-04"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-04 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 9,171 張（-2.77%），融券餘額 325 張",
+   "source": "證交所 MI_MARGN，2026-12-04"
   },
   "txf": {
    "signal": "中性",
    "strength": null,
-   "data": "臺指期126夜盤 40624（-0.14%，相對日盤收盤 40682）",
+   "data": "臺指期126夜盤 40698（+0.04%，相對日盤收盤 40682）",
    "source": "期交所即時行情，夜盤 2026-12-04"
   },
   "futures_oi": {
-   "signal": "偏空",
-   "strength": "中",
-   "data": "外資台指期淨空單 106,688 口",
-   "source": "期交所 OpenAPI，2026-12-03"
-  },
-  "us_market": {
    "signal": "缺漏",
    "strength": null,
-   "data": "尚無 2026-12-04 晚間的美股收盤（最新為 2026-12-03，已反映在台股收盤）",
+   "data": "期交所資料取得失敗",
+   "source": "期交所 OpenAPI"
+  },
+  "us_market": {
+   "signal": "偏空",
+   "strength": "強",
+   "data": "費半 -6.4%、那指 -2.37%、標普 -1.47%（2026-12-04 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "adr": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-04 晚間的 ADR 收盤（最新為 2026-12-03，已反映在台股收盤）",
-   "source": "Yahoo Finance ASX"
+   "signal": "偏空",
+   "strength": "強",
+   "data": "日月光投控 ADR 34.17 美元（-4.26%，2026-12-04 美股收盤）。ADR 長期有溢價，只看漲跌幅",
+   "source": "Yahoo Finance ASX，2026-12-04"
   },
   "asia": {
    "signal": "偏空",
@@ -5205,8 +5348,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.11%（美元兌台幣 32.982 → 33.019）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-04 14:00～2026-12-04 17:43"
+   "data": "台股收盤後新台幣貶值 0.17%（美元兌台幣 32.982 → 33.039）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-04 14:00～2026-12-05 06:00"
   }
  }
 }
