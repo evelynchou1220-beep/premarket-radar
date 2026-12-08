@@ -1,0 +1,19 @@
+{ "date": "2026-12-08", "createdAt": "2026-12-08T17:55+08:00",
+  "headline": "加權收紅 0.23%，外資賣超 249.5 億、投信同步賣超",
+  "points": [
+    "加權指數收 38,976.81（+0.23%），台指期日盤收 39,069（+0.41%）",
+    "外資賣超 249.5 億、投信賣超 50.5 億、自營商自行買賣買超 10 億，三大法人合計賣超 281.8 億",
+    "台積電收 2,130（-0.47%），外資賣超 11,326 張；聯發科 +1.34%、鴻海 +1.4%，鴻海外資買超 2,483 張",
+    "南亞收 233.5（-1.48%），外資賣超 2,238 張、投信賣超 1,382 張，為六檔中跌幅最大",
+    "元大台灣50正2 外資賣超 34,186 張；外資台指期淨部位 -96,978 口（12/7）；美元兌台幣 32.944"
+  ],
+  "watch": [
+    "台積電收盤 2,130 仍低於月線 2,209.75，觀察能否收復月線",
+    "外資台指期淨空單 96,978 口的增減，以及外資現貨賣超是否延續",
+    "市場討論聯準會 2027 年升息幅度，留意相關數據與官員談話"
+  ],
+  "news": [
+    { "title": "投資市場多空拉鋸 台股今開低震盪向上", "source": "公視新聞", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSQ3oyWi0zRVJFcjBjUExXVmlBdkZuZmU4Q2FaLXQ2Q09OSU5aQ3I1emM5VFBfMFVOLU1EQ0NnbFNrT1o2dkRLZTlkSEQ2MW8?oc=5" },
+    { "title": "市場押注聯準會2027年多次升息 經濟學家估僅升一次最理想", "source": "Yahoo股市", "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPWW0wSko2MVBlSkxBRVZHTFpQUWZIdnlhX040OUFVbFlMN0xZWVMwS3hvMVJLT3V2aExid091VFhsUTRsSWFFTXh6dXFFRENyVVhwc2Q0aV9rQnZidGlwbHVYWDlPbENJa1czVmNnLXRQQThoRlo2aHB5WEpJT2xUUjQ3TXlOU21uOFRpUUpNOWktNmVmMmFfTGpaNV81dGVFd2F1QzJqY01VQ0IzeDlUNWs4SF9Ra0RyNnlsRHdOVmlRSW9VN0E0OGgzZnlyVGdFYXZ2dnIwQmdpWHh1SHRnTXZaYnU4bFNNc2p6dm8ydFpOa1BjLWF4RmpzVXJERDB5ZnVXX3F4MHRfUXZvV0UyOVRxV0pKWGFmNVF4TTNRaEc5a2x6cTNBTFBhT0xPeUFxVmNIVDNpenpWUUpPRFR1NEhJWndjY0dNbldoSE5hMUdMYy1sVVRvU0xjdzFPRGVqdllNNTNkcmQ5UFlpNldOUENpTU1OMkk?oc=5" }
+  ]
+}
