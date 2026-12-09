@@ -1,0 +1,5375 @@
+{
+ "news": {
+  "fetchedAt": "2026-12-09T23:22:27.014Z",
+  "since": "2026-12-09T13:30+08:00",
+  "stock": [
+   {
+    "title": "張忠謀上 Podcast 不認為台積電是台灣矽盾 強調不會介入地緣政治問題",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNEZucmZyb3I4SlFyLWJaYTMtUndIajhsNVRSeGVWYkpJN2NyWk02UFdZS2lYOEJwaENmT1RBVEZVaTJwa0o0dVMzalpXWjMwa3Jnb0JhY2pTUdIBX0FVX3lxTE1SVjYwV1cyelN2bDM0ZGtBM3VMUm5fZUdRblF5S3BLREttV3ZaV2wwMXJQM1I4aDNsd1hmTk0zTE9sOGh3TTA3dEZ1anE1UXRiY0paOFBiUUpSOU1tajNF?oc=5",
+    "time": "2026-12-09T19:44:49.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "張忠謀哈佛商業評論專訪：台積電營運核心當然在台灣",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NRWJFX0lZaWxMQmQ2bEVmQzR3WnlIT3l0QW9XUlJNMkJrdE92dHFiZ0lXUzI5NUJFRWcxVVM4dGpYVGpWRF9zM21RMmU5OFJFRzVQOURlWk9hd9IBX0FVX3lxTE5IVGRQNmJXN3EwaVV2eFNwVkhYLWtOMXRtenRxOHNVaXB1R24ySHNwaUtTQ2JhMWtvOXd4MlBkU2VZYUJnN1JVZXItYU9vM0xhY055N2w1WjZtYTlYVDdN?oc=5",
+    "time": "2026-12-09T17:36:26.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "張忠謀罕見吐真言！不認同「台積電是矽盾」 揭海外建廠關鍵：台灣缺電",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOZjc0R1hLRVI2V3BWZjRqclVMVVd3ejNydDN6UWdoSDFGVkNuN2h1d2czeW5QVC1IeUZQcmFTVk1sT3paWWQ0Q3hiT0ZfTGx3QWhqM3VoWUR1SFB3RFlvcUY5alJveUNOWHE2SXJaTUp4T0dNV3hCZUY1QTZ4OV9SSDczeG5xRGhsSkdBOVFlMVVMMzVDdVZBUjUxX0tyT05FQkxUR195c3dXeTc5X2lyUEpwNGRPNGRMUU5JWUNva0lEYkFhWWpib3FsLVdvWmE3RU1iNUEwQy1OR0FnbXhVYVU5WFhZVHZPWklBbFpxRzJrQ1V5OVpUbVBvOFl4R0QzMjRLVmVfemM2cTV5VzNHUmJxWnU5QWdkc1p2YXBhRlVBMVE3T05yamVEcVluc3VhUGJoZU9oajF4OGpMaHBsbUNxN1pWOEZUS24tQ2xjeUttaERKZFBpMmNKcFlBblBfbTR4R19iYmpNWVE5NnR4LXJrZDQ4X2VYeVZVcXQ5eElKN2ozMmZEb3dwa1V5X0RRMzl3RV9qR29BblRlUmROUkxiMS16MS1z?oc=5",
+    "time": "2026-12-09T13:18:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台積電是台灣矽盾？張忠謀稱不這麼認為 「赴海外設廠因台灣缺電」",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrSVJxRS1NLUhFWklqenNyUS1oRzNJaFlzRFN0V29OZkdEeWRiZXVIaUJwejA3RHhkeW5ubUd2Q1FEWl9qQWhGQzRFdWxJSy1jbU1kOEdFR1RSZ9IBX0FVX3lxTE5sNUVRb25ZcVQ4RHIzRmtkYUowaFBheXBEa3JWaHdfcEUzOW1pUTNHZFl2bzJDNmpBRTZrY0U4Zk1yel9SdkhGNXJFQlhpNkdUSXFmUU9tWnVxRkxMSThz?oc=5",
+    "time": "2026-12-09T12:53:08.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "台積電、迅得明除息　影響大盤指數55點",
+    "source": "ETtoday財經雲",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15NnpUUnlxQzFpYU54Wmg3RXlYcTFkVElSSWQ5VE9NS2ZPd1phVkp6NHR0SjZsNkM0a1d5SGFEbFZzM0JsVmQwOXRqMWEyWXg4YlHSAVBBVV95cUxPWUxwRW1NbEpCYi1ZWU5DUTRFUTg4Rm5MaTliTnVRZ0xJYmUwRGVHSHNra3BSaGg3U1ZYQl9SaVBHWDNaZnppR2RhSTNPV3FoUA?oc=5",
+    "time": "2026-12-09T10:48:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台積電在內！外媒點名2027年「買進這3檔」 十年後會感謝自己",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XUGctam9WVklWU3pENDkycGtKNVZ5Si1TSUU4b3BmMEpTY085V21GZWc2UGxzUVVYY0JYYVhwTEh1MEFoUTZ5UUVLR25lNUo1RThSU2kyUlFCbzFxRlNN0gFkQVVfeXFMUHF3Zk9OT2J4YUNic2lzODJhWkVDNi1qa05RWVZKVU02ekdtc2RET2FCY1pDbElGUWhNdkV4S0tEcGdDRTBOUTZWclk0V09VYVRrNXAwbVBacGlHSW1vdmF0TGZkNQ?oc=5",
+    "time": "2026-12-09T10:31:36.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "台積電等2檔股票明除息 市值估蒸發1815億元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZkFyNWpWVURnTHBTQlE4YllxMjdVcGUyZVN0blJRWklabUJaMms1dkdjY1JuREZPdUljUFVlaXlGSkFXQ0V2TUxtWUs2d0g5NXdob0luYWx6Q2NjU0tzR3FzZTlUblFtQm5VdC03MkJGY2NJTUlGVmJiWVJTV0lQQ21hRHZPUGtrSjg5cFFvTnNGTmxQc1VoUkxIQ0RtVDNCNXZTT3dvb3dhRFRVQm1wMDhlRUhmYlZabDVsVGFhUm14VlVuTzJVNnA4MVFZZ3loTlIteXNoS2NDQVpsNHg5SVJWaGQ5bFFtcGNnWnhZd040M0xwSmxnRmNxaU85MzJfaENqbDllTDNwTkZ6SGpLUFlUQkt0aUxmdVJ2VW1tbkZ3V1NQR1gwcjZ5Wng2NlU?oc=5",
+    "time": "2026-12-09T10:08:36.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "川普見證台積電亞利桑那五期動土！張忠謀四年前預警成真：全球化已死，回不去了",
+    "source": "財訊",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5TUpYZFV0NGdrV0dFMFN5M29ZT3UzZ2JBQ2s2alhtZjJQWnVNNUlRd2hab3ZGZk82ODZnRHhMbEliTXhtdl9PSGpzUEdHRVptc24xMWNBVU92Z0lqWXNMUGI2QTNkeV9UMnY2RFdXNkhnbl9PaHR0bTA4bw?oc=5",
+    "time": "2026-12-09T09:54:53.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "台積電明日除息 台股開盤預計蒸發逾55點",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41cHI3ZGhpZ3dVWE1iRnp6VVJWYV9fVFAwSDFxUTFzSHE1YXQ0VDZhTVV4aGVEbkt5UmVjRE9pZ1NHMXFvMEFqaHA0VWl4WUk?oc=5",
+    "time": "2026-12-09T09:52:29.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "警鐘！外資賣超3兆集中「台積電及0050」 專家揭原因",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQNm1peFgwMXFITFZRdWdoSFRIVmRyeW5ENlRpRjFkTDVub1VwVGtMTjJkUHh1aGQyZFVNaVB4Uk5uRW5VX1I2aHp1aHI2YzI5bFJNVDhudjJ3QTBsNENTUC1FXzQyZmxFZGxSUTJCTzZMdlRGbGtQdzBhY2Jpa3puLU9uSk15OG51SlNBVS16WTluVVFxT2xZamZHQ1JkRk9NaGVDMzVDQUpNWnhOeVNDbDhocTc5eDJDZnUtOHNZMnJDVXNjNjBjV3dPbDNFWUR1Nnc3WFlIRVpSTnltTUlsVmc1RFlpUEdjTGRXY1pwbXJaS1Q1RzlmUHNOd0J3SHRkUHVKWk1OUGhyQXY5RmNzZHpLbVJzcnYwaUgwYUVKMkNSNlVueGNwam5TamF6V1o4YTZ0Zzhn?oc=5",
+    "time": "2026-12-09T09:49:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台積電2025年永續報告書揭露，全球員工總體薪酬中位數約295萬元，董事長暨總裁魏哲家同年總酬金約24.23億元，相當於日薪約663萬元，約是員工中位數的822倍。\n\n其中魏哲家固定薪資僅1,728萬元，主要來自19.57億元獎金及特支費、4.48億元員工分紅，較前一年大增逾一倍半，但仍僅占台積電稅後淨利約0.14%。相較科技同業，其一人酬金約為聯發科三巨頭合計（約7.97億元）的3倍，更是聯電董事長洪嘉聰（約1.086億元）的22倍。",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOSXpCb2kzUUF0cmsyRWlYeEdJWE96WDBtOVFSYk1XMmJiVjJRQXQzX3VEYW5tdmc3MXhRN0c0RU9wbGplUW85dTB3RndnX3l0UWk2bWxWOGpHT1BlUEtKeU9EWm5LVVBTY055Vno5SDUzQ0NUeUp6VzlFUjMxejllOGlHbUNyRmk4X3dBazBTUkxycXB0enFsdlVsbEtSaV9tc0o5MGYxT0tpZWU3eG81QmtPY0tibHp1aDFOVnA4WkRpeS13QVpFeTJoeEFTX0NkZlEzWmR3TzN0R0p5RG14TkQzUkQ4VTR5OHl2aXNzeW95X0ZEeElLdHVYZ1pUWXY1ejMwTk9uX0VFZWd6OGlNTDEwRXZDZDlTRTNvZDhHZ1d4YjBzb3JtUFFVWEtJbTF4aEJ3TFhmUnBpbEhla3V3cERsQUZxVjZJSm05S1VBVzBEQkpsRmpVS2RsS0k1Q3hBeXB3cllZZmF5N0RTN2VzYUMxdUU0dThtRjM3dlYtWUtoYXRMNG91S1pBN2d5dy05Qkg3VlEwZG9YMzJreDNyTFpSYlByN2Q1cTMwUmlaX0pxXzdRMVltX0dPSlVtUXdadEJHN1AxX3RyM1JrbS1aTmlVN2J0UGdFUENGcF96TjZMYXNkczRuTTUzVE5MOGtvSW9pX3k4a0hzdGdpSmItM1F3N2JNd3FGX09VWS01SThERmtHbTFBSThSQm54WWJ2WGloUXU2b3BkcThrOHpxOU1BRU8zLXkyWGVBNHNkUUxvUE5IVkdIZVZ5aGJiUENfOXJqMkdJZlF0OHBEa3V2ME9seDh2U09VcUdINk9VMXdrT2d2T2QzRHQwX1VYTUV4OEZvUXBkcFZPa2hhalJGOFpzQmFuTDE0NG9KdVI5bEk3YmNsdGM0bkxMUTZ6bDhLcUdzRVZQMVFmS1lKdDVpc1VyU2JtX2xrcF8wNS1GVi1TUUM2eWZZTi1qOE1VT3ZSZFF4RWxIVmR5aVQxVE9XZDlTTHdKM252NDR4azBocmxqTnZnZ2NzRWFMWFl0R0NKRDRRVldKZVhWOW1Idk1taGx6YnRSaTBVRnZodWFSRDgyS1EtSDg0UktiY1lXNGlxb25zczFYTGJZUVN4SUt5ZVlobC1uWlN5dDhYOEpHamRGNWdWay12N0pGa3l2dlVhaGc?oc=5",
+    "time": "2026-12-09T09:30:28.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台積電可以買嗎？外媒給出「好理由」",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13Q25pdllTLWVaMVRtVXFPbnh3dDYwUzBnTXRPRlJieGFILXVOdTBfUkg5YkkyQ1N1eWJrVzV2b3dEMTBOMHFUZ1o5dnlBU1pQSDdDZWZUalhEX2FNcHNR0gFkQVVfeXFMUGtueF81ZUtfd0YzeGtscGc5QW80b08wRlhrUEd5dW9pWEZqWE9ZdEtqQUUxUmFZQTBKYUQ4TlR5R19RXzFwNWZqczI3THA1VVk5ZFJtaVFKZ1NlcExoNnFQQUlLZw?oc=5",
+    "time": "2026-12-09T08:52:15.000Z",
+    "tags": [],
+    "trusted": true
+   }
+  ],
+  "market": [
+   {
+    "title": "美國聯準會升息1碼 預告2027年再調升兩次引發震盪",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPdHF3b2p5UVlpSTF4cVgwbThKSDlGUGVYNmQ0a1MtaUtSRlpfV1ZjRXNZMzEwMjM0c1FPZFZMeVdpQkVzTTQzXy01UHZMMVdicVZnNlRXQXg0NmZqTVFaYWJYWmVIcXNodzdPWURhTXViUWpVR2xnekpFY0x1aVJqY05BaHphN0NmNHJ0eDZXUUNCLUFDeUJLbXFkQURLREVEdDNUdUc0TkVYTEtGWUE1NC14V3N6WlFpNy1SX05kc205NVhtV1phWDk4MFo3a2N6THB0SUtSNU9yVlNQdHpjNnpkcGJXQnVNSVRZZjY5bjdHdmxxVGVvTkFQMkppQjVRdkJxX05ZUlY4ZTc0QTZDeTlKYTFPTmtrd1gxdmNZdUhuVDRrTEFnbkJpOWVlV2dvVkxoRUFJTFp3UVBBZDVyeTJxUW94ZXhVcEU1QnVBbVZVc2c?oc=5",
+    "time": "2026-12-09T22:46:31.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯準會一如預期升息1碼！美股震盪收平、費半逆勢飆漲逾3％",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNMkVZWi15MktqS3IwdUR6czJHNi0wR1FteUxSdXJsN1RXekJrZzFtdklmZVhpa2dreTNlRXdsVDdsY0RPX1dZajI0LWJ0bFgwejV3dVp5dmRiYXJIUVBScnI5V1RzVjF2S0pUaTJ0Q1NwSUU5Nm04Q1dtUEs1LS1yTnBVQWJrczlrTUZEMW1ya2dIQ2JibnhPX3VOQXhCVnVqbFBNQnZtRk10WGJfa2xSMXhRQW1rOF9BOFM2WWNiZ2ozNXZTUF9OejVJS2toM2Y3RmR5Qlo4MC1WenRDakc4YmswaE9MUS1SZjBzZWpmcFZ3UHZScW9aTVQ1LWpvTWxqWFBvb04tZkx4b2Nob2wySE9tYzF5MlBVWEJ4djA1OW51bE1LckYwYXpFZmlRZnNMaFh2ZlhPNDR5ZFRubGp4YjZ0TlpiN2VHOUpIMjllamVRZHNEdTJ4R2JRY09uX2pIUTlsYVY3aDl3QQ?oc=5",
+    "time": "2026-12-09T22:18:10.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯準會放鷹！美股指數波動後大多收紅",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOEVhbU8tWFYyNmxHRHpPM19tc2hjX240WTZLWHRxN0dsaTNRcGpnSWxUa1BhdjdsMlFDd1F3V2N4NkZlNnU2bG5sa0tKZXFjRDhWR05NY2l5MVNhVVlDV2w1QXI2NnY2ZkZ3bC1TSkd1UjVQWjlRS1pVcUlKclRrVmg4b29XWXhFdEhQcmtsQm1mejMtN3JfSVhEanNaazNoSnBEcElGQ1Z0eVExcXEtdjJDaEk0VEtZeWNoRnJSODZYZFFSd1FQYUhCOFo3VjMtUExUNTljQ0FISHctNWMta2I3eEdjaFM3ZGdVR0VGbXNoMU96NWZJeldDUDQ1UFhfY1k5aFFmUzlNQ0kzejFVMnVHMmY?oc=5",
+    "time": "2026-12-09T22:01:42.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "Fed會議前市場觀望 台股欲振乏力下跌343點",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PeUlPWGlwUzBYMUlETXV3eXFkMHdDSWlXM3VDbnpFYmZweC12VWlET1ZKckloOERIS2hTLWU3cDBKemhVbk5Udms1OTc2dGpvX0NnWmcwTnI?oc=5",
+    "time": "2026-12-09T21:30:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "聯準會傳聲筒：Fed更鷹派 備戰長期抗通膨",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNT014Sm92Z2J5NHNrMFhWR2V5TmVyblVoUm5aSU5YSUJtQWVOWXlvUnZBZ0ZsSlRPREx1UWVhMWsxWTZPX3hScW5WbVk4VHA1Ukd1TWg2LTU3QjRzQm00ZzJoWnVFUjl4OFdkc1ZZMG56NGl6NDBZTHFBU3ktM1pQYjQ0aDNQOWdLNzQyVVVSZWhkRjI2TkVMMDdoTEF2UkNqNG1RYnVDNHUxX1FkZXJMQmpaOU5yWUlqUTQxZkxDNjY3a2pQdnByWWEtZGRuazN4SkFSbENsenNWcnM1aXVDcExSN3UtOHJPQXBycndKenl5Z19QVlFaV1JGZEQ5SDJ4ME42N1JpZl9uUjhodWpobWc5SFlIUW5TaHN4ZFNhOVRHZw?oc=5",
+    "time": "2026-12-09T19:43:45.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "市場靜待聯準會決策　歐股收紅",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZOV9tTTNlQXFZbzZMcEJ5Mk83UXI3dE9OQlM3Ulk3Mk9uOHJIS3p0eDdYQ2cxUzU2R1RxTExPUExsbm1wWnlRejNzc3JRa25Sa2VYelBrM0NyMnBDMjEw0gFkQVVfeXFMTU5scW5JQlppODBlTWxKdnZQWkhNN1dFSjgzSGZOdlptcEI3TU9STVU0X3hlVjZIa2lwend4WUU2OWZLT3U0NllHd01QdXhZYXhlTnRZeHJBN1huZ0tuM3liSExtbg?oc=5",
+    "time": "2026-12-09T17:30:07.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "投資人等待聯準會升息與輝達申報季財報 美股週三開盤走低、但科技股走揚",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQmtPM1J6ZEN0R1pNTVFZOHdPU2ozRDdlM2EwdzJZa3pubko3dVpiZk9MUkNfTjlWc3lTUWEtSlBYUXRabEhjZDJGYVo3cnBHNTNoQ3RpYWdLYml3UV84aU1kcnhHa2RoUWdRamc4aGl3MC03NHBIUTNPTE9JTzljdE1aUl9TUkc4OGRjdDZJaUdCUXJPUmx0VDFDU2lIMUJOS2NXVkJER2dDVVpGSHVSWEtfOHJSaTF3M2ptLWFyTTR5WFd6MGIxOG95ZnBFUlFWeENIRUc3TVYxR1F5WTdkUWFkemlfVHFYT25KaThVOE5jcmdVRVFuRFVSc3hnNjJsRzJUTW81Z2s4T2ZpUjB3Mm9fLVY4bWlZMUFTdmQwcm44azZHLVpKUnFGb1hNaXdtSmZkWkZTNElWZ2RPa3FudmM2TlhwcXZESWVGakhlUXdYZzNqUm1xR3M5bUR4R1FtazQ1b3lqQUZmbUxCRGN0elVLaVczSm5nUW5STExYRGE1Y2JMUGRBSjM5enFaNnFKWWVVRHRhU0RMdkdidzJ1NjBXRUNETWd2Y2hCbmhJTFFsUXV0b2ZYSU1xdDhRM0MtZWlNaXdhVVcwRjI3dkFoeFZwYTNOUQ?oc=5",
+    "time": "2026-12-09T14:35:42.000Z",
+    "tags": [
+     "利率",
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美聯準會估升息1碼 川普不悅喊「０根本沒通膨」",
+    "source": "東森新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nM1ZKUEdETnhBUGVqdk1Ocy1TaHBWVlVaZ3Vnd0tqZVNJT1luOHBucm4yV1l5Rm9neEFDX1g5ZEQxOVhvMU90czV4eVZ5bGxhLUZNYjgyOA?oc=5",
+    "time": "2026-12-09T14:31:00.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【台股盤中】等待聯準會決策 台股量縮觀望 一度挫近500點",
+    "source": "非凡新聞台",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQemRnMXhHU2ZHNHJYMzRGUFlPNTdEMTBoTmRNUUZQQ1dXMWlVN1pMdnhmRFlrYnNOa3ZhaE8xd3JmclYtQ29HWFZ4UmNXaXIyaVUzLTFNUERMbFhjQk5Mcg?oc=5",
+    "time": "2026-12-09T14:05:35.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "華爾街集體看走眼！美元指數創19個月新高 聯準會調升利率路徑",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOczhtaWpGc29NakJISWU0WmF0cHA1cEZtYmhUZDdRSXFUNGlBcUdYQXdWd0RocERnTXFiMkU3WW9KSWdDdXlpZlRoOWlNTDFlMTFWTk1tN0V5UE9CbXdOYl8wWGw0MjZtYkJCc1UzSjJ4ZnhPWmpqbGZiZmFRS0Q2Y0VsNUh0WElhSVVxTnRuN1dGdjB2c1lPU1RFc3dRc2JJV2xJQk1jZkcyb2RjYmgzdXdLVHBuei0zWS16RURYeWdSSlo4WjNpZlE2QVJweWNoa1VqcHpudUpUWVNZZFdmQjlsZl9GdkhMYVNPZnR3ZXFlVjh3bWVaNVREVmhGNUpQYnhCbVdRY3BUWGhWTGtGNDk3UlV1Smt4LTJSMFNCNEp0Q1g2NE5wLXRuT2pzdWJ3ei02UUZDajRSNUFKYnNQOWx5Z0Y3R25zajNWRXpRZUloQ2dZbDJkWExhbWdKams4VWRRQnc2QWg1bnkteTN4Q0JKTU1IU3dTazBjRWZMdk9ySG5kTXRXWHl6bjNmRTNGdDI5QUpNOF8?oc=5",
+    "time": "2026-12-09T13:53:51.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯準會決策牽動金價 貝萊德：若未如預期鷹派 黃金將迎關鍵轉折",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YMXp6bUpCUTZadFdLQm9Ub2ZEVS11cEZCakdzUGR2cW1kd0M5bXMwQVZqQWdfUmtscTVKdUw5aktwQXI2ZFNER2NMeVI4OGs?oc=5",
+    "time": "2026-12-09T11:51:06.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "科技股再承壓！AI前景不明、聯準會決策將至日股今下跌| 全球財經| 全球",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QRW16Zy14aVFSVGhSNENzNUIwQ3BrdWNXWmlYQkVUUWlzN1dWODVQXzlUR3ZrOXVyVzhhNkVGVnlpNmwzMGdqbGJXMVBnbGZ2?oc=5",
+    "time": "2026-12-09T07:55:20.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": true
+   }
+  ]
+ },
+ "meta": {
+  "code": "2330",
+  "name": "台積電",
+  "target": "2026-12-11",
+  "basedOn": "2026-12-09",
+  "closedDays": [
+   "2026-12-10"
+  ],
+  "isTech": true,
+  "fetchedAt": "2026-12-09T23:22:27.014Z",
+  "newsSince": "2026-12-09T13:30+08:00",
+  "timingOk": false,
+  "stale": [
+   "尚無 2026-12-09 晚間的台指期夜盤"
+  ],
+  "warnings": [
+   "⏰ 時序檢查未通過：尚無 2026-12-09 晚間的台指期夜盤。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
+  ],
+  "sources": [
+   {
+    "name": "證交所 STOCK_DAY（股票名稱）",
+    "url": "https://www.twse.com.tw/"
+   },
+   {
+    "name": "證交所 STOCK_DAY 個股日成交資訊（2 年）",
+    "url": "https://www.twse.com.tw/zh/trading/historical/stock-day.html"
+   },
+   {
+    "name": "證交所 T86 三大法人買賣超日報",
+    "url": "https://www.twse.com.tw/zh/trading/foreign/t86.html"
+   },
+   {
+    "name": "證交所 TWT93U 信用額度總量管制餘額表（借券賣出）",
+    "url": "https://www.twse.com.tw/zh/trading/margin/twt93u.html"
+   },
+   {
+    "name": "公開資訊觀測站 每月營業收入彙總表",
+    "url": "https://mopsov.twse.com.tw/mops/web/t21sc04_ifrs"
+   },
+   {
+    "name": "證交所 MI_MARGN 融資融券彙總",
+    "url": "https://www.twse.com.tw/zh/trading/margin/mi-margn.html"
+   },
+   {
+    "name": "證交所 BFI82U 三大法人買賣金額",
+    "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
+   },
+   {
+    "name": "Yahoo Finance 國際指數與匯率",
+    "url": "https://finance.yahoo.com/"
+   },
+   {
+    "name": "期交所即時行情（台指期日盤／夜盤）",
+    "url": "https://mis.taifex.com.tw/futures/"
+   },
+   {
+    "name": "期交所 OpenAPI 三大法人期貨部位",
+    "url": "https://openapi.taifex.com.tw/"
+   },
+   {
+    "name": "Google News 新聞標題（盤前新聞警示）",
+    "url": "https://news.google.com/"
+   }
+  ]
+ },
+ "indicators": {
+  "close": 2120,
+  "prevClose": 2130,
+  "changePct": -0.47,
+  "ma5": 2193,
+  "ma10": 2216,
+  "ma20": 2196,
+  "ma60": 2346.33,
+  "rsi14": 41,
+  "k": 33.7,
+  "d": 52.8,
+  "prevK": 46.6,
+  "prevD": 62.4,
+  "volumeRatio": 0.96,
+  "candle": {
+   "bodyPct": 0.47,
+   "upperShadowPct": 0.7,
+   "lowerShadowPct": 0.47
+  },
+  "high60": 2590,
+  "low60": 1970
+ },
+ "daily": [
+  {
+   "date": "2024-11-01",
+   "open": 996,
+   "high": 1030,
+   "low": 996,
+   "close": 1025,
+   "volume": 61545741
+  },
+  {
+   "date": "2024-11-04",
+   "open": 1030,
+   "high": 1045,
+   "low": 1025,
+   "close": 1040,
+   "volume": 28225506
+  },
+  {
+   "date": "2024-11-05",
+   "open": 1030,
+   "high": 1055,
+   "low": 1030,
+   "close": 1050,
+   "volume": 33407780
+  },
+  {
+   "date": "2024-11-06",
+   "open": 1050,
+   "high": 1080,
+   "low": 1040,
+   "close": 1060,
+   "volume": 59404980
+  },
+  {
+   "date": "2024-11-07",
+   "open": 1050,
+   "high": 1075,
+   "low": 1050,
+   "close": 1065,
+   "volume": 46030563
+  },
+  {
+   "date": "2024-11-08",
+   "open": 1085,
+   "high": 1090,
+   "low": 1080,
+   "close": 1090,
+   "volume": 38840413
+  },
+  {
+   "date": "2024-11-11",
+   "open": 1080,
+   "high": 1090,
+   "low": 1070,
+   "close": 1085,
+   "volume": 36630666
+  },
+  {
+   "date": "2024-11-12",
+   "open": 1060,
+   "high": 1065,
+   "low": 1050,
+   "close": 1050,
+   "volume": 54098799
+  },
+  {
+   "date": "2024-11-13",
+   "open": 1045,
+   "high": 1050,
+   "low": 1035,
+   "close": 1035,
+   "volume": 46420969
+  },
+  {
+   "date": "2024-11-14",
+   "open": 1030,
+   "high": 1040,
+   "low": 1025,
+   "close": 1035,
+   "volume": 49328914
+  },
+  {
+   "date": "2024-11-15",
+   "open": 1040,
+   "high": 1045,
+   "low": 1030,
+   "close": 1035,
+   "volume": 37405855
+  },
+  {
+   "date": "2024-11-18",
+   "open": 1030,
+   "high": 1035,
+   "low": 1020,
+   "close": 1025,
+   "volume": 33583180
+  },
+  {
+   "date": "2024-11-19",
+   "open": 1030,
+   "high": 1045,
+   "low": 1025,
+   "close": 1040,
+   "volume": 25497606
+  },
+  {
+   "date": "2024-11-20",
+   "open": 1045,
+   "high": 1050,
+   "low": 1020,
+   "close": 1025,
+   "volume": 40203197
+  },
+  {
+   "date": "2024-11-21",
+   "open": 1020,
+   "high": 1025,
+   "low": 1010,
+   "close": 1010,
+   "volume": 44679981
+  },
+  {
+   "date": "2024-11-22",
+   "open": 1035,
+   "high": 1050,
+   "low": 1035,
+   "close": 1040,
+   "volume": 32509453
+  },
+  {
+   "date": "2024-11-25",
+   "open": 1045,
+   "high": 1050,
+   "low": 1030,
+   "close": 1030,
+   "volume": 54443912
+  },
+  {
+   "date": "2024-11-26",
+   "open": 1015,
+   "high": 1020,
+   "low": 1010,
+   "close": 1010,
+   "volume": 31309332
+  },
+  {
+   "date": "2024-11-27",
+   "open": 1010,
+   "high": 1020,
+   "low": 1000,
+   "close": 1000,
+   "volume": 34602143
+  },
+  {
+   "date": "2024-11-28",
+   "open": 1005,
+   "high": 1005,
+   "low": 992,
+   "close": 1005,
+   "volume": 37166049
+  },
+  {
+   "date": "2024-11-29",
+   "open": 995,
+   "high": 1010,
+   "low": 994,
+   "close": 996,
+   "volume": 43621329
+  },
+  {
+   "date": "2024-12-02",
+   "open": 1020,
+   "high": 1040,
+   "low": 1015,
+   "close": 1035,
+   "volume": 33333423
+  },
+  {
+   "date": "2024-12-03",
+   "open": 1060,
+   "high": 1065,
+   "low": 1055,
+   "close": 1055,
+   "volume": 48632084
+  },
+  {
+   "date": "2024-12-04",
+   "open": 1065,
+   "high": 1070,
+   "low": 1055,
+   "close": 1070,
+   "volume": 35431584
+  },
+  {
+   "date": "2024-12-05",
+   "open": 1070,
+   "high": 1080,
+   "low": 1070,
+   "close": 1075,
+   "volume": 41293183
+  },
+  {
+   "date": "2024-12-06",
+   "open": 1075,
+   "high": 1080,
+   "low": 1060,
+   "close": 1065,
+   "volume": 32090124
+  },
+  {
+   "date": "2024-12-09",
+   "open": 1070,
+   "high": 1075,
+   "low": 1065,
+   "close": 1075,
+   "volume": 30255281
+  },
+  {
+   "date": "2024-12-10",
+   "open": 1070,
+   "high": 1075,
+   "low": 1060,
+   "close": 1065,
+   "volume": 32359253
+  },
+  {
+   "date": "2024-12-11",
+   "open": 1045,
+   "high": 1060,
+   "low": 1045,
+   "close": 1045,
+   "volume": 26948940
+  },
+  {
+   "date": "2024-12-12",
+   "open": 1060,
+   "high": 1065,
+   "low": 1055,
+   "close": 1060,
+   "volume": 26574460
+  },
+  {
+   "date": "2024-12-13",
+   "open": 1060,
+   "high": 1070,
+   "low": 1055,
+   "close": 1065,
+   "volume": 24329785
+  },
+  {
+   "date": "2024-12-16",
+   "open": 1085,
+   "high": 1085,
+   "low": 1075,
+   "close": 1085,
+   "volume": 43679921
+  },
+  {
+   "date": "2024-12-17",
+   "open": 1090,
+   "high": 1095,
+   "low": 1075,
+   "close": 1075,
+   "volume": 40033595
+  },
+  {
+   "date": "2024-12-18",
+   "open": 1075,
+   "high": 1090,
+   "low": 1070,
+   "close": 1085,
+   "volume": 47331164
+  },
+  {
+   "date": "2024-12-19",
+   "open": 1065,
+   "high": 1070,
+   "low": 1055,
+   "close": 1070,
+   "volume": 46126529
+  },
+  {
+   "date": "2024-12-20",
+   "open": 1060,
+   "high": 1060,
+   "low": 1035,
+   "close": 1035,
+   "volume": 56392109
+  },
+  {
+   "date": "2024-12-23",
+   "open": 1065,
+   "high": 1080,
+   "low": 1060,
+   "close": 1080,
+   "volume": 32800319
+  },
+  {
+   "date": "2024-12-24",
+   "open": 1095,
+   "high": 1095,
+   "low": 1080,
+   "close": 1080,
+   "volume": 30069757
+  },
+  {
+   "date": "2024-12-25",
+   "open": 1090,
+   "high": 1090,
+   "low": 1080,
+   "close": 1085,
+   "volume": 16186220
+  },
+  {
+   "date": "2024-12-26",
+   "open": 1085,
+   "high": 1090,
+   "low": 1085,
+   "close": 1085,
+   "volume": 15017636
+  },
+  {
+   "date": "2024-12-27",
+   "open": 1080,
+   "high": 1095,
+   "low": 1080,
+   "close": 1090,
+   "volume": 26151993
+  },
+  {
+   "date": "2024-12-30",
+   "open": 1090,
+   "high": 1095,
+   "low": 1085,
+   "close": 1090,
+   "volume": 27437455
+  },
+  {
+   "date": "2024-12-31",
+   "open": 1080,
+   "high": 1085,
+   "low": 1075,
+   "close": 1075,
+   "volume": 29239004
+  },
+  {
+   "date": "2025-01-02",
+   "open": 1070,
+   "high": 1075,
+   "low": 1055,
+   "close": 1065,
+   "volume": 45045125
+  },
+  {
+   "date": "2025-01-03",
+   "open": 1080,
+   "high": 1085,
+   "low": 1075,
+   "close": 1075,
+   "volume": 31244211
+  },
+  {
+   "date": "2025-01-06",
+   "open": 1100,
+   "high": 1125,
+   "low": 1095,
+   "close": 1125,
+   "volume": 77874801
+  },
+  {
+   "date": "2025-01-07",
+   "open": 1150,
+   "high": 1160,
+   "low": 1130,
+   "close": 1130,
+   "volume": 54691485
+  },
+  {
+   "date": "2025-01-08",
+   "open": 1110,
+   "high": 1130,
+   "low": 1105,
+   "close": 1105,
+   "volume": 49181518
+  },
+  {
+   "date": "2025-01-09",
+   "open": 1100,
+   "high": 1115,
+   "low": 1100,
+   "close": 1100,
+   "volume": 29916198
+  },
+  {
+   "date": "2025-01-10",
+   "open": 1100,
+   "high": 1110,
+   "low": 1100,
+   "close": 1100,
+   "volume": 24475751
+  },
+  {
+   "date": "2025-01-13",
+   "open": 1110,
+   "high": 1115,
+   "low": 1070,
+   "close": 1075,
+   "volume": 62629547
+  },
+  {
+   "date": "2025-01-14",
+   "open": 1085,
+   "high": 1090,
+   "low": 1075,
+   "close": 1090,
+   "volume": 31280235
+  },
+  {
+   "date": "2025-01-15",
+   "open": 1085,
+   "high": 1085,
+   "low": 1065,
+   "close": 1065,
+   "volume": 37966582
+  },
+  {
+   "date": "2025-01-16",
+   "open": 1095,
+   "high": 1115,
+   "low": 1090,
+   "close": 1105,
+   "volume": 49872673
+  },
+  {
+   "date": "2025-01-17",
+   "open": 1125,
+   "high": 1125,
+   "low": 1095,
+   "close": 1120,
+   "volume": 60857371
+  },
+  {
+   "date": "2025-01-20",
+   "open": 1125,
+   "high": 1135,
+   "low": 1120,
+   "close": 1120,
+   "volume": 32062171
+  },
+  {
+   "date": "2025-01-21",
+   "open": 1115,
+   "high": 1125,
+   "low": 1110,
+   "close": 1120,
+   "volume": 24368832
+  },
+  {
+   "date": "2025-01-22",
+   "open": 1140,
+   "high": 1150,
+   "low": 1135,
+   "close": 1135,
+   "volume": 45996696
+  },
+  {
+   "date": "2025-02-03",
+   "open": 1065,
+   "high": 1075,
+   "low": 1060,
+   "close": 1070,
+   "volume": 113031525
+  },
+  {
+   "date": "2025-02-04",
+   "open": 1085,
+   "high": 1100,
+   "low": 1080,
+   "close": 1095,
+   "volume": 57904652
+  },
+  {
+   "date": "2025-02-05",
+   "open": 1110,
+   "high": 1120,
+   "low": 1105,
+   "close": 1110,
+   "volume": 43082532
+  },
+  {
+   "date": "2025-02-06",
+   "open": 1120,
+   "high": 1120,
+   "low": 1105,
+   "close": 1115,
+   "volume": 33768196
+  },
+  {
+   "date": "2025-02-07",
+   "open": 1110,
+   "high": 1125,
+   "low": 1105,
+   "close": 1125,
+   "volume": 31107545
+  },
+  {
+   "date": "2025-02-10",
+   "open": 1125,
+   "high": 1125,
+   "low": 1095,
+   "close": 1105,
+   "volume": 31037109
+  },
+  {
+   "date": "2025-02-11",
+   "open": 1110,
+   "high": 1115,
+   "low": 1100,
+   "close": 1110,
+   "volume": 21023057
+  },
+  {
+   "date": "2025-02-12",
+   "open": 1110,
+   "high": 1115,
+   "low": 1100,
+   "close": 1100,
+   "volume": 26190392
+  },
+  {
+   "date": "2025-02-13",
+   "open": 1090,
+   "high": 1095,
+   "low": 1080,
+   "close": 1090,
+   "volume": 35681521
+  },
+  {
+   "date": "2025-02-14",
+   "open": 1065,
+   "high": 1070,
+   "low": 1060,
+   "close": 1060,
+   "volume": 73417323
+  },
+  {
+   "date": "2025-02-17",
+   "open": 1065,
+   "high": 1085,
+   "low": 1065,
+   "close": 1085,
+   "volume": 37215861
+  },
+  {
+   "date": "2025-02-18",
+   "open": 1085,
+   "high": 1100,
+   "low": 1080,
+   "close": 1100,
+   "volume": 24018940
+  },
+  {
+   "date": "2025-02-19",
+   "open": 1090,
+   "high": 1095,
+   "low": 1085,
+   "close": 1090,
+   "volume": 28756849
+  },
+  {
+   "date": "2025-02-20",
+   "open": 1080,
+   "high": 1085,
+   "low": 1070,
+   "close": 1080,
+   "volume": 31108197
+  },
+  {
+   "date": "2025-02-21",
+   "open": 1085,
+   "high": 1095,
+   "low": 1080,
+   "close": 1095,
+   "volume": 31480715
+  },
+  {
+   "date": "2025-02-24",
+   "open": 1080,
+   "high": 1085,
+   "low": 1075,
+   "close": 1075,
+   "volume": 33837606
+  },
+  {
+   "date": "2025-02-25",
+   "open": 1055,
+   "high": 1060,
+   "low": 1050,
+   "close": 1055,
+   "volume": 53174277
+  },
+  {
+   "date": "2025-02-26",
+   "open": 1045,
+   "high": 1060,
+   "low": 1045,
+   "close": 1060,
+   "volume": 42921499
+  },
+  {
+   "date": "2025-02-27",
+   "open": 1065,
+   "high": 1065,
+   "low": 1040,
+   "close": 1040,
+   "volume": 61646900
+  },
+  {
+   "date": "2025-03-03",
+   "open": 1000,
+   "high": 1020,
+   "low": 1000,
+   "close": 1020,
+   "volume": 73279419
+  },
+  {
+   "date": "2025-03-04",
+   "open": 996,
+   "high": 1010,
+   "low": 996,
+   "close": 1000,
+   "volume": 70879417
+  },
+  {
+   "date": "2025-03-05",
+   "open": 1020,
+   "high": 1030,
+   "low": 1015,
+   "close": 1020,
+   "volume": 45086222
+  },
+  {
+   "date": "2025-03-06",
+   "open": 1020,
+   "high": 1025,
+   "low": 1005,
+   "close": 1005,
+   "volume": 49318590
+  },
+  {
+   "date": "2025-03-07",
+   "open": 1005,
+   "high": 1010,
+   "low": 1000,
+   "close": 1005,
+   "volume": 50358724
+  },
+  {
+   "date": "2025-03-10",
+   "open": 1005,
+   "high": 1005,
+   "low": 992,
+   "close": 998,
+   "volume": 55410836
+  },
+  {
+   "date": "2025-03-11",
+   "open": 969,
+   "high": 979,
+   "low": 963,
+   "close": 971,
+   "volume": 58764791
+  },
+  {
+   "date": "2025-03-12",
+   "open": 980,
+   "high": 995,
+   "low": 976,
+   "close": 988,
+   "volume": 38527201
+  },
+  {
+   "date": "2025-03-13",
+   "open": 1000,
+   "high": 1005,
+   "low": 965,
+   "close": 965,
+   "volume": 42915696
+  },
+  {
+   "date": "2025-03-14",
+   "open": 965,
+   "high": 969,
+   "low": 955,
+   "close": 959,
+   "volume": 42394920
+  },
+  {
+   "date": "2025-03-17",
+   "open": 977,
+   "high": 985,
+   "low": 968,
+   "close": 970,
+   "volume": 35012870
+  },
+  {
+   "date": "2025-03-18",
+   "open": 976,
+   "high": 978,
+   "low": 968,
+   "close": 971,
+   "volume": 25716157
+  },
+  {
+   "date": "2025-03-19",
+   "open": 965,
+   "high": 967,
+   "low": 950,
+   "close": 952,
+   "volume": 43493556
+  },
+  {
+   "date": "2025-03-20",
+   "open": 978,
+   "high": 985,
+   "low": 971,
+   "close": 985,
+   "volume": 31993556
+  },
+  {
+   "date": "2025-03-21",
+   "open": 985,
+   "high": 987,
+   "low": 970,
+   "close": 972,
+   "volume": 46869716
+  },
+  {
+   "date": "2025-03-24",
+   "open": 986,
+   "high": 987,
+   "low": 972,
+   "close": 972,
+   "volume": 16866075
+  },
+  {
+   "date": "2025-03-25",
+   "open": 989,
+   "high": 995,
+   "low": 985,
+   "close": 990,
+   "volume": 28306040
+  },
+  {
+   "date": "2025-03-26",
+   "open": 995,
+   "high": 995,
+   "low": 980,
+   "close": 980,
+   "volume": 25939071
+  },
+  {
+   "date": "2025-03-27",
+   "open": 961,
+   "high": 964,
+   "low": 958,
+   "close": 958,
+   "volume": 44589770
+  },
+  {
+   "date": "2025-03-28",
+   "open": 946,
+   "high": 955,
+   "low": 946,
+   "close": 952,
+   "volume": 37802947
+  },
+  {
+   "date": "2025-03-31",
+   "open": 920,
+   "high": 924,
+   "low": 910,
+   "close": 910,
+   "volume": 59733510
+  },
+  {
+   "date": "2025-04-01",
+   "open": 929,
+   "high": 946,
+   "low": 925,
+   "close": 944,
+   "volume": 33673400
+  },
+  {
+   "date": "2025-04-02",
+   "open": 949,
+   "high": 952,
+   "low": 938,
+   "close": 942,
+   "volume": 28201820
+  },
+  {
+   "date": "2025-04-07",
+   "open": 848,
+   "high": 848,
+   "low": 848,
+   "close": 848,
+   "volume": 37652704
+  },
+  {
+   "date": "2025-04-08",
+   "open": 797,
+   "high": 843,
+   "low": 797,
+   "close": 816,
+   "volume": 136580582
+  },
+  {
+   "date": "2025-04-09",
+   "open": 809,
+   "high": 826,
+   "low": 780,
+   "close": 785,
+   "volume": 122044966
+  },
+  {
+   "date": "2025-04-10",
+   "open": 863,
+   "high": 863,
+   "low": 863,
+   "close": 863,
+   "volume": 28397160
+  },
+  {
+   "date": "2025-04-11",
+   "open": 848,
+   "high": 889,
+   "low": 836,
+   "close": 889,
+   "volume": 81264878
+  },
+  {
+   "date": "2025-04-14",
+   "open": 895,
+   "high": 903,
+   "low": 865,
+   "close": 865,
+   "volume": 72625129
+  },
+  {
+   "date": "2025-04-15",
+   "open": 874,
+   "high": 879,
+   "low": 865,
+   "close": 877,
+   "volume": 35642588
+  },
+  {
+   "date": "2025-04-16",
+   "open": 867,
+   "high": 869,
+   "low": 852,
+   "close": 855,
+   "volume": 47199014
+  },
+  {
+   "date": "2025-04-17",
+   "open": 849,
+   "high": 856,
+   "low": 842,
+   "close": 847,
+   "volume": 36449601
+  },
+  {
+   "date": "2025-04-18",
+   "open": 853,
+   "high": 858,
+   "low": 850,
+   "close": 850,
+   "volume": 23249139
+  },
+  {
+   "date": "2025-04-21",
+   "open": 844,
+   "high": 847,
+   "low": 832,
+   "close": 835,
+   "volume": 20672773
+  },
+  {
+   "date": "2025-04-22",
+   "open": 826,
+   "high": 829,
+   "low": 816,
+   "close": 816,
+   "volume": 32057642
+  },
+  {
+   "date": "2025-04-23",
+   "open": 853,
+   "high": 873,
+   "low": 848,
+   "close": 873,
+   "volume": 40685613
+  },
+  {
+   "date": "2025-04-24",
+   "open": 886,
+   "high": 886,
+   "low": 859,
+   "close": 864,
+   "volume": 34499991
+  },
+  {
+   "date": "2025-04-25",
+   "open": 900,
+   "high": 901,
+   "low": 886,
+   "close": 888,
+   "volume": 39651775
+  },
+  {
+   "date": "2025-04-28",
+   "open": 898,
+   "high": 898,
+   "low": 893,
+   "close": 897,
+   "volume": 25396543
+  },
+  {
+   "date": "2025-04-29",
+   "open": 897,
+   "high": 902,
+   "low": 893,
+   "close": 902,
+   "volume": 31146996
+  },
+  {
+   "date": "2025-04-30",
+   "open": 901,
+   "high": 908,
+   "low": 899,
+   "close": 908,
+   "volume": 39204833
+  },
+  {
+   "date": "2025-05-02",
+   "open": 938,
+   "high": 950,
+   "low": 932,
+   "close": 950,
+   "volume": 48129292
+  },
+  {
+   "date": "2025-05-05",
+   "open": 956,
+   "high": 957,
+   "low": 923,
+   "close": 938,
+   "volume": 56516129
+  },
+  {
+   "date": "2025-05-06",
+   "open": 916,
+   "high": 930,
+   "low": 916,
+   "close": 920,
+   "volume": 43358708
+  },
+  {
+   "date": "2025-05-07",
+   "open": 925,
+   "high": 932,
+   "low": 911,
+   "close": 928,
+   "volume": 39021595
+  },
+  {
+   "date": "2025-05-08",
+   "open": 933,
+   "high": 939,
+   "low": 918,
+   "close": 918,
+   "volume": 30777988
+  },
+  {
+   "date": "2025-05-09",
+   "open": 938,
+   "high": 949,
+   "low": 934,
+   "close": 949,
+   "volume": 40878730
+  },
+  {
+   "date": "2025-05-12",
+   "open": 954,
+   "high": 962,
+   "low": 952,
+   "close": 957,
+   "volume": 25668469
+  },
+  {
+   "date": "2025-05-13",
+   "open": 990,
+   "high": 990,
+   "low": 969,
+   "close": 969,
+   "volume": 50960522
+  },
+  {
+   "date": "2025-05-14",
+   "open": 990,
+   "high": 999,
+   "low": 988,
+   "close": 999,
+   "volume": 55061671
+  },
+  {
+   "date": "2025-05-15",
+   "open": 1000,
+   "high": 1000,
+   "low": 993,
+   "close": 993,
+   "volume": 28518212
+  },
+  {
+   "date": "2025-05-16",
+   "open": 991,
+   "high": 998,
+   "low": 989,
+   "close": 998,
+   "volume": 18079325
+  },
+  {
+   "date": "2025-05-19",
+   "open": 993,
+   "high": 994,
+   "low": 980,
+   "close": 984,
+   "volume": 21936885
+  },
+  {
+   "date": "2025-05-20",
+   "open": 991,
+   "high": 994,
+   "low": 978,
+   "close": 978,
+   "volume": 24317788
+  },
+  {
+   "date": "2025-05-21",
+   "open": 986,
+   "high": 999,
+   "low": 983,
+   "close": 990,
+   "volume": 27677478
+  },
+  {
+   "date": "2025-05-22",
+   "open": 988,
+   "high": 988,
+   "low": 979,
+   "close": 982,
+   "volume": 19671417
+  },
+  {
+   "date": "2025-05-23",
+   "open": 993,
+   "high": 993,
+   "low": 975,
+   "close": 984,
+   "volume": 23744132
+  },
+  {
+   "date": "2025-05-26",
+   "open": 975,
+   "high": 984,
+   "low": 975,
+   "close": 976,
+   "volume": 20906797
+  },
+  {
+   "date": "2025-05-27",
+   "open": 971,
+   "high": 975,
+   "low": 961,
+   "close": 965,
+   "volume": 29843876
+  },
+  {
+   "date": "2025-05-28",
+   "open": 984,
+   "high": 985,
+   "low": 967,
+   "close": 967,
+   "volume": 31929816
+  },
+  {
+   "date": "2025-05-29",
+   "open": 986,
+   "high": 986,
+   "low": 967,
+   "close": 967,
+   "volume": 64850290
+  },
+  {
+   "date": "2025-06-02",
+   "open": 958,
+   "high": 961,
+   "low": 946,
+   "close": 946,
+   "volume": 40608468
+  },
+  {
+   "date": "2025-06-03",
+   "open": 960,
+   "high": 965,
+   "low": 950,
+   "close": 950,
+   "volume": 27482916
+  },
+  {
+   "date": "2025-06-04",
+   "open": 974,
+   "high": 990,
+   "low": 970,
+   "close": 990,
+   "volume": 43196396
+  },
+  {
+   "date": "2025-06-05",
+   "open": 1000,
+   "high": 1000,
+   "low": 991,
+   "close": 998,
+   "volume": 27047750
+  },
+  {
+   "date": "2025-06-06",
+   "open": 997,
+   "high": 997,
+   "low": 991,
+   "close": 995,
+   "volume": 18797346
+  },
+  {
+   "date": "2025-06-09",
+   "open": 1005,
+   "high": 1010,
+   "low": 1000,
+   "close": 1005,
+   "volume": 23952041
+  },
+  {
+   "date": "2025-06-10",
+   "open": 1025,
+   "high": 1050,
+   "low": 1020,
+   "close": 1045,
+   "volume": 55353908
+  },
+  {
+   "date": "2025-06-11",
+   "open": 1065,
+   "high": 1070,
+   "low": 1055,
+   "close": 1065,
+   "volume": 46137188
+  },
+  {
+   "date": "2025-06-12",
+   "open": 1055,
+   "high": 1060,
+   "low": 1045,
+   "close": 1045,
+   "volume": 28661875
+  },
+  {
+   "date": "2025-06-13",
+   "open": 1040,
+   "high": 1040,
+   "low": 1025,
+   "close": 1030,
+   "volume": 31371948
+  },
+  {
+   "date": "2025-06-16",
+   "open": 1030,
+   "high": 1030,
+   "low": 1015,
+   "close": 1025,
+   "volume": 31257555
+  },
+  {
+   "date": "2025-06-17",
+   "open": 1040,
+   "high": 1050,
+   "low": 1035,
+   "close": 1045,
+   "volume": 30890431
+  },
+  {
+   "date": "2025-06-18",
+   "open": 1040,
+   "high": 1055,
+   "low": 1030,
+   "close": 1055,
+   "volume": 41740374
+  },
+  {
+   "date": "2025-06-19",
+   "open": 1045,
+   "high": 1045,
+   "low": 1030,
+   "close": 1035,
+   "volume": 25354905
+  },
+  {
+   "date": "2025-06-20",
+   "open": 1030,
+   "high": 1055,
+   "low": 1025,
+   "close": 1055,
+   "volume": 67241164
+  },
+  {
+   "date": "2025-06-23",
+   "open": 1025,
+   "high": 1030,
+   "low": 1015,
+   "close": 1020,
+   "volume": 33543038
+  },
+  {
+   "date": "2025-06-24",
+   "open": 1045,
+   "high": 1050,
+   "low": 1040,
+   "close": 1050,
+   "volume": 30105394
+  },
+  {
+   "date": "2025-06-25",
+   "open": 1060,
+   "high": 1070,
+   "low": 1055,
+   "close": 1070,
+   "volume": 44519173
+  },
+  {
+   "date": "2025-06-26",
+   "open": 1075,
+   "high": 1080,
+   "low": 1065,
+   "close": 1075,
+   "volume": 39534708
+  },
+  {
+   "date": "2025-06-27",
+   "open": 1070,
+   "high": 1080,
+   "low": 1060,
+   "close": 1080,
+   "volume": 34877892
+  },
+  {
+   "date": "2025-06-30",
+   "open": 1075,
+   "high": 1080,
+   "low": 1060,
+   "close": 1060,
+   "volume": 35763093
+  },
+  {
+   "date": "2025-07-01",
+   "open": 1080,
+   "high": 1095,
+   "low": 1075,
+   "close": 1085,
+   "volume": 52818889
+  },
+  {
+   "date": "2025-07-02",
+   "open": 1075,
+   "high": 1085,
+   "low": 1070,
+   "close": 1085,
+   "volume": 24453697
+  },
+  {
+   "date": "2025-07-03",
+   "open": 1105,
+   "high": 1105,
+   "low": 1090,
+   "close": 1090,
+   "volume": 39719503
+  },
+  {
+   "date": "2025-07-04",
+   "open": 1095,
+   "high": 1100,
+   "low": 1080,
+   "close": 1085,
+   "volume": 23556842
+  },
+  {
+   "date": "2025-07-07",
+   "open": 1080,
+   "high": 1085,
+   "low": 1070,
+   "close": 1080,
+   "volume": 19949311
+  },
+  {
+   "date": "2025-07-08",
+   "open": 1070,
+   "high": 1080,
+   "low": 1065,
+   "close": 1080,
+   "volume": 29944918
+  },
+  {
+   "date": "2025-07-09",
+   "open": 1070,
+   "high": 1090,
+   "low": 1065,
+   "close": 1090,
+   "volume": 25899845
+  },
+  {
+   "date": "2025-07-10",
+   "open": 1095,
+   "high": 1100,
+   "low": 1090,
+   "close": 1100,
+   "volume": 23947482
+  },
+  {
+   "date": "2025-07-11",
+   "open": 1095,
+   "high": 1100,
+   "low": 1090,
+   "close": 1100,
+   "volume": 30615792
+  },
+  {
+   "date": "2025-07-14",
+   "open": 1100,
+   "high": 1100,
+   "low": 1085,
+   "close": 1095,
+   "volume": 29975913
+  },
+  {
+   "date": "2025-07-15",
+   "open": 1095,
+   "high": 1115,
+   "low": 1090,
+   "close": 1110,
+   "volume": 49458466
+  },
+  {
+   "date": "2025-07-16",
+   "open": 1120,
+   "high": 1130,
+   "low": 1120,
+   "close": 1130,
+   "volume": 34513639
+  },
+  {
+   "date": "2025-07-17",
+   "open": 1130,
+   "high": 1135,
+   "low": 1115,
+   "close": 1130,
+   "volume": 36971364
+  },
+  {
+   "date": "2025-07-18",
+   "open": 1155,
+   "high": 1160,
+   "low": 1145,
+   "close": 1155,
+   "volume": 50467755
+  },
+  {
+   "date": "2025-07-21",
+   "open": 1145,
+   "high": 1150,
+   "low": 1135,
+   "close": 1150,
+   "volume": 32374260
+  },
+  {
+   "date": "2025-07-22",
+   "open": 1145,
+   "high": 1160,
+   "low": 1130,
+   "close": 1130,
+   "volume": 54933274
+  },
+  {
+   "date": "2025-07-23",
+   "open": 1140,
+   "high": 1145,
+   "low": 1135,
+   "close": 1145,
+   "volume": 31360184
+  },
+  {
+   "date": "2025-07-24",
+   "open": 1150,
+   "high": 1155,
+   "low": 1145,
+   "close": 1145,
+   "volume": 16038287
+  },
+  {
+   "date": "2025-07-25",
+   "open": 1150,
+   "high": 1155,
+   "low": 1140,
+   "close": 1145,
+   "volume": 23026843
+  },
+  {
+   "date": "2025-07-28",
+   "open": 1155,
+   "high": 1160,
+   "low": 1145,
+   "close": 1145,
+   "volume": 23153187
+  },
+  {
+   "date": "2025-07-29",
+   "open": 1145,
+   "high": 1145,
+   "low": 1125,
+   "close": 1135,
+   "volume": 41471548
+  },
+  {
+   "date": "2025-07-30",
+   "open": 1150,
+   "high": 1160,
+   "low": 1145,
+   "close": 1155,
+   "volume": 37445435
+  },
+  {
+   "date": "2025-07-31",
+   "open": 1160,
+   "high": 1165,
+   "low": 1155,
+   "close": 1160,
+   "volume": 35986507
+  },
+  {
+   "date": "2025-08-01",
+   "open": 1145,
+   "high": 1150,
+   "low": 1130,
+   "close": 1140,
+   "volume": 45352225
+  },
+  {
+   "date": "2025-08-04",
+   "open": 1130,
+   "high": 1135,
+   "low": 1125,
+   "close": 1135,
+   "volume": 25256974
+  },
+  {
+   "date": "2025-08-05",
+   "open": 1145,
+   "high": 1150,
+   "low": 1140,
+   "close": 1150,
+   "volume": 20695955
+  },
+  {
+   "date": "2025-08-06",
+   "open": 1130,
+   "high": 1135,
+   "low": 1125,
+   "close": 1125,
+   "volume": 24015506
+  },
+  {
+   "date": "2025-08-07",
+   "open": 1160,
+   "high": 1180,
+   "low": 1155,
+   "close": 1180,
+   "volume": 64965686
+  },
+  {
+   "date": "2025-08-08",
+   "open": 1180,
+   "high": 1185,
+   "low": 1170,
+   "close": 1175,
+   "volume": 27434505
+  },
+  {
+   "date": "2025-08-11",
+   "open": 1170,
+   "high": 1195,
+   "low": 1165,
+   "close": 1180,
+   "volume": 37435809
+  },
+  {
+   "date": "2025-08-12",
+   "open": 1180,
+   "high": 1190,
+   "low": 1170,
+   "close": 1180,
+   "volume": 30137118
+  },
+  {
+   "date": "2025-08-13",
+   "open": 1185,
+   "high": 1200,
+   "low": 1185,
+   "close": 1200,
+   "volume": 39708109
+  },
+  {
+   "date": "2025-08-14",
+   "open": 1185,
+   "high": 1190,
+   "low": 1175,
+   "close": 1175,
+   "volume": 35269337
+  },
+  {
+   "date": "2025-08-15",
+   "open": 1175,
+   "high": 1185,
+   "low": 1170,
+   "close": 1180,
+   "volume": 23577178
+  },
+  {
+   "date": "2025-08-18",
+   "open": 1170,
+   "high": 1185,
+   "low": 1170,
+   "close": 1180,
+   "volume": 21182611
+  },
+  {
+   "date": "2025-08-19",
+   "open": 1180,
+   "high": 1185,
+   "low": 1175,
+   "close": 1185,
+   "volume": 22439999
+  },
+  {
+   "date": "2025-08-20",
+   "open": 1165,
+   "high": 1165,
+   "low": 1135,
+   "close": 1135,
+   "volume": 73148689
+  },
+  {
+   "date": "2025-08-21",
+   "open": 1140,
+   "high": 1155,
+   "low": 1140,
+   "close": 1150,
+   "volume": 25030476
+  },
+  {
+   "date": "2025-08-22",
+   "open": 1155,
+   "high": 1155,
+   "low": 1135,
+   "close": 1135,
+   "volume": 20220071
+  },
+  {
+   "date": "2025-08-25",
+   "open": 1165,
+   "high": 1180,
+   "low": 1160,
+   "close": 1170,
+   "volume": 27470807
+  },
+  {
+   "date": "2025-08-26",
+   "open": 1165,
+   "high": 1185,
+   "low": 1160,
+   "close": 1175,
+   "volume": 39495275
+  },
+  {
+   "date": "2025-08-27",
+   "open": 1190,
+   "high": 1190,
+   "low": 1180,
+   "close": 1190,
+   "volume": 23824689
+  },
+  {
+   "date": "2025-08-28",
+   "open": 1185,
+   "high": 1185,
+   "low": 1160,
+   "close": 1160,
+   "volume": 20960787
+  },
+  {
+   "date": "2025-08-29",
+   "open": 1180,
+   "high": 1185,
+   "low": 1160,
+   "close": 1160,
+   "volume": 21820054
+  },
+  {
+   "date": "2025-09-01",
+   "open": 1150,
+   "high": 1165,
+   "low": 1145,
+   "close": 1165,
+   "volume": 23022319
+  },
+  {
+   "date": "2025-09-02",
+   "open": 1170,
+   "high": 1175,
+   "low": 1155,
+   "close": 1160,
+   "volume": 14994018
+  },
+  {
+   "date": "2025-09-03",
+   "open": 1155,
+   "high": 1160,
+   "low": 1145,
+   "close": 1160,
+   "volume": 20211322
+  },
+  {
+   "date": "2025-09-04",
+   "open": 1170,
+   "high": 1175,
+   "low": 1160,
+   "close": 1160,
+   "volume": 25311450
+  },
+  {
+   "date": "2025-09-05",
+   "open": 1175,
+   "high": 1180,
+   "low": 1170,
+   "close": 1180,
+   "volume": 27931124
+  },
+  {
+   "date": "2025-09-08",
+   "open": 1195,
+   "high": 1195,
+   "low": 1180,
+   "close": 1180,
+   "volume": 28393035
+  },
+  {
+   "date": "2025-09-09",
+   "open": 1195,
+   "high": 1200,
+   "low": 1190,
+   "close": 1200,
+   "volume": 35720097
+  },
+  {
+   "date": "2025-09-10",
+   "open": 1220,
+   "high": 1230,
+   "low": 1215,
+   "close": 1225,
+   "volume": 43516678
+  },
+  {
+   "date": "2025-09-11",
+   "open": 1255,
+   "high": 1260,
+   "low": 1235,
+   "close": 1240,
+   "volume": 34811140
+  },
+  {
+   "date": "2025-09-12",
+   "open": 1255,
+   "high": 1260,
+   "low": 1250,
+   "close": 1260,
+   "volume": 28224895
+  },
+  {
+   "date": "2025-09-15",
+   "open": 1260,
+   "high": 1260,
+   "low": 1250,
+   "close": 1255,
+   "volume": 26019117
+  },
+  {
+   "date": "2025-09-16",
+   "open": 1265,
+   "high": 1285,
+   "low": 1260,
+   "close": 1280,
+   "volume": 42279997
+  },
+  {
+   "date": "2025-09-17",
+   "open": 1270,
+   "high": 1275,
+   "low": 1265,
+   "close": 1265,
+   "volume": 32019276
+  },
+  {
+   "date": "2025-09-18",
+   "open": 1275,
+   "high": 1285,
+   "low": 1265,
+   "close": 1285,
+   "volume": 26442220
+  },
+  {
+   "date": "2025-09-19",
+   "open": 1285,
+   "high": 1290,
+   "low": 1265,
+   "close": 1265,
+   "volume": 48894096
+  },
+  {
+   "date": "2025-09-22",
+   "open": 1270,
+   "high": 1295,
+   "low": 1270,
+   "close": 1295,
+   "volume": 30411595
+  },
+  {
+   "date": "2025-09-23",
+   "open": 1320,
+   "high": 1340,
+   "low": 1315,
+   "close": 1340,
+   "volume": 37523254
+  },
+  {
+   "date": "2025-09-24",
+   "open": 1350,
+   "high": 1355,
+   "low": 1325,
+   "close": 1340,
+   "volume": 47820358
+  },
+  {
+   "date": "2025-09-25",
+   "open": 1320,
+   "high": 1330,
+   "low": 1320,
+   "close": 1320,
+   "volume": 27800815
+  },
+  {
+   "date": "2025-09-26",
+   "open": 1310,
+   "high": 1315,
+   "low": 1295,
+   "close": 1300,
+   "volume": 29378983
+  },
+  {
+   "date": "2025-09-30",
+   "open": 1310,
+   "high": 1320,
+   "low": 1305,
+   "close": 1305,
+   "volume": 44853467
+  },
+  {
+   "date": "2025-10-01",
+   "open": 1325,
+   "high": 1350,
+   "low": 1325,
+   "close": 1325,
+   "volume": 36184828
+  },
+  {
+   "date": "2025-10-02",
+   "open": 1360,
+   "high": 1370,
+   "low": 1355,
+   "close": 1365,
+   "volume": 32693509
+  },
+  {
+   "date": "2025-10-03",
+   "open": 1365,
+   "high": 1400,
+   "low": 1365,
+   "close": 1400,
+   "volume": 34379158
+  },
+  {
+   "date": "2025-10-07",
+   "open": 1420,
+   "high": 1445,
+   "low": 1420,
+   "close": 1435,
+   "volume": 42424519
+  },
+  {
+   "date": "2025-10-08",
+   "open": 1410,
+   "high": 1420,
+   "low": 1405,
+   "close": 1415,
+   "volume": 27708676
+  },
+  {
+   "date": "2025-10-09",
+   "open": 1440,
+   "high": 1455,
+   "low": 1430,
+   "close": 1440,
+   "volume": 42507551
+  },
+  {
+   "date": "2025-10-13",
+   "open": 1390,
+   "high": 1420,
+   "low": 1390,
+   "close": 1415,
+   "volume": 60321869
+  },
+  {
+   "date": "2025-10-14",
+   "open": 1455,
+   "high": 1460,
+   "low": 1420,
+   "close": 1425,
+   "volume": 44821332
+  },
+  {
+   "date": "2025-10-15",
+   "open": 1435,
+   "high": 1465,
+   "low": 1425,
+   "close": 1465,
+   "volume": 45432176
+  },
+  {
+   "date": "2025-10-16",
+   "open": 1465,
+   "high": 1495,
+   "low": 1465,
+   "close": 1485,
+   "volume": 42490828
+  },
+  {
+   "date": "2025-10-17",
+   "open": 1455,
+   "high": 1465,
+   "low": 1450,
+   "close": 1450,
+   "volume": 43864962
+  },
+  {
+   "date": "2025-10-20",
+   "open": 1460,
+   "high": 1495,
+   "low": 1455,
+   "close": 1480,
+   "volume": 34972122
+  },
+  {
+   "date": "2025-10-21",
+   "open": 1485,
+   "high": 1500,
+   "low": 1480,
+   "close": 1480,
+   "volume": 37067269
+  },
+  {
+   "date": "2025-10-22",
+   "open": 1460,
+   "high": 1470,
+   "low": 1455,
+   "close": 1460,
+   "volume": 30679057
+  },
+  {
+   "date": "2025-10-23",
+   "open": 1440,
+   "high": 1455,
+   "low": 1435,
+   "close": 1450,
+   "volume": 26134949
+  },
+  {
+   "date": "2025-10-27",
+   "open": 1500,
+   "high": 1500,
+   "low": 1480,
+   "close": 1480,
+   "volume": 36024098
+  },
+  {
+   "date": "2025-10-28",
+   "open": 1480,
+   "high": 1490,
+   "low": 1470,
+   "close": 1475,
+   "volume": 35135504
+  },
+  {
+   "date": "2025-10-29",
+   "open": 1495,
+   "high": 1515,
+   "low": 1490,
+   "close": 1505,
+   "volume": 32775105
+  },
+  {
+   "date": "2025-10-30",
+   "open": 1515,
+   "high": 1520,
+   "low": 1500,
+   "close": 1505,
+   "volume": 30058497
+  },
+  {
+   "date": "2025-10-31",
+   "open": 1515,
+   "high": 1525,
+   "low": 1500,
+   "close": 1500,
+   "volume": 33838761
+  },
+  {
+   "date": "2025-11-03",
+   "open": 1510,
+   "high": 1520,
+   "low": 1490,
+   "close": 1510,
+   "volume": 30913479
+  },
+  {
+   "date": "2025-11-04",
+   "open": 1520,
+   "high": 1525,
+   "low": 1495,
+   "close": 1505,
+   "volume": 35922791
+  },
+  {
+   "date": "2025-11-05",
+   "open": 1480,
+   "high": 1485,
+   "low": 1455,
+   "close": 1460,
+   "volume": 63423241
+  },
+  {
+   "date": "2025-11-06",
+   "open": 1470,
+   "high": 1480,
+   "low": 1465,
+   "close": 1465,
+   "volume": 29955147
+  },
+  {
+   "date": "2025-11-07",
+   "open": 1460,
+   "high": 1465,
+   "low": 1455,
+   "close": 1460,
+   "volume": 23551721
+  },
+  {
+   "date": "2025-11-10",
+   "open": 1470,
+   "high": 1485,
+   "low": 1465,
+   "close": 1475,
+   "volume": 26579263
+  },
+  {
+   "date": "2025-11-11",
+   "open": 1490,
+   "high": 1495,
+   "low": 1465,
+   "close": 1465,
+   "volume": 24857058
+  },
+  {
+   "date": "2025-11-12",
+   "open": 1470,
+   "high": 1485,
+   "low": 1460,
+   "close": 1475,
+   "volume": 25998385
+  },
+  {
+   "date": "2025-11-13",
+   "open": 1460,
+   "high": 1470,
+   "low": 1460,
+   "close": 1460,
+   "volume": 23920639
+  },
+  {
+   "date": "2025-11-14",
+   "open": 1425,
+   "high": 1440,
+   "low": 1425,
+   "close": 1430,
+   "volume": 32778804
+  },
+  {
+   "date": "2025-11-17",
+   "open": 1450,
+   "high": 1460,
+   "low": 1445,
+   "close": 1445,
+   "volume": 34872653
+  },
+  {
+   "date": "2025-11-18",
+   "open": 1435,
+   "high": 1435,
+   "low": 1405,
+   "close": 1405,
+   "volume": 49856799
+  },
+  {
+   "date": "2025-11-19",
+   "open": 1400,
+   "high": 1415,
+   "low": 1395,
+   "close": 1395,
+   "volume": 42661060
+  },
+  {
+   "date": "2025-11-20",
+   "open": 1450,
+   "high": 1460,
+   "low": 1440,
+   "close": 1455,
+   "volume": 28295025
+  },
+  {
+   "date": "2025-11-21",
+   "open": 1395,
+   "high": 1405,
+   "low": 1385,
+   "close": 1385,
+   "volume": 64673494
+  },
+  {
+   "date": "2025-11-24",
+   "open": 1400,
+   "high": 1405,
+   "low": 1375,
+   "close": 1375,
+   "volume": 88861648
+  },
+  {
+   "date": "2025-11-25",
+   "open": 1425,
+   "high": 1425,
+   "low": 1405,
+   "close": 1415,
+   "volume": 31006765
+  },
+  {
+   "date": "2025-11-26",
+   "open": 1430,
+   "high": 1440,
+   "low": 1425,
+   "close": 1440,
+   "volume": 31659935
+  },
+  {
+   "date": "2025-11-27",
+   "open": 1450,
+   "high": 1455,
+   "low": 1430,
+   "close": 1435,
+   "volume": 24202285
+  },
+  {
+   "date": "2025-11-28",
+   "open": 1440,
+   "high": 1455,
+   "low": 1435,
+   "close": 1440,
+   "volume": 26130506
+  },
+  {
+   "date": "2025-12-01",
+   "open": 1445,
+   "high": 1445,
+   "low": 1410,
+   "close": 1410,
+   "volume": 33722188
+  },
+  {
+   "date": "2025-12-02",
+   "open": 1430,
+   "high": 1440,
+   "low": 1420,
+   "close": 1430,
+   "volume": 27923064
+  },
+  {
+   "date": "2025-12-03",
+   "open": 1440,
+   "high": 1450,
+   "low": 1435,
+   "close": 1450,
+   "volume": 25462840
+  },
+  {
+   "date": "2025-12-04",
+   "open": 1445,
+   "high": 1450,
+   "low": 1430,
+   "close": 1445,
+   "volume": 21934952
+  },
+  {
+   "date": "2025-12-05",
+   "open": 1445,
+   "high": 1460,
+   "low": 1440,
+   "close": 1460,
+   "volume": 22539737
+  },
+  {
+   "date": "2025-12-08",
+   "open": 1465,
+   "high": 1495,
+   "low": 1460,
+   "close": 1495,
+   "volume": 27405663
+  },
+  {
+   "date": "2025-12-09",
+   "open": 1495,
+   "high": 1500,
+   "low": 1480,
+   "close": 1480,
+   "volume": 27555343
+  },
+  {
+   "date": "2025-12-10",
+   "open": 1490,
+   "high": 1505,
+   "low": 1485,
+   "close": 1505,
+   "volume": 26387641
+  },
+  {
+   "date": "2025-12-11",
+   "open": 1510,
+   "high": 1515,
+   "low": 1465,
+   "close": 1470,
+   "volume": 31820417
+  },
+  {
+   "date": "2025-12-12",
+   "open": 1475,
+   "high": 1485,
+   "low": 1470,
+   "close": 1480,
+   "volume": 24025183
+  },
+  {
+   "date": "2025-12-15",
+   "open": 1450,
+   "high": 1455,
+   "low": 1445,
+   "close": 1450,
+   "volume": 28160888
+  },
+  {
+   "date": "2025-12-16",
+   "open": 1435,
+   "high": 1445,
+   "low": 1425,
+   "close": 1435,
+   "volume": 36751412
+  },
+  {
+   "date": "2025-12-17",
+   "open": 1435,
+   "high": 1445,
+   "low": 1425,
+   "close": 1430,
+   "volume": 33103549
+  },
+  {
+   "date": "2025-12-18",
+   "open": 1420,
+   "high": 1435,
+   "low": 1415,
+   "close": 1430,
+   "volume": 33103697
+  },
+  {
+   "date": "2025-12-19",
+   "open": 1455,
+   "high": 1455,
+   "low": 1430,
+   "close": 1430,
+   "volume": 42614140
+  },
+  {
+   "date": "2025-12-22",
+   "open": 1465,
+   "high": 1470,
+   "low": 1455,
+   "close": 1465,
+   "volume": 23919483
+  },
+  {
+   "date": "2025-12-23",
+   "open": 1475,
+   "high": 1490,
+   "low": 1470,
+   "close": 1490,
+   "volume": 22337117
+  },
+  {
+   "date": "2025-12-24",
+   "open": 1495,
+   "high": 1500,
+   "low": 1485,
+   "close": 1495,
+   "volume": 13707427
+  },
+  {
+   "date": "2025-12-26",
+   "open": 1505,
+   "high": 1510,
+   "low": 1495,
+   "close": 1510,
+   "volume": 20806344
+  },
+  {
+   "date": "2025-12-29",
+   "open": 1515,
+   "high": 1530,
+   "low": 1510,
+   "close": 1530,
+   "volume": 24010398
+  },
+  {
+   "date": "2025-12-30",
+   "open": 1515,
+   "high": 1530,
+   "low": 1510,
+   "close": 1520,
+   "volume": 21819219
+  },
+  {
+   "date": "2025-12-31",
+   "open": 1520,
+   "high": 1550,
+   "low": 1515,
+   "close": 1550,
+   "volume": 31389568
+  },
+  {
+   "date": "2026-01-02",
+   "open": 1555,
+   "high": 1585,
+   "low": 1545,
+   "close": 1585,
+   "volume": 39836425
+  },
+  {
+   "date": "2026-01-05",
+   "open": 1630,
+   "high": 1695,
+   "low": 1625,
+   "close": 1670,
+   "volume": 76182999
+  },
+  {
+   "date": "2026-01-06",
+   "open": 1645,
+   "high": 1705,
+   "low": 1645,
+   "close": 1705,
+   "volume": 54073389
+  },
+  {
+   "date": "2026-01-07",
+   "open": 1665,
+   "high": 1685,
+   "low": 1665,
+   "close": 1675,
+   "volume": 54807595
+  },
+  {
+   "date": "2026-01-08",
+   "open": 1660,
+   "high": 1700,
+   "low": 1655,
+   "close": 1685,
+   "volume": 31485749
+  },
+  {
+   "date": "2026-01-09",
+   "open": 1665,
+   "high": 1700,
+   "low": 1655,
+   "close": 1680,
+   "volume": 42191307
+  },
+  {
+   "date": "2026-01-12",
+   "open": 1700,
+   "high": 1705,
+   "low": 1690,
+   "close": 1690,
+   "volume": 34556660
+  },
+  {
+   "date": "2026-01-13",
+   "open": 1720,
+   "high": 1720,
+   "low": 1700,
+   "close": 1710,
+   "volume": 34064122
+  },
+  {
+   "date": "2026-01-14",
+   "open": 1705,
+   "high": 1715,
+   "low": 1700,
+   "close": 1710,
+   "volume": 33253803
+  },
+  {
+   "date": "2026-01-15",
+   "open": 1685,
+   "high": 1700,
+   "low": 1680,
+   "close": 1690,
+   "volume": 41703827
+  },
+  {
+   "date": "2026-01-16",
+   "open": 1735,
+   "high": 1750,
+   "low": 1710,
+   "close": 1740,
+   "volume": 58108842
+  },
+  {
+   "date": "2026-01-19",
+   "open": 1725,
+   "high": 1780,
+   "low": 1725,
+   "close": 1760,
+   "volume": 32242493
+  },
+  {
+   "date": "2026-01-20",
+   "open": 1740,
+   "high": 1775,
+   "low": 1740,
+   "close": 1775,
+   "volume": 32687106
+  },
+  {
+   "date": "2026-01-21",
+   "open": 1745,
+   "high": 1765,
+   "low": 1740,
+   "close": 1740,
+   "volume": 50745376
+  },
+  {
+   "date": "2026-01-22",
+   "open": 1765,
+   "high": 1770,
+   "low": 1750,
+   "close": 1760,
+   "volume": 34437982
+  },
+  {
+   "date": "2026-01-23",
+   "open": 1770,
+   "high": 1775,
+   "low": 1750,
+   "close": 1770,
+   "volume": 29676301
+  },
+  {
+   "date": "2026-01-26",
+   "open": 1765,
+   "high": 1785,
+   "low": 1755,
+   "close": 1755,
+   "volume": 25989274
+  },
+  {
+   "date": "2026-01-27",
+   "open": 1760,
+   "high": 1785,
+   "low": 1755,
+   "close": 1780,
+   "volume": 32183611
+  },
+  {
+   "date": "2026-01-28",
+   "open": 1790,
+   "high": 1820,
+   "low": 1790,
+   "close": 1820,
+   "volume": 31327933
+  },
+  {
+   "date": "2026-01-29",
+   "open": 1830,
+   "high": 1835,
+   "low": 1800,
+   "close": 1805,
+   "volume": 36079326
+  },
+  {
+   "date": "2026-01-30",
+   "open": 1790,
+   "high": 1800,
+   "low": 1775,
+   "close": 1775,
+   "volume": 46341867
+  },
+  {
+   "date": "2026-02-02",
+   "open": 1750,
+   "high": 1765,
+   "low": 1745,
+   "close": 1765,
+   "volume": 33342359
+  },
+  {
+   "date": "2026-02-03",
+   "open": 1810,
+   "high": 1810,
+   "low": 1785,
+   "close": 1800,
+   "volume": 30386718
+  },
+  {
+   "date": "2026-02-04",
+   "open": 1785,
+   "high": 1805,
+   "low": 1775,
+   "close": 1785,
+   "volume": 29087857
+  },
+  {
+   "date": "2026-02-05",
+   "open": 1765,
+   "high": 1780,
+   "low": 1760,
+   "close": 1765,
+   "volume": 28974303
+  },
+  {
+   "date": "2026-02-06",
+   "open": 1745,
+   "high": 1780,
+   "low": 1740,
+   "close": 1780,
+   "volume": 36484181
+  },
+  {
+   "date": "2026-02-09",
+   "open": 1830,
+   "high": 1835,
+   "low": 1815,
+   "close": 1815,
+   "volume": 40350444
+  },
+  {
+   "date": "2026-02-10",
+   "open": 1845,
+   "high": 1880,
+   "low": 1840,
+   "close": 1880,
+   "volume": 45674475
+  },
+  {
+   "date": "2026-02-11",
+   "open": 1880,
+   "high": 1925,
+   "low": 1875,
+   "close": 1915,
+   "volume": 44684131
+  },
+  {
+   "date": "2026-02-23",
+   "open": 1900,
+   "high": 1935,
+   "low": 1900,
+   "close": 1900,
+   "volume": 80768993
+  },
+  {
+   "date": "2026-02-24",
+   "open": 1915,
+   "high": 1975,
+   "low": 1915,
+   "close": 1965,
+   "volume": 44316733
+  },
+  {
+   "date": "2026-02-25",
+   "open": 1995,
+   "high": 2025,
+   "low": 1995,
+   "close": 2015,
+   "volume": 47398835
+  },
+  {
+   "date": "2026-02-26",
+   "open": 2000,
+   "high": 2010,
+   "low": 1995,
+   "close": 1995,
+   "volume": 74411249
+  },
+  {
+   "date": "2026-03-02",
+   "open": 1940,
+   "high": 1995,
+   "low": 1940,
+   "close": 1975,
+   "volume": 57404594
+  },
+  {
+   "date": "2026-03-03",
+   "open": 1970,
+   "high": 1980,
+   "low": 1935,
+   "close": 1935,
+   "volume": 54577298
+  },
+  {
+   "date": "2026-03-04",
+   "open": 1895,
+   "high": 1910,
+   "low": 1865,
+   "close": 1865,
+   "volume": 84647010
+  },
+  {
+   "date": "2026-03-05",
+   "open": 1940,
+   "high": 1960,
+   "low": 1895,
+   "close": 1900,
+   "volume": 56489914
+  },
+  {
+   "date": "2026-03-06",
+   "open": 1880,
+   "high": 1900,
+   "low": 1880,
+   "close": 1890,
+   "volume": 34307388
+  },
+  {
+   "date": "2026-03-09",
+   "open": 1775,
+   "high": 1810,
+   "low": 1770,
+   "close": 1810,
+   "volume": 94441296
+  },
+  {
+   "date": "2026-03-10",
+   "open": 1870,
+   "high": 1890,
+   "low": 1830,
+   "close": 1850,
+   "volume": 46926862
+  },
+  {
+   "date": "2026-03-11",
+   "open": 1885,
+   "high": 1950,
+   "low": 1875,
+   "close": 1940,
+   "volume": 39238328
+  },
+  {
+   "date": "2026-03-12",
+   "open": 1900,
+   "high": 1915,
+   "low": 1885,
+   "close": 1885,
+   "volume": 40662382
+  },
+  {
+   "date": "2026-03-13",
+   "open": 1840,
+   "high": 1885,
+   "low": 1840,
+   "close": 1865,
+   "volume": 36317450
+  },
+  {
+   "date": "2026-03-16",
+   "open": 1875,
+   "high": 1880,
+   "low": 1845,
+   "close": 1845,
+   "volume": 35401289
+  },
+  {
+   "date": "2026-03-17",
+   "open": 1875,
+   "high": 1880,
+   "low": 1860,
+   "close": 1870,
+   "volume": 26754183
+  },
+  {
+   "date": "2026-03-18",
+   "open": 1900,
+   "high": 1910,
+   "low": 1890,
+   "close": 1905,
+   "volume": 25694925
+  },
+  {
+   "date": "2026-03-19",
+   "open": 1875,
+   "high": 1880,
+   "low": 1850,
+   "close": 1850,
+   "volume": 38750629
+  },
+  {
+   "date": "2026-03-20",
+   "open": 1860,
+   "high": 1870,
+   "low": 1840,
+   "close": 1840,
+   "volume": 53705722
+  },
+  {
+   "date": "2026-03-23",
+   "open": 1790,
+   "high": 1815,
+   "low": 1785,
+   "close": 1810,
+   "volume": 41950478
+  },
+  {
+   "date": "2026-03-24",
+   "open": 1850,
+   "high": 1850,
+   "low": 1800,
+   "close": 1810,
+   "volume": 30569936
+  },
+  {
+   "date": "2026-03-25",
+   "open": 1865,
+   "high": 1875,
+   "low": 1845,
+   "close": 1845,
+   "volume": 46664345
+  },
+  {
+   "date": "2026-03-26",
+   "open": 1850,
+   "high": 1865,
+   "low": 1840,
+   "close": 1840,
+   "volume": 24634887
+  },
+  {
+   "date": "2026-03-27",
+   "open": 1805,
+   "high": 1825,
+   "low": 1800,
+   "close": 1820,
+   "volume": 33883223
+  },
+  {
+   "date": "2026-03-30",
+   "open": 1780,
+   "high": 1800,
+   "low": 1780,
+   "close": 1780,
+   "volume": 46272405
+  },
+  {
+   "date": "2026-03-31",
+   "open": 1775,
+   "high": 1790,
+   "low": 1760,
+   "close": 1760,
+   "volume": 75832456
+  },
+  {
+   "date": "2026-04-01",
+   "open": 1840,
+   "high": 1855,
+   "low": 1830,
+   "close": 1855,
+   "volume": 46457423
+  },
+  {
+   "date": "2026-04-02",
+   "open": 1865,
+   "high": 1865,
+   "low": 1805,
+   "close": 1810,
+   "volume": 29332490
+  },
+  {
+   "date": "2026-04-07",
+   "open": 1850,
+   "high": 1860,
+   "low": 1835,
+   "close": 1860,
+   "volume": 19895445
+  },
+  {
+   "date": "2026-04-08",
+   "open": 1935,
+   "high": 1950,
+   "low": 1925,
+   "close": 1950,
+   "volume": 53813263
+  },
+  {
+   "date": "2026-04-09",
+   "open": 1945,
+   "high": 1955,
+   "low": 1930,
+   "close": 1955,
+   "volume": 36054784
+  },
+  {
+   "date": "2026-04-10",
+   "open": 1975,
+   "high": 2000,
+   "low": 1970,
+   "close": 2000,
+   "volume": 39096242
+  },
+  {
+   "date": "2026-04-13",
+   "open": 1985,
+   "high": 1995,
+   "low": 1975,
+   "close": 1990,
+   "volume": 31882568
+  },
+  {
+   "date": "2026-04-14",
+   "open": 2015,
+   "high": 2055,
+   "low": 2010,
+   "close": 2055,
+   "volume": 46188401
+  },
+  {
+   "date": "2026-04-15",
+   "open": 2065,
+   "high": 2100,
+   "low": 2060,
+   "close": 2080,
+   "volume": 46824833
+  },
+  {
+   "date": "2026-04-16",
+   "open": 2080,
+   "high": 2090,
+   "low": 2055,
+   "close": 2085,
+   "volume": 35974352
+  },
+  {
+   "date": "2026-04-17",
+   "open": 2055,
+   "high": 2060,
+   "low": 2030,
+   "close": 2030,
+   "volume": 44433257
+  },
+  {
+   "date": "2026-04-20",
+   "open": 2030,
+   "high": 2055,
+   "low": 2025,
+   "close": 2025,
+   "volume": 30566172
+  },
+  {
+   "date": "2026-04-21",
+   "open": 2050,
+   "high": 2075,
+   "low": 2045,
+   "close": 2050,
+   "volume": 28055761
+  },
+  {
+   "date": "2026-04-22",
+   "open": 2045,
+   "high": 2070,
+   "low": 2040,
+   "close": 2050,
+   "volume": 27457065
+  },
+  {
+   "date": "2026-04-23",
+   "open": 2090,
+   "high": 2135,
+   "low": 2055,
+   "close": 2080,
+   "volume": 54918117
+  },
+  {
+   "date": "2026-04-24",
+   "open": 2110,
+   "high": 2190,
+   "low": 2105,
+   "close": 2185,
+   "volume": 52391785
+  },
+  {
+   "date": "2026-04-27",
+   "open": 2280,
+   "high": 2330,
+   "low": 2265,
+   "close": 2265,
+   "volume": 79778277
+  },
+  {
+   "date": "2026-04-28",
+   "open": 2245,
+   "high": 2280,
+   "low": 2215,
+   "close": 2215,
+   "volume": 57336004
+  },
+  {
+   "date": "2026-04-29",
+   "open": 2175,
+   "high": 2210,
+   "low": 2165,
+   "close": 2180,
+   "volume": 49147402
+  },
+  {
+   "date": "2026-04-30",
+   "open": 2205,
+   "high": 2215,
+   "low": 2135,
+   "close": 2135,
+   "volume": 59584011
+  },
+  {
+   "date": "2026-05-04",
+   "open": 2200,
+   "high": 2285,
+   "low": 2195,
+   "close": 2275,
+   "volume": 44458732
+  },
+  {
+   "date": "2026-05-05",
+   "open": 2250,
+   "high": 2270,
+   "low": 2240,
+   "close": 2250,
+   "volume": 26644983
+  },
+  {
+   "date": "2026-05-06",
+   "open": 2250,
+   "high": 2285,
+   "low": 2240,
+   "close": 2250,
+   "volume": 38026963
+  },
+  {
+   "date": "2026-05-07",
+   "open": 2335,
+   "high": 2345,
+   "low": 2310,
+   "close": 2310,
+   "volume": 41966283
+  },
+  {
+   "date": "2026-05-08",
+   "open": 2300,
+   "high": 2310,
+   "low": 2265,
+   "close": 2290,
+   "volume": 31730352
+  },
+  {
+   "date": "2026-05-11",
+   "open": 2265,
+   "high": 2275,
+   "low": 2235,
+   "close": 2235,
+   "volume": 46172626
+  },
+  {
+   "date": "2026-05-12",
+   "open": 2235,
+   "high": 2280,
+   "low": 2210,
+   "close": 2255,
+   "volume": 54239538
+  },
+  {
+   "date": "2026-05-13",
+   "open": 2205,
+   "high": 2240,
+   "low": 2205,
+   "close": 2220,
+   "volume": 43727683
+  },
+  {
+   "date": "2026-05-14",
+   "open": 2250,
+   "high": 2270,
+   "low": 2230,
+   "close": 2270,
+   "volume": 39564699
+  },
+  {
+   "date": "2026-05-15",
+   "open": 2310,
+   "high": 2325,
+   "low": 2250,
+   "close": 2265,
+   "volume": 34360513
+  },
+  {
+   "date": "2026-05-18",
+   "open": 2225,
+   "high": 2260,
+   "low": 2215,
+   "close": 2240,
+   "volume": 32966937
+  },
+  {
+   "date": "2026-05-19",
+   "open": 2220,
+   "high": 2230,
+   "low": 2205,
+   "close": 2205,
+   "volume": 45585931
+  },
+  {
+   "date": "2026-05-20",
+   "open": 2205,
+   "high": 2210,
+   "low": 2185,
+   "close": 2185,
+   "volume": 38332945
+  },
+  {
+   "date": "2026-05-21",
+   "open": 2240,
+   "high": 2255,
+   "low": 2230,
+   "close": 2230,
+   "volume": 24929331
+  },
+  {
+   "date": "2026-05-22",
+   "open": 2245,
+   "high": 2260,
+   "low": 2225,
+   "close": 2255,
+   "volume": 26823133
+  },
+  {
+   "date": "2026-05-25",
+   "open": 2275,
+   "high": 2310,
+   "low": 2275,
+   "close": 2310,
+   "volume": 28250944
+  },
+  {
+   "date": "2026-05-26",
+   "open": 2320,
+   "high": 2325,
+   "low": 2270,
+   "close": 2270,
+   "volume": 32781470
+  },
+  {
+   "date": "2026-05-27",
+   "open": 2310,
+   "high": 2330,
+   "low": 2290,
+   "close": 2300,
+   "volume": 40272350
+  },
+  {
+   "date": "2026-05-28",
+   "open": 2350,
+   "high": 2360,
+   "low": 2270,
+   "close": 2295,
+   "volume": 42313277
+  },
+  {
+   "date": "2026-05-29",
+   "open": 2340,
+   "high": 2375,
+   "low": 2330,
+   "close": 2355,
+   "volume": 104783831
+  },
+  {
+   "date": "2026-06-01",
+   "open": 2355,
+   "high": 2415,
+   "low": 2350,
+   "close": 2355,
+   "volume": 60942792
+  },
+  {
+   "date": "2026-06-02",
+   "open": 2390,
+   "high": 2400,
+   "low": 2360,
+   "close": 2380,
+   "volume": 41532527
+  },
+  {
+   "date": "2026-06-03",
+   "open": 2425,
+   "high": 2440,
+   "low": 2410,
+   "close": 2425,
+   "volume": 29219904
+  },
+  {
+   "date": "2026-06-04",
+   "open": 2385,
+   "high": 2415,
+   "low": 2385,
+   "close": 2385,
+   "volume": 32542948
+  },
+  {
+   "date": "2026-06-05",
+   "open": 2395,
+   "high": 2405,
+   "low": 2350,
+   "close": 2365,
+   "volume": 43403895
+  },
+  {
+   "date": "2026-06-08",
+   "open": 2230,
+   "high": 2320,
+   "low": 2230,
+   "close": 2295,
+   "volume": 52273858
+  },
+  {
+   "date": "2026-06-09",
+   "open": 2305,
+   "high": 2320,
+   "low": 2295,
+   "close": 2305,
+   "volume": 38847544
+  },
+  {
+   "date": "2026-06-10",
+   "open": 2285,
+   "high": 2300,
+   "low": 2255,
+   "close": 2255,
+   "volume": 54194021
+  },
+  {
+   "date": "2026-06-11",
+   "open": 2240,
+   "high": 2260,
+   "low": 2210,
+   "close": 2250,
+   "volume": 46417523
+  },
+  {
+   "date": "2026-06-12",
+   "open": 2325,
+   "high": 2325,
+   "low": 2290,
+   "close": 2310,
+   "volume": 26306885
+  },
+  {
+   "date": "2026-06-15",
+   "open": 2360,
+   "high": 2375,
+   "low": 2345,
+   "close": 2375,
+   "volume": 30228535
+  },
+  {
+   "date": "2026-06-16",
+   "open": 2375,
+   "high": 2400,
+   "low": 2350,
+   "close": 2400,
+   "volume": 37145708
+  },
+  {
+   "date": "2026-06-17",
+   "open": 2355,
+   "high": 2385,
+   "low": 2350,
+   "close": 2385,
+   "volume": 30059393
+  },
+  {
+   "date": "2026-06-18",
+   "open": 2395,
+   "high": 2415,
+   "low": 2385,
+   "close": 2410,
+   "volume": 49982610
+  },
+  {
+   "date": "2026-06-22",
+   "open": 2455,
+   "high": 2510,
+   "low": 2455,
+   "close": 2510,
+   "volume": 45207883
+  },
+  {
+   "date": "2026-06-23",
+   "open": 2510,
+   "high": 2535,
+   "low": 2490,
+   "close": 2490,
+   "volume": 39537895
+  },
+  {
+   "date": "2026-06-24",
+   "open": 2435,
+   "high": 2445,
+   "low": 2390,
+   "close": 2390,
+   "volume": 67304477
+  },
+  {
+   "date": "2026-06-25",
+   "open": 2410,
+   "high": 2420,
+   "low": 2390,
+   "close": 2390,
+   "volume": 41099957
+  },
+  {
+   "date": "2026-06-26",
+   "open": 2360,
+   "high": 2370,
+   "low": 2325,
+   "close": 2340,
+   "volume": 53800344
+  },
+  {
+   "date": "2026-06-29",
+   "open": 2330,
+   "high": 2395,
+   "low": 2330,
+   "close": 2370,
+   "volume": 38133782
+  },
+  {
+   "date": "2026-06-30",
+   "open": 2440,
+   "high": 2475,
+   "low": 2410,
+   "close": 2410,
+   "volume": 49540227
+  },
+  {
+   "date": "2026-07-01",
+   "open": 2495,
+   "high": 2505,
+   "low": 2475,
+   "close": 2505,
+   "volume": 37544470
+  },
+  {
+   "date": "2026-07-02",
+   "open": 2450,
+   "high": 2480,
+   "low": 2445,
+   "close": 2465,
+   "volume": 35919290
+  },
+  {
+   "date": "2026-07-03",
+   "open": 2415,
+   "high": 2465,
+   "low": 2415,
+   "close": 2445,
+   "volume": 32905868
+  },
+  {
+   "date": "2026-07-06",
+   "open": 2465,
+   "high": 2500,
+   "low": 2455,
+   "close": 2460,
+   "volume": 21041918
+  },
+  {
+   "date": "2026-07-07",
+   "open": 2480,
+   "high": 2500,
+   "low": 2440,
+   "close": 2440,
+   "volume": 31400854
+  },
+  {
+   "date": "2026-07-08",
+   "open": 2445,
+   "high": 2465,
+   "low": 2420,
+   "close": 2465,
+   "volume": 25519599
+  },
+  {
+   "date": "2026-07-09",
+   "open": 2450,
+   "high": 2460,
+   "low": 2415,
+   "close": 2415,
+   "volume": 34681018
+  },
+  {
+   "date": "2026-07-13",
+   "open": 2460,
+   "high": 2480,
+   "low": 2440,
+   "close": 2440,
+   "volume": 35310380
+  },
+  {
+   "date": "2026-07-14",
+   "open": 2410,
+   "high": 2430,
+   "low": 2390,
+   "close": 2420,
+   "volume": 42857055
+  },
+  {
+   "date": "2026-07-15",
+   "open": 2425,
+   "high": 2460,
+   "low": 2415,
+   "close": 2440,
+   "volume": 33665566
+  },
+  {
+   "date": "2026-07-16",
+   "open": 2430,
+   "high": 2470,
+   "low": 2420,
+   "close": 2470,
+   "volume": 30538604
+  },
+  {
+   "date": "2026-07-17",
+   "open": 2375,
+   "high": 2395,
+   "low": 2290,
+   "close": 2290,
+   "volume": 97362670
+  },
+  {
+   "date": "2026-07-20",
+   "open": 2300,
+   "high": 2345,
+   "low": 2300,
+   "close": 2320,
+   "volume": 55790346
+  },
+  {
+   "date": "2026-07-21",
+   "open": 2350,
+   "high": 2410,
+   "low": 2345,
+   "close": 2410,
+   "volume": 31605663
+  },
+  {
+   "date": "2026-07-22",
+   "open": 2440,
+   "high": 2445,
+   "low": 2385,
+   "close": 2400,
+   "volume": 31653123
+  },
+  {
+   "date": "2026-07-23",
+   "open": 2385,
+   "high": 2405,
+   "low": 2370,
+   "close": 2405,
+   "volume": 28001492
+  },
+  {
+   "date": "2026-07-24",
+   "open": 2355,
+   "high": 2365,
+   "low": 2345,
+   "close": 2350,
+   "volume": 24810509
+  },
+  {
+   "date": "2026-07-27",
+   "open": 2330,
+   "high": 2365,
+   "low": 2330,
+   "close": 2350,
+   "volume": 28939466
+  },
+  {
+   "date": "2026-07-28",
+   "open": 2270,
+   "high": 2305,
+   "low": 2270,
+   "close": 2280,
+   "volume": 45333029
+  },
+  {
+   "date": "2026-07-29",
+   "open": 2260,
+   "high": 2280,
+   "low": 2180,
+   "close": 2200,
+   "volume": 68139691
+  },
+  {
+   "date": "2026-07-30",
+   "open": 2205,
+   "high": 2260,
+   "low": 2190,
+   "close": 2205,
+   "volume": 51372177
+  },
+  {
+   "date": "2026-07-31",
+   "open": 2350,
+   "high": 2425,
+   "low": 2345,
+   "close": 2425,
+   "volume": 69478145
+  },
+  {
+   "date": "2026-08-03",
+   "open": 2390,
+   "high": 2395,
+   "low": 2365,
+   "close": 2370,
+   "volume": 35209944
+  },
+  {
+   "date": "2026-08-04",
+   "open": 2335,
+   "high": 2360,
+   "low": 2310,
+   "close": 2320,
+   "volume": 41021199
+  },
+  {
+   "date": "2026-08-05",
+   "open": 2385,
+   "high": 2415,
+   "low": 2370,
+   "close": 2405,
+   "volume": 36782301
+  },
+  {
+   "date": "2026-08-06",
+   "open": 2395,
+   "high": 2395,
+   "low": 2360,
+   "close": 2365,
+   "volume": 25536816
+  },
+  {
+   "date": "2026-08-07",
+   "open": 2390,
+   "high": 2395,
+   "low": 2355,
+   "close": 2370,
+   "volume": 24414025
+  },
+  {
+   "date": "2026-08-10",
+   "open": 2390,
+   "high": 2410,
+   "low": 2380,
+   "close": 2380,
+   "volume": 21498241
+  },
+  {
+   "date": "2026-08-11",
+   "open": 2390,
+   "high": 2405,
+   "low": 2375,
+   "close": 2395,
+   "volume": 18247582
+  },
+  {
+   "date": "2026-08-12",
+   "open": 2405,
+   "high": 2415,
+   "low": 2390,
+   "close": 2415,
+   "volume": 19448153
+  },
+  {
+   "date": "2026-08-13",
+   "open": 2440,
+   "high": 2445,
+   "low": 2425,
+   "close": 2435,
+   "volume": 26233385
+  },
+  {
+   "date": "2026-08-14",
+   "open": 2435,
+   "high": 2440,
+   "low": 2395,
+   "close": 2395,
+   "volume": 21162682
+  },
+  {
+   "date": "2026-08-17",
+   "open": 2410,
+   "high": 2420,
+   "low": 2390,
+   "close": 2400,
+   "volume": 13482456
+  },
+  {
+   "date": "2026-08-18",
+   "open": 2415,
+   "high": 2415,
+   "low": 2375,
+   "close": 2380,
+   "volume": 19997213
+  },
+  {
+   "date": "2026-08-19",
+   "open": 2340,
+   "high": 2355,
+   "low": 2335,
+   "close": 2350,
+   "volume": 23618612
+  },
+  {
+   "date": "2026-08-20",
+   "open": 2365,
+   "high": 2375,
+   "low": 2350,
+   "close": 2375,
+   "volume": 16967737
+  },
+  {
+   "date": "2026-08-21",
+   "open": 2375,
+   "high": 2410,
+   "low": 2365,
+   "close": 2410,
+   "volume": 18922480
+  },
+  {
+   "date": "2026-08-24",
+   "open": 2410,
+   "high": 2410,
+   "low": 2375,
+   "close": 2375,
+   "volume": 13073210
+  },
+  {
+   "date": "2026-08-25",
+   "open": 2355,
+   "high": 2400,
+   "low": 2350,
+   "close": 2400,
+   "volume": 13538447
+  },
+  {
+   "date": "2026-08-26",
+   "open": 2375,
+   "high": 2425,
+   "low": 2375,
+   "close": 2415,
+   "volume": 19467241
+  },
+  {
+   "date": "2026-08-27",
+   "open": 2430,
+   "high": 2435,
+   "low": 2410,
+   "close": 2410,
+   "volume": 19214481
+  },
+  {
+   "date": "2026-08-28",
+   "open": 2440,
+   "high": 2445,
+   "low": 2410,
+   "close": 2420,
+   "volume": 15025832
+  },
+  {
+   "date": "2026-08-31",
+   "open": 2395,
+   "high": 2405,
+   "low": 2375,
+   "close": 2405,
+   "volume": 32792740
+  },
+  {
+   "date": "2026-09-01",
+   "open": 2395,
+   "high": 2440,
+   "low": 2390,
+   "close": 2440,
+   "volume": 31855287
+  },
+  {
+   "date": "2026-09-02",
+   "open": 2415,
+   "high": 2420,
+   "low": 2385,
+   "close": 2385,
+   "volume": 25151394
+  },
+  {
+   "date": "2026-09-03",
+   "open": 2385,
+   "high": 2400,
+   "low": 2380,
+   "close": 2390,
+   "volume": 14252351
+  },
+  {
+   "date": "2026-09-04",
+   "open": 2415,
+   "high": 2415,
+   "low": 2390,
+   "close": 2410,
+   "volume": 14102018
+  },
+  {
+   "date": "2026-09-07",
+   "open": 2435,
+   "high": 2460,
+   "low": 2430,
+   "close": 2460,
+   "volume": 26898329
+  },
+  {
+   "date": "2026-09-08",
+   "open": 2465,
+   "high": 2505,
+   "low": 2460,
+   "close": 2470,
+   "volume": 28931697
+  },
+  {
+   "date": "2026-09-09",
+   "open": 2480,
+   "high": 2490,
+   "low": 2460,
+   "close": 2465,
+   "volume": 17798845
+  },
+  {
+   "date": "2026-09-10",
+   "open": 2445,
+   "high": 2455,
+   "low": 2435,
+   "close": 2450,
+   "volume": 19835796
+  },
+  {
+   "date": "2026-09-11",
+   "open": 2430,
+   "high": 2430,
+   "low": 2405,
+   "close": 2410,
+   "volume": 21131357
+  },
+  {
+   "date": "2026-09-14",
+   "open": 2385,
+   "high": 2395,
+   "low": 2380,
+   "close": 2380,
+   "volume": 21520958
+  },
+  {
+   "date": "2026-09-15",
+   "open": 2405,
+   "high": 2405,
+   "low": 2380,
+   "close": 2385,
+   "volume": 15215752
+  },
+  {
+   "date": "2026-09-16",
+   "open": 2375,
+   "high": 2395,
+   "low": 2375,
+   "close": 2380,
+   "volume": 20919285
+  },
+  {
+   "date": "2026-09-17",
+   "open": 2405,
+   "high": 2445,
+   "low": 2400,
+   "close": 2425,
+   "volume": 18116974
+  },
+  {
+   "date": "2026-09-18",
+   "open": 2460,
+   "high": 2460,
+   "low": 2435,
+   "close": 2460,
+   "volume": 40892688
+  },
+  {
+   "date": "2026-09-21",
+   "open": 2445,
+   "high": 2485,
+   "low": 2445,
+   "close": 2480,
+   "volume": 16086510
+  },
+  {
+   "date": "2026-09-22",
+   "open": 2505,
+   "high": 2510,
+   "low": 2460,
+   "close": 2460,
+   "volume": 22009927
+  },
+  {
+   "date": "2026-09-23",
+   "open": 2475,
+   "high": 2505,
+   "low": 2475,
+   "close": 2500,
+   "volume": 22817873
+  },
+  {
+   "date": "2026-09-24",
+   "open": 2480,
+   "high": 2490,
+   "low": 2470,
+   "close": 2475,
+   "volume": 14557662
+  },
+  {
+   "date": "2026-09-29",
+   "open": 2475,
+   "high": 2495,
+   "low": 2475,
+   "close": 2475,
+   "volume": 26893348
+  },
+  {
+   "date": "2026-09-30",
+   "open": 2495,
+   "high": 2510,
+   "low": 2480,
+   "close": 2480,
+   "volume": 34282491
+  },
+  {
+   "date": "2026-10-01",
+   "open": 2490,
+   "high": 2510,
+   "low": 2485,
+   "close": 2510,
+   "volume": 20666092
+  },
+  {
+   "date": "2026-10-02",
+   "open": 2505,
+   "high": 2515,
+   "low": 2495,
+   "close": 2500,
+   "volume": 15792206
+  },
+  {
+   "date": "2026-10-05",
+   "open": 2550,
+   "high": 2580,
+   "low": 2545,
+   "close": 2575,
+   "volume": 26800187
+  },
+  {
+   "date": "2026-10-06",
+   "open": 2575,
+   "high": 2590,
+   "low": 2565,
+   "close": 2585,
+   "volume": 20801802
+  },
+  {
+   "date": "2026-10-07",
+   "open": 2565,
+   "high": 2585,
+   "low": 2560,
+   "close": 2585,
+   "volume": 16941183
+  },
+  {
+   "date": "2026-10-08",
+   "open": 2550,
+   "high": 2575,
+   "low": 2550,
+   "close": 2550,
+   "volume": 23145193
+  },
+  {
+   "date": "2026-10-12",
+   "open": 2510,
+   "high": 2550,
+   "low": 2510,
+   "close": 2540,
+   "volume": 23555768
+  },
+  {
+   "date": "2026-10-13",
+   "open": 2500,
+   "high": 2510,
+   "low": 2490,
+   "close": 2490,
+   "volume": 40796261
+  },
+  {
+   "date": "2026-10-14",
+   "open": 2505,
+   "high": 2535,
+   "low": 2490,
+   "close": 2490,
+   "volume": 28111940
+  },
+  {
+   "date": "2026-10-15",
+   "open": 2420,
+   "high": 2450,
+   "low": 2420,
+   "close": 2440,
+   "volume": 58486711
+  },
+  {
+   "date": "2026-10-16",
+   "open": 2430,
+   "high": 2445,
+   "low": 2420,
+   "close": 2420,
+   "volume": 43046982
+  },
+  {
+   "date": "2026-10-19",
+   "open": 2395,
+   "high": 2420,
+   "low": 2390,
+   "close": 2420,
+   "volume": 27694594
+  },
+  {
+   "date": "2026-10-20",
+   "open": 2400,
+   "high": 2415,
+   "low": 2395,
+   "close": 2405,
+   "volume": 22402430
+  },
+  {
+   "date": "2026-10-21",
+   "open": 2425,
+   "high": 2435,
+   "low": 2400,
+   "close": 2420,
+   "volume": 27095005
+  },
+  {
+   "date": "2026-10-22",
+   "open": 2435,
+   "high": 2435,
+   "low": 2385,
+   "close": 2385,
+   "volume": 29796590
+  },
+  {
+   "date": "2026-10-27",
+   "open": 2380,
+   "high": 2405,
+   "low": 2380,
+   "close": 2400,
+   "volume": 38173147
+  },
+  {
+   "date": "2026-10-28",
+   "open": 2420,
+   "high": 2430,
+   "low": 2410,
+   "close": 2425,
+   "volume": 21866835
+  },
+  {
+   "date": "2026-10-29",
+   "open": 2420,
+   "high": 2425,
+   "low": 2390,
+   "close": 2415,
+   "volume": 18403916
+  },
+  {
+   "date": "2026-10-30",
+   "open": 2380,
+   "high": 2380,
+   "low": 2360,
+   "close": 2370,
+   "volume": 36615931
+  },
+  {
+   "date": "2026-11-02",
+   "open": 2310,
+   "high": 2345,
+   "low": 2310,
+   "close": 2330,
+   "volume": 41165068
+  },
+  {
+   "date": "2026-11-03",
+   "open": 2300,
+   "high": 2335,
+   "low": 2280,
+   "close": 2295,
+   "volume": 46137336
+  },
+  {
+   "date": "2026-11-04",
+   "open": 2320,
+   "high": 2320,
+   "low": 2235,
+   "close": 2260,
+   "volume": 53879371
+  },
+  {
+   "date": "2026-11-05",
+   "open": 2250,
+   "high": 2285,
+   "low": 2235,
+   "close": 2240,
+   "volume": 45175145
+  },
+  {
+   "date": "2026-11-06",
+   "open": 2020,
+   "high": 2195,
+   "low": 2020,
+   "close": 2135,
+   "volume": 110714587
+  },
+  {
+   "date": "2026-11-09",
+   "open": 2210,
+   "high": 2290,
+   "low": 2190,
+   "close": 2235,
+   "volume": 45883218
+  },
+  {
+   "date": "2026-11-10",
+   "open": 2265,
+   "high": 2285,
+   "low": 2230,
+   "close": 2285,
+   "volume": 36575797
+  },
+  {
+   "date": "2026-11-11",
+   "open": 2330,
+   "high": 2395,
+   "low": 2305,
+   "close": 2395,
+   "volume": 33056476
+  },
+  {
+   "date": "2026-11-12",
+   "open": 2385,
+   "high": 2395,
+   "low": 2330,
+   "close": 2340,
+   "volume": 34359285
+  },
+  {
+   "date": "2026-11-13",
+   "open": 2375,
+   "high": 2390,
+   "low": 2340,
+   "close": 2350,
+   "volume": 30973127
+  },
+  {
+   "date": "2026-11-16",
+   "open": 2340,
+   "high": 2350,
+   "low": 2215,
+   "close": 2215,
+   "volume": 52604545
+  },
+  {
+   "date": "2026-11-17",
+   "open": 2195,
+   "high": 2270,
+   "low": 2155,
+   "close": 2170,
+   "volume": 61610981
+  },
+  {
+   "date": "2026-11-18",
+   "open": 2200,
+   "high": 2210,
+   "low": 2150,
+   "close": 2175,
+   "volume": 50794225
+  },
+  {
+   "date": "2026-11-19",
+   "open": 2165,
+   "high": 2190,
+   "low": 2085,
+   "close": 2100,
+   "volume": 56582314
+  },
+  {
+   "date": "2026-11-20",
+   "open": 2035,
+   "high": 2060,
+   "low": 1970,
+   "close": 2000,
+   "volume": 88179393
+  },
+  {
+   "date": "2026-11-23",
+   "open": 1990,
+   "high": 2050,
+   "low": 1970,
+   "close": 2030,
+   "volume": 69364106
+  },
+  {
+   "date": "2026-11-24",
+   "open": 2230,
+   "high": 2230,
+   "low": 2230,
+   "close": 2230,
+   "volume": 13213039
+  },
+  {
+   "date": "2026-11-25",
+   "open": 2150,
+   "high": 2170,
+   "low": 2020,
+   "close": 2150,
+   "volume": 84911914
+  },
+  {
+   "date": "2026-11-26",
+   "open": 2150,
+   "high": 2170,
+   "low": 2120,
+   "close": 2145,
+   "volume": 45892693
+  },
+  {
+   "date": "2026-11-27",
+   "open": 2145,
+   "high": 2180,
+   "low": 2135,
+   "close": 2180,
+   "volume": 42505491
+  },
+  {
+   "date": "2026-11-30",
+   "open": 2225,
+   "high": 2295,
+   "low": 2205,
+   "close": 2280,
+   "volume": 67300182
+  },
+  {
+   "date": "2026-12-01",
+   "open": 2270,
+   "high": 2335,
+   "low": 2270,
+   "close": 2280,
+   "volume": 40249937
+  },
+  {
+   "date": "2026-12-02",
+   "open": 2340,
+   "high": 2350,
+   "low": 2280,
+   "close": 2310,
+   "volume": 30189343
+  },
+  {
+   "date": "2026-12-03",
+   "open": 2300,
+   "high": 2330,
+   "low": 2280,
+   "close": 2315,
+   "volume": 25137280
+  },
+  {
+   "date": "2026-12-04",
+   "open": 2330,
+   "high": 2335,
+   "low": 2255,
+   "close": 2260,
+   "volume": 29037807
+  },
+  {
+   "date": "2026-12-07",
+   "open": 2215,
+   "high": 2235,
+   "low": 2140,
+   "close": 2140,
+   "volume": 34631897
+  },
+  {
+   "date": "2026-12-08",
+   "open": 2125,
+   "high": 2150,
+   "low": 2105,
+   "close": 2130,
+   "volume": 39129002
+  },
+  {
+   "date": "2026-12-09",
+   "open": 2110,
+   "high": 2135,
+   "low": 2100,
+   "close": 2120,
+   "volume": 30235682
+  }
+ ],
+ "intraday": [
+  {
+   "time": "09:00",
+   "ts": 1796778000,
+   "open": 2110,
+   "high": 2130,
+   "low": 2105,
+   "close": 2130,
+   "volume": 3624247
+  },
+  {
+   "time": "09:05",
+   "ts": 1796778300,
+   "open": 2130,
+   "high": 2130,
+   "low": 2115,
+   "close": 2125,
+   "volume": 1063421
+  },
+  {
+   "time": "09:10",
+   "ts": 1796778600,
+   "open": 2125,
+   "high": 2125,
+   "low": 2110,
+   "close": 2115,
+   "volume": 528557
+  },
+  {
+   "time": "09:15",
+   "ts": 1796778900,
+   "open": 2115,
+   "high": 2120,
+   "low": 2110,
+   "close": 2115,
+   "volume": 447941
+  },
+  {
+   "time": "09:20",
+   "ts": 1796779200,
+   "open": 2110,
+   "high": 2120,
+   "low": 2110,
+   "close": 2120,
+   "volume": 285973
+  },
+  {
+   "time": "09:25",
+   "ts": 1796779500,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2115,
+   "volume": 175257
+  },
+  {
+   "time": "09:30",
+   "ts": 1796779800,
+   "open": 2120,
+   "high": 2120,
+   "low": 2110,
+   "close": 2110,
+   "volume": 289881
+  },
+  {
+   "time": "09:35",
+   "ts": 1796780100,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 120449
+  },
+  {
+   "time": "09:40",
+   "ts": 1796780400,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2110,
+   "volume": 184808
+  },
+  {
+   "time": "09:45",
+   "ts": 1796780700,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2110,
+   "volume": 378246
+  },
+  {
+   "time": "09:50",
+   "ts": 1796781000,
+   "open": 2110,
+   "high": 2125,
+   "low": 2110,
+   "close": 2120,
+   "volume": 609812
+  },
+  {
+   "time": "09:55",
+   "ts": 1796781300,
+   "open": 2120,
+   "high": 2130,
+   "low": 2120,
+   "close": 2125,
+   "volume": 395756
+  },
+  {
+   "time": "10:00",
+   "ts": 1796781600,
+   "open": 2125,
+   "high": 2135,
+   "low": 2125,
+   "close": 2125,
+   "volume": 423486
+  },
+  {
+   "time": "10:05",
+   "ts": 1796781900,
+   "open": 2125,
+   "high": 2130,
+   "low": 2115,
+   "close": 2115,
+   "volume": 244090
+  },
+  {
+   "time": "10:10",
+   "ts": 1796782200,
+   "open": 2115,
+   "high": 2125,
+   "low": 2115,
+   "close": 2120,
+   "volume": 265222
+  },
+  {
+   "time": "10:15",
+   "ts": 1796782500,
+   "open": 2120,
+   "high": 2125,
+   "low": 2120,
+   "close": 2120,
+   "volume": 64302
+  },
+  {
+   "time": "10:20",
+   "ts": 1796782800,
+   "open": 2120,
+   "high": 2125,
+   "low": 2115,
+   "close": 2120,
+   "volume": 128487
+  },
+  {
+   "time": "10:25",
+   "ts": 1796783100,
+   "open": 2115,
+   "high": 2120,
+   "low": 2115,
+   "close": 2115,
+   "volume": 60116
+  },
+  {
+   "time": "10:30",
+   "ts": 1796783400,
+   "open": 2115,
+   "high": 2120,
+   "low": 2115,
+   "close": 2115,
+   "volume": 145927
+  },
+  {
+   "time": "10:35",
+   "ts": 1796783700,
+   "open": 2115,
+   "high": 2120,
+   "low": 2110,
+   "close": 2115,
+   "volume": 270009
+  },
+  {
+   "time": "10:40",
+   "ts": 1796784000,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2110,
+   "volume": 245172
+  },
+  {
+   "time": "10:45",
+   "ts": 1796784300,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 226711
+  },
+  {
+   "time": "10:50",
+   "ts": 1796784600,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2110,
+   "volume": 77843
+  },
+  {
+   "time": "10:55",
+   "ts": 1796784900,
+   "open": 2110,
+   "high": 2110,
+   "low": 2100,
+   "close": 2100,
+   "volume": 747284
+  },
+  {
+   "time": "11:00",
+   "ts": 1796785200,
+   "open": 2100,
+   "high": 2110,
+   "low": 2100,
+   "close": 2105,
+   "volume": 306083
+  },
+  {
+   "time": "11:05",
+   "ts": 1796785500,
+   "open": 2105,
+   "high": 2110,
+   "low": 2105,
+   "close": 2110,
+   "volume": 89673
+  },
+  {
+   "time": "11:10",
+   "ts": 1796785800,
+   "open": 2105,
+   "high": 2115,
+   "low": 2105,
+   "close": 2115,
+   "volume": 296972
+  },
+  {
+   "time": "11:15",
+   "ts": 1796786100,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 74203
+  },
+  {
+   "time": "11:20",
+   "ts": 1796786400,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2110,
+   "volume": 159575
+  },
+  {
+   "time": "11:25",
+   "ts": 1796786700,
+   "open": 2115,
+   "high": 2115,
+   "low": 2105,
+   "close": 2110,
+   "volume": 207950
+  },
+  {
+   "time": "11:30",
+   "ts": 1796787000,
+   "open": 2110,
+   "high": 2115,
+   "low": 2105,
+   "close": 2115,
+   "volume": 218533
+  },
+  {
+   "time": "11:35",
+   "ts": 1796787300,
+   "open": 2115,
+   "high": 2120,
+   "low": 2110,
+   "close": 2120,
+   "volume": 251140
+  },
+  {
+   "time": "11:40",
+   "ts": 1796787600,
+   "open": 2120,
+   "high": 2120,
+   "low": 2110,
+   "close": 2115,
+   "volume": 299041
+  },
+  {
+   "time": "11:45",
+   "ts": 1796787900,
+   "open": 2115,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 95188
+  },
+  {
+   "time": "11:50",
+   "ts": 1796788200,
+   "open": 2110,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 181709
+  },
+  {
+   "time": "11:55",
+   "ts": 1796788500,
+   "open": 2115,
+   "high": 2120,
+   "low": 2110,
+   "close": 2120,
+   "volume": 344663
+  },
+  {
+   "time": "12:00",
+   "ts": 1796788800,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2120,
+   "volume": 132161
+  },
+  {
+   "time": "12:05",
+   "ts": 1796789100,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2120,
+   "volume": 129179
+  },
+  {
+   "time": "12:10",
+   "ts": 1796789400,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2120,
+   "volume": 137360
+  },
+  {
+   "time": "12:15",
+   "ts": 1796789700,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2120,
+   "volume": 154373
+  },
+  {
+   "time": "12:20",
+   "ts": 1796790000,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2115,
+   "volume": 154164
+  },
+  {
+   "time": "12:25",
+   "ts": 1796790300,
+   "open": 2120,
+   "high": 2120,
+   "low": 2110,
+   "close": 2115,
+   "volume": 343513
+  },
+  {
+   "time": "12:30",
+   "ts": 1796790600,
+   "open": 2115,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 270479
+  },
+  {
+   "time": "12:35",
+   "ts": 1796790900,
+   "open": 2115,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 149826
+  },
+  {
+   "time": "12:40",
+   "ts": 1796791200,
+   "open": 2115,
+   "high": 2115,
+   "low": 2110,
+   "close": 2115,
+   "volume": 279619
+  },
+  {
+   "time": "12:45",
+   "ts": 1796791500,
+   "open": 2115,
+   "high": 2120,
+   "low": 2110,
+   "close": 2120,
+   "volume": 195486
+  },
+  {
+   "time": "12:50",
+   "ts": 1796791800,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2115,
+   "volume": 219318
+  },
+  {
+   "time": "12:55",
+   "ts": 1796792100,
+   "open": 2120,
+   "high": 2120,
+   "low": 2110,
+   "close": 2115,
+   "volume": 379137
+  },
+  {
+   "time": "13:00",
+   "ts": 1796792400,
+   "open": 2110,
+   "high": 2120,
+   "low": 2110,
+   "close": 2120,
+   "volume": 399008
+  },
+  {
+   "time": "13:05",
+   "ts": 1796792700,
+   "open": 2120,
+   "high": 2120,
+   "low": 2115,
+   "close": 2120,
+   "volume": 201319
+  },
+  {
+   "time": "13:10",
+   "ts": 1796793000,
+   "open": 2115,
+   "high": 2120,
+   "low": 2115,
+   "close": 2120,
+   "volume": 294738
+  },
+  {
+   "time": "13:15",
+   "ts": 1796793300,
+   "open": 2120,
+   "high": 2120,
+   "low": 2110,
+   "close": 2115,
+   "volume": 623973
+  },
+  {
+   "time": "13:20",
+   "ts": 1796793600,
+   "open": 2110,
+   "high": 2115,
+   "low": 2100,
+   "close": 2110,
+   "volume": 1224509
+  },
+  {
+   "time": "13:30",
+   "ts": 1796794200,
+   "open": 2120,
+   "high": 2120,
+   "low": 2120,
+   "close": 2120,
+   "volume": 0
+  }
+ ],
+ "institutional": [
+  {
+   "date": "2026-11-26",
+   "foreign": -18134,
+   "trust": 1176,
+   "dealer": 1461,
+   "dealerSelf": 332,
+   "dealerHedge": 1129
+  },
+  {
+   "date": "2026-11-27",
+   "foreign": -8711,
+   "trust": 912,
+   "dealer": 592,
+   "dealerSelf": 557,
+   "dealerHedge": 35
+  },
+  {
+   "date": "2026-11-30",
+   "foreign": 3664,
+   "trust": 1293,
+   "dealer": 145,
+   "dealerSelf": 12,
+   "dealerHedge": 133
+  },
+  {
+   "date": "2026-12-01",
+   "foreign": -1149,
+   "trust": -491,
+   "dealer": 187,
+   "dealerSelf": 151,
+   "dealerHedge": 36
+  },
+  {
+   "date": "2026-12-02",
+   "foreign": 6172,
+   "trust": -348,
+   "dealer": -402,
+   "dealerSelf": -145,
+   "dealerHedge": -257
+  },
+  {
+   "date": "2026-12-03",
+   "foreign": -656,
+   "trust": -444,
+   "dealer": 59,
+   "dealerSelf": 41,
+   "dealerHedge": 18
+  },
+  {
+   "date": "2026-12-04",
+   "foreign": -6848,
+   "trust": -337,
+   "dealer": -634,
+   "dealerSelf": -297,
+   "dealerHedge": -337
+  },
+  {
+   "date": "2026-12-07",
+   "foreign": -3972,
+   "trust": -3044,
+   "dealer": 911,
+   "dealerSelf": 204,
+   "dealerHedge": 706
+  },
+  {
+   "date": "2026-12-08",
+   "foreign": -11326,
+   "trust": -184,
+   "dealer": 911,
+   "dealerSelf": 170,
+   "dealerHedge": 741
+  },
+  {
+   "date": "2026-12-09",
+   "foreign": -3793,
+   "trust": 151,
+   "dealer": 110,
+   "dealerSelf": -70,
+   "dealerHedge": 180
+  }
+ ],
+ "margin": {
+  "date": "2026-12-09",
+  "marginPrev": 27218,
+  "marginToday": 27108,
+  "shortPrev": 0,
+  "shortToday": 0
+ },
+ "lending": {
+  "date": "2026-12-09",
+  "prev": 17728,
+  "today": 17723,
+  "change": -5,
+  "sold": 0,
+  "returned": 5
+ },
+ "revenue": {
+  "month": "2026-10",
+  "revenue": 586890319,
+  "lastMonth": 511857399,
+  "lastYear": 367473051,
+  "momPct": 14.65,
+  "yoyPct": 59.7,
+  "ytdYoyPct": 43.29,
+  "note": "因先進製程產品需求增加所致。",
+  "deadline": "2026-11-10"
+ },
+ "market": {
+  "institutional": {
+   "date": "2026-12-09",
+   "foreign": -357.3,
+   "trust": 21.5,
+   "dealer": -17.6,
+   "dealerSelf": -9,
+   "dealerHedge": -8.5,
+   "total": -353.4
+  },
+  "txf": null,
+  "foreignFuturesOI": {
+   "date": "2026-12-08",
+   "net": -97085
+  },
+  "leveraged": {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "code": "00631L",
+     "name": "元大台灣50正2",
+     "side": "bull",
+     "date": "2026-12-09",
+     "close": 24.15,
+     "changePct": -2.15,
+     "volume": 356665,
+     "volumeRatio": 0.72,
+     "inst": {
+      "foreign": -19753,
+      "trust": -100,
+      "dealer": -14753,
+      "dealerSelf": 381,
+      "dealerHedge": -15134
+     },
+     "marginChange": 4023,
+     "marginBalance": 371426,
+     "lendingChange": -5
+    },
+    {
+     "code": "00632R",
+     "name": "元大台灣50反1",
+     "side": "bear",
+     "date": "2026-12-09",
+     "close": 11.38,
+     "changePct": 1.07,
+     "volume": 250593,
+     "volumeRatio": 0.64,
+     "inst": {
+      "foreign": 178,
+      "trust": 0,
+      "dealer": 20327,
+      "dealerSelf": 3702,
+      "dealerHedge": 16625
+     },
+     "marginChange": -2131,
+     "marginBalance": 269217,
+     "lendingChange": 2662
+    }
+   ]
+  },
+  "options": {
+   "date": "2026-12-08",
+   "foreign": {
+    "callOI": 17436,
+    "callValue": 293870,
+    "putOI": 684,
+    "putValue": 45482
+   },
+   "dealer": {
+    "callOI": 12097,
+    "callValue": 326115,
+    "putOI": -2635,
+    "putValue": 137869
+   },
+   "putCallOIRatio": 50.57,
+   "putCallVolumeRatio": 95.05
+  },
+  "flows": [
+   {
+    "date": "2026-11-12",
+    "foreign": -6.8,
+    "usdtwd": 32.862
+   },
+   {
+    "date": "2026-11-13",
+    "foreign": 288.4,
+    "usdtwd": 32.939
+   },
+   {
+    "date": "2026-11-16",
+    "foreign": -701.9,
+    "usdtwd": 32.876
+   },
+   {
+    "date": "2026-11-17",
+    "foreign": -380.9,
+    "usdtwd": 32.963
+   },
+   {
+    "date": "2026-11-18",
+    "foreign": -765.6,
+    "usdtwd": 32.911
+   },
+   {
+    "date": "2026-11-19",
+    "foreign": -243.1,
+    "usdtwd": 32.93
+   },
+   {
+    "date": "2026-11-20",
+    "foreign": -94.1,
+    "usdtwd": 33.026
+   },
+   {
+    "date": "2026-11-23",
+    "foreign": -289.5,
+    "usdtwd": 32.955
+   },
+   {
+    "date": "2026-11-24",
+    "foreign": -503.9,
+    "usdtwd": 32.848
+   },
+   {
+    "date": "2026-11-25",
+    "foreign": -1236.5,
+    "usdtwd": 32.921
+   },
+   {
+    "date": "2026-11-26",
+    "foreign": -491.8,
+    "usdtwd": 33.189
+   },
+   {
+    "date": "2026-11-27",
+    "foreign": -296.3,
+    "usdtwd": 32.918
+   },
+   {
+    "date": "2026-11-30",
+    "foreign": 342.9,
+    "usdtwd": 32.987
+   },
+   {
+    "date": "2026-12-01",
+    "foreign": 17,
+    "usdtwd": 32.873
+   },
+   {
+    "date": "2026-12-02",
+    "foreign": -2.7,
+    "usdtwd": 32.901
+   },
+   {
+    "date": "2026-12-03",
+    "foreign": 363.2,
+    "usdtwd": 32.963
+   },
+   {
+    "date": "2026-12-04",
+    "foreign": -412.2,
+    "usdtwd": 32.918
+   },
+   {
+    "date": "2026-12-07",
+    "foreign": -107.1,
+    "usdtwd": 33.04
+   },
+   {
+    "date": "2026-12-08",
+    "foreign": -249.5,
+    "usdtwd": 32.965
+   },
+   {
+    "date": "2026-12-09",
+    "foreign": -357.3,
+    "usdtwd": 32.998
+   }
+  ]
+ },
+ "global": {
+  "sox": {
+   "symbol": "^SOX",
+   "date": "2026-12-09",
+   "close": 9228.14,
+   "prevClose": 8933.82,
+   "changePct": 3.29,
+   "label": "費城半導體"
+  },
+  "nasdaq": {
+   "symbol": "^IXIC",
+   "date": "2026-12-09",
+   "close": 24063.38,
+   "prevClose": 24026.11,
+   "changePct": 0.16,
+   "label": "那斯達克"
+  },
+  "sp500": {
+   "symbol": "^GSPC",
+   "date": "2026-12-09",
+   "close": 7258.07,
+   "prevClose": 7257.08,
+   "changePct": 0.01,
+   "label": "標普 500"
+  },
+  "dow": {
+   "symbol": "^DJI",
+   "date": "2026-12-09",
+   "close": 50735.17,
+   "prevClose": 50738.8,
+   "changePct": -0.01,
+   "label": "道瓊"
+  },
+  "vix": {
+   "symbol": "^VIX",
+   "date": "2026-12-09",
+   "close": 20.73,
+   "prevClose": 21.83,
+   "changePct": -5.04,
+   "label": "VIX 恐慌指數"
+  },
+  "nikkei": {
+   "symbol": "^N225",
+   "date": "2026-12-09",
+   "close": 59354.99,
+   "prevClose": 60012.33,
+   "changePct": -1.1,
+   "label": "日經 225"
+  },
+  "kospi": {
+   "symbol": "^KS11",
+   "date": "2026-12-09",
+   "close": 5260.88,
+   "prevClose": 5328.41,
+   "changePct": -1.27,
+   "label": "韓國 KOSPI"
+  },
+  "usdtwd": {
+   "symbol": "TWD=X",
+   "date": "2026-12-09",
+   "close": 33,
+   "prevClose": 32.96,
+   "changePct": 0.1,
+   "label": "美元／新台幣",
+   "afterClose": {
+    "from": 33.012,
+    "to": 32.998,
+    "fromTime": "2026-12-09 14:00",
+    "toTime": "2026-12-10 07:21",
+    "changePct": -0.04
+   }
+  },
+  "taiex": {
+   "symbol": "^TWII",
+   "date": "2026-12-09",
+   "close": 38633.29,
+   "prevClose": 38976.81,
+   "changePct": -0.88,
+   "label": "台灣加權指數"
+  }
+ },
+ "adr": {
+  "symbol": "TSM",
+  "date": "2026-12-09",
+  "close": 341.43,
+  "prevClose": 337.64,
+  "changePct": 1.12,
+  "name": "台積電 ADR",
+  "ratio": 5,
+  "impliedTwd": 2253.4
+ },
+ "hints": {
+  "kline": {
+   "signal": "中性",
+   "strength": null,
+   "data": "2026-12-09 紅 K，實體 +0.47%，上影 0.7%、下影 0.47%",
+   "source": "證交所 STOCK_DAY 日成交資訊"
+  },
+  "ma": {
+   "signal": "偏空",
+   "strength": "強",
+   "data": "收盤 2120｜MA5 2193｜MA20 2196｜MA60 2346.33",
+   "source": "由日 K 計算"
+  },
+  "volume": {
+   "signal": "中性",
+   "strength": null,
+   "data": "成交量為前 5 日均量的 0.96 倍，當日漲跌 -0.47%",
+   "source": "由日 K 計算"
+  },
+  "momentum": {
+   "signal": "中性",
+   "strength": null,
+   "data": "RSI14 41｜K 33.7｜D 52.8",
+   "source": "由日 K 計算"
+  },
+  "foreign": {
+   "signal": "偏空",
+   "strength": "強",
+   "data": "2026-12-09 外資賣超 3,793 張（占成交量 12.5%），連 3 日同向；近 5 日合計賣超 26,595 張",
+   "source": "證交所 T86，2026-12-09"
+  },
+  "trust": {
+   "signal": "中性",
+   "strength": null,
+   "data": "2026-12-09 投信買超 151 張（占成交量 0.5%）；近 5 日合計賣超 3,858 張",
+   "source": "證交所 T86，2026-12-09"
+  },
+  "dealer": {
+   "signal": "中性",
+   "strength": null,
+   "data": "2026-12-09 自營商（自行買賣）賣超 70 張（占成交量 0.2%）；近 5 日合計買超 48 張",
+   "source": "證交所 T86，2026-12-09"
+  },
+  "margin": {
+   "signal": "中性",
+   "strength": null,
+   "data": "融資餘額 27,108 張（-0.4%），融券餘額 0 張",
+   "source": "證交所 MI_MARGN，2026-12-09"
+  },
+  "txf": {
+   "signal": "缺漏",
+   "strength": null,
+   "data": "期交所資料取得失敗",
+   "source": "期交所即時行情"
+  },
+  "futures_oi": {
+   "signal": "偏空",
+   "strength": "中",
+   "data": "外資台指期淨空單 97,085 口",
+   "source": "期交所 OpenAPI，2026-12-08"
+  },
+  "us_market": {
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +3.29%、那指 +0.16%、標普 +0.01%（2026-12-09 美股收盤；以費半判斷）",
+   "source": "Yahoo Finance"
+  },
+  "adr": {
+   "signal": "偏多",
+   "strength": "中",
+   "data": "台積電 ADR 341.43 美元（+1.12%，2026-12-09 美股收盤）。ADR 長期有溢價，只看漲跌幅",
+   "source": "Yahoo Finance TSM，2026-12-09"
+  },
+  "asia": {
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "日經 -1.1%、KOSPI -1.27%（平均 -1.18%，2026-12-09）",
+   "source": "Yahoo Finance"
+  },
+  "revenue": {
+   "signal": "偏多",
+   "strength": "弱",
+   "data": "10 月營收 5868.9 億元，年增 +59.7%、月增 +14.65%（公布已超過兩週，強度降一級）",
+   "source": "公開資訊觀測站 月營收，2026-10"
+  },
+  "fx": {
+   "signal": "中性",
+   "strength": null,
+   "data": "台股收盤後新台幣升值 0.04%（美元兌台幣 33.012 → 32.998）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-09 14:00～2026-12-10 07:21"
+  }
+ }
+}
