@@ -1,118 +1,182 @@
 {
  "news": {
-  "fetchedAt": "2026-12-10T09:43:08.806Z",
+  "fetchedAt": "2026-12-10T21:46:51.470Z",
   "since": "2026-12-10T13:30+08:00",
   "stock": [
    {
-    "title": "聯發科(2454)11月營收年增52.5%首款AI加速器本季放量",
-    "source": "鉅亨網",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uRFZ6eTRSNW5OZEVMZ1k2OEJMRkNTUHhwUWszUjItRkdMYVpHak14SllhblhQeERUYTk1WnV1R0hrTlFQdGtDdnQ0Yks5Z0E?oc=5",
-    "time": "2026-12-10T09:30:10.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "聯發科（2454）11 月營收創今年新高，股價漲 5.27%",
-    "source": "口袋證券",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51RDNDYkdpUUxlY2RxaWF6S3lHV3Q4cERoWHRicEdOQmt1Zm02WWdzZnRVbUFOZFN1Z1NMZjdKRXVaZWwyVHg1elNXelZkLWc3SmFHWW5zT1M5N2d2QjRhck1tZmc3QQ?oc=5",
-    "time": "2026-12-10T09:29:27.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "聯發科11月營收月增30.0%",
-    "source": "TechNews 科技新報",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lUWNjQVA3LUlsb0gtTjRIUmdPNFZZTWpHQlVwRFUxT0JXblFuOXJhQ0VGd1RDclVuemtIUERod2ZrcEt6YlZSaG42aDVjTkZLQ1luNTAzLVlaSUZETmhtTWhQMzNacjZBZkphdWlHTHhiWjYtaXU2MVVwXzk?oc=5",
-    "time": "2026-12-10T09:27:35.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "聯發科(2454)11月營收年增52.5% 首款AI加速器本季放量",
-    "source": "優分析 UAnalyze",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jaGpZRUtnUm90R3FneUZoTk1vRmtMNVFrOWh6RHBlUU5fOHRpcl8yXzdfLXZWNmcwX2FJX0x2TGUxbUFNcGVRRFN0RHl5amF3N0VBdzBB?oc=5",
-    "time": "2026-12-10T09:18:25.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "ASIC業務終於衝了！聯發科11月營收飆新高 年增52.48％",
+    "title": "熱門股》業績大補 聯發科挑戰反壓",
     "source": "自由時報",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RN1NFV1hKVTE3V0Q3c29pcE5OSno1el8zSGhFU0tzMkFvbERyd3RGRlpKUENPNEdlUmNiNkNTUzNFUTVQMXlRazIySjRFU1pOUnlBTm9RUVE?oc=5",
-    "time": "2026-12-10T09:17:53.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "低軌衛星飛起！「這2檔」拔出漲停挾啟碁、同欣電攻6% 華通、聯發科齊漲5%",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNNzZ6VFdMdnhqOXpzbEQ2VXFTTjJjSGpXYjlRRWtzU256NVFZOG81RWQ2YVdYMm1YdC12NWFzMjBPYk50Rk9ZTFRYZ0RfQlpTdVFqQXFPZzBkWGJpczJEcHgxTW1YeF9SWFlST1VrbDNybURFV2dfNHdBQVpqY2EwYVBGbHlGRzZhOUh1cWF6MnlLWEdtdWFQOGtBdVhPT1V1NlBRaFlEZ19KdzZZYmZMMDlaZXlUZHJRS25iY2lrWFZ1TEh6bHJfM2hTR3hpakNpNFBXaGMzTkNzQlQzV1c3ZWpsSWNxWHhzRThNazNYOVBEdDRhOEJrRlJjekRGU1dkU2cwSGt5am10djVQNTY5SV96LTg5czkwWVFTNG80cnI0UHFKaFM3bGk4TXNJU0FKVVBURWFPb3ZxX1Q1RDg1WjhxYlRUYms4eVhDcFNzbTJsVHhzbDR3OTlNdTloTFU?oc=5",
-    "time": "2026-12-10T09:02:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mOVlCYmFOMjNRS3VDeUVmSlhqQ0FjTW1JY0tnUGQtRFZKZmJvS003N0xJcHl1MGNBb1FNdl90OVZUYVp2VUpvTWRSUl9GLUV6NkNBaDVzamc?oc=5",
+    "time": "2026-12-10T21:30:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "台股沒守住3萬9卻有1949檔收紅！聯發科彈逾5%撐盤、健策亮燈衝上5100元｜Yahoo財經掃描",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPOVU5a1lseXl0cHJRVnF5NkdwbzA1OHZBZXhEOEt6QUl5Y0pQbW8zRUoxV1VJZmJkR1JYMTlta0JSelhGYUE4X3hManZjRWw0Nlh3NlZCelYxNk9nUjBUNTVwbF9uTjJ2MTVXa1drWlA0LUhCdkhqd09PWEdJYWUzd05PVmRTWTZpTmhKOWZRTFZHdkRZYVJxZGdhbllEX0pyQjJfeVRXVHZzZDZ2bWRoTVBXSVlzOEEwNjZaVkhBSU5YeDM4MnF2Nk0yVnpyeEc5RVBfcHd5X1JLSmxCbDc5bHpSbGZBcl9ER1ZIRkRXOUhXeGwxTTZmZkRWZW9hSUNtenNKTVFpLWo2V1IyamZaMHQyRGlzaGFaLVJpMWJtX09la1RPelBEc0RjU2tTUkNyREQ0YTFrZ09DeDlsSTFiek10ODJGLU0tSGVPU0tfNG1LeTg1VFVrZTJfZjBodUg0aDdxMUd4dGRGNFlWQUpXVzRXZjl2ZDVwcTRiYXI3NC1TOXBYMzVkSS1BdGZVbFp0WEdnM3R5QklvaXdveWlNNnZzVG9DRDVnNkhITUJkUkhiVkFfODV5LVA4V3pnelY1a3liSHFOeklpakNuSFFrVE1iVktTNk1ZUzM2bzREN19yVE90QXJiSnR0Sm41WWFi?oc=5",
-    "time": "2026-12-10T09:01:24.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "三大法人買賣超 – 外資買超(2454)聯發科、(2368)金像電，投信買超(2345)智邦、(3653)健策，法人合計賣超74.92億元",
-    "source": "永豐金證券",
-    "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNYm5yc3l1NmZuU0dULXFScFloRXEtYzZ3clBPRThXNXZIXzVrbmFaZUNNZTJRUmg1YzZqa1ZFdVJzYXU3V2FJOHJnOUw2VGFLZHo4OS13b1p4RVRXOGZnYUVlbU1ZeFRScC1kLUp4LXE3MGNuYVRTQVE2LWNVdUR1UE1KLXJTSGFZYnRRQlp2TzRKZ0hXQWtXb2hHYWUtRER0ZHVOcGV5dkxQRlJ0MVEtdkV4YkhuRzVHYnR5TEZpYjI0SFUzVVZ6MnRZOTU5QVJRUEtVV2VzaklZNmI0NGNtUHYtTjNTRFNpVzdzSTlrWm5Uejd1QWQzX05yVWh4V2QwbS1LZVJCdnl1MVRDbVlQeWpaVzBiZE13a0Z5VTgxZzlZVkZnblZLYXZsM2Fac2I0RmpHQWQ3dW1XOGgyZUlHT2h1VXVaYTFrNmM4Y0YxT2lHMG4zT1VRTHpYZjZIcXJCeW1Vd3A2blBNYmVISmJET2tyalpyUkVxdGlKb1luRXhwR1dVV2U4dDYxQm9JOXVHOGJDajZhNzdOQ2o4R3NQMFZDanpHcTc1U2NMT3F0OHBUWTBNVVh0NzNUVE9IOVMxZDFLNXJKTVBSX2dJTkxvN21jVjVLMXBYQWxPRy1lMFRDd21BRDJMZkpOa1M0cVV2b0YwT0pwczVQdDExV1pxSEpWd1Q3UDQtQTRPX21TT1lCdlBsZWpPYWxUems3WnNEVXhIbHZ3dUxCY3NzYnIxemV3ZU9QV080U2h4R3BvWlNwQm1rSFRZV1VMUFRBWkhBUnc?oc=5",
-    "time": "2026-12-10T08:39:53.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "聯發科整合台積電 CoWoS-L 與英特爾 EMIB 技術，AI 晶片封裝進入成本與良率競賽",
-    "source": "TechNews 科技新報",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjZ3OXdDMEg2Rm8zUlZFN3VzM3JKczFWcjhxNUF1SXduSTFBejJ4NzEwLVdxbHRRbWFoVWR6b09sSUd6UXhzNS1BWW0yNWtWVjlvRmFSQ0dCRkZjaF9wSFl4U2ZQa0Fvclh2WWhhRHlQNG43WWc0YXVjeTdPRUpXUEtCRFREaVdsbEtINjN2YlE1ZzdKV2xQNWNB?oc=5",
-    "time": "2026-12-10T07:23:26.000Z",
+    "title": "中華電、聯發科扮多軍雙箭頭- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1SzBtMGprZlc0RjdZRExlZnVJVzdhTktTeGRhb2lBc1JwNDU3c0ZYZ3IwSVVuTXR6SmpzZTNfRXRDVTdOOF9nTXJBd0xUQjRXZlMyRU9YcFF1MFUtbHdR?oc=5",
+    "time": "2026-12-10T19:00:00.000Z",
     "tags": [],
     "trusted": true
    },
    {
-    "title": "聯發科仍不及博通？分析師解讀博通財報雙喜：看好 Anthropic 陣營",
-    "source": "鏈新聞 ABMedia",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80TnZYYURiN294dE8tOHk5eElISl92YnZQZ1BRcGtydjh4bXNXUl9adlBNTzFFMDBjOERsNXdHVC13Sm9tLTd6ZjBRZVFGX2hfakdnMnZOc2N4d282N0VOWDgyWWMzTURnVkIxSU1yZ3FZUQ?oc=5",
-    "time": "2026-12-10T06:54:00.000Z",
+    "title": "聯發科上月營收715億創高 今年美元業績增幅可望優於預期",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94T1NwNUpNM2UxdllUd1luR2duaEIzdldSemdkSzRFQWtRamRLY190NWl0VU5SaWNGYlJYNHV6aFN1OFZyTWkzUVNhODQtRjZpNjdTT24zZ2hSWlHSAWBBVV95cUxOVTNFZGZqYVJmenJTMzFtT09ST0ctVzB6Vjdtb1pXRWNaWlcyY0l2c3hDeUoyM3F2Z3dSZjRLcklWX0NOUHMxcHF3X1V1Rl92dFlxc2xNYzdDeXNQZGU0VDI?oc=5",
+    "time": "2026-12-10T17:43:54.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "高盛看好聯發科三大成長動能 維持7,100元目標價",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uaXZTMXlKZko5S0JDN0JNeXZzRzhzS1BVdHpjTThVV0NMVF9nNEJ2UDdHSVUzcHdSd3BfRmZqTjBQRHN0bGp1Z1dyQkhJaFk4c2s3X3BFZUROd9IBX0FVX3lxTFBSQkRxMlhTbUhOT3paYm9PS0N1Y0ItQ29ta3ZfYlVkX3hIc3JHVkVYM215Z0dEVmFYWXlfMkFKX3J5RUw2VjlvdWhJMmlDX3FfZk5pTXJlb2NMNDlkR0Vn?oc=5",
+    "time": "2026-12-10T17:42:49.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "【即時新聞】聯發科ASIC專案放量帶動11月營收創歷史新高，高盛重申買進評等",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkwwMlF2ZU53R3pWekw2SEhjYVEwUm82ems2d1ViQTRLVUhXZDUzZENnbjRJcEZfeEx6bDVCU0hhakVhYnQtWmZKeU1VSG1Mb2o3alJwWmphV1lkUmhoaUdnenhUVzhkaHlINmR6LUt3QzZaa0ZUQmtaOUhUbFpvYVQ0STZXd0FzOWRhMElfTzc?oc=5",
+    "time": "2026-12-10T14:53:55.000Z",
     "tags": [
      "公司事件"
     ],
     "trusted": false
    },
    {
-    "title": "今日台股》台積電尾盤遇壓翻黑！聯發科出頭上漲逾5% 台股終場上漲246點",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPdTBLQy1nbUcwdUpnM1dSQXhUQ3RkNlZ0MmhKRFVLT3h5ZnNyWnhhQW5BM21iY2ZsckNtdWJ2azZsaGhBV2Z0TVpFNEFtX1RvWVViT0w0bHJBLVdfZWdnaW14Ujk3VG1MaVVYNUVFSTU0Uk1JUnJzRmlWN2NCVzFoTnRoYzRjSUFNeDByZTlsQXJFdzItUVVvSXNkX3BFbUp2WV8yVTcyRVJnQVZoY1J2MVRvRXVjNkl5cVoxWWJzQVc5U3VZUlptakVpcVJsUjZJdlZPMGw3elNqb2d3c1A0YW9LQkk3dVdLVmVoZzJnWk85V0hpc0FobmNfOC1JOFc2TDhSeGN0SGRZb043Ylh0X2NTWUF0dVFQekNnN0tJd1dCSXJFd25yMEFOdFJnVkVoeG9JVndUVW5QZW5zOGpPU2cxYklGcVZjekwtNl9QNTliSzMzeTVmaXNPQnFiZWdmanA2T192LWdWbVpYTXhSVFlzSkRKcE9oQmlvLUdiWGV3bUg3X0JhOHhoSE1hQlVTRlBDWWt0REIxdmVHbjhpV2VTUzRGLWxSTWs0bQ?oc=5",
-    "time": "2026-12-10T06:14:25.000Z",
-    "tags": [],
+    "title": "AI加速器大幅放量出貨！聯發科11月營收暴增52.48%、創今年單月新高 12月有望挑戰950億元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxNVGVGdEU5dllZR2MtX3BQT1oyNmVwTjlXUFhENU92ZERrVURLcDZkZHktNTU1MHhHZmdsNHMtMWpiTjlmUWNGcDU3U1JRMFg1OVJ1UkpyY0NsVkJqcW13WUptcUpYUU82bDRRLUZkNHNMT05UUG9XS1dVbDZRZHJRM3FuRkx4WTdaVENFZzRORmlzdkxfcEtIbFM0cER2WWl1Q0xPTzFBOENFY3B6OE5wR2ptelZGUEczcHhTdjdGS3diUkt5NWhybkVHbWRzMnFFU2hXbGlpcmQ2Z1YxUVlCR242NFRWR05HOU9scmVhS2pCM250NTJBdTVzVFBnUEMwTlpqRFlGaTdIRnlBdENlX2piRWlIYVF6YjJPSHZkejdhRTBSUTEydG9zV1FLcUdDTHdRaDNtTnFNMnNYYjd4ZGNWUHlyZVJFUElDcHFhanVLV2JtdmxJdURqOFRqNUxWdGVzVFBmRHRUeVdzdEpZQ1RxUnVnZEdUMHVwUnhDOGZUU3R2RTUtZ3RBRlNlQjlMS2NqNTVzWjlpX25oSHNMZnEzVUdSZk5jUEZVMnRhU2JNbzc0RzNnV1pQRV85Z3F1RVhxTm1XZkVFZGM4bkFfWEpWSktaYjBZczBHN0hvTDd1QXpFSUE?oc=5",
+    "time": "2026-12-10T12:45:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
     "trusted": false
    },
    {
-    "title": "台股3萬9千點得而復失！終場漲246點收38880點 台積電翻黑跌0.24%、聯發科大漲逾5%",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNaDQtaV8zVl9ydVllNk5YWXgtSzZiUGVxbkRCY01oNE5WczZmV3R5TW5IQ2xzbm9PWnBaWi1LUld1c1ZLcmJLMWFqX1pnZnBWOF9ORW5VWHVwamNoREZqV19iY2tST1BwUmxZUjlVSUR1OTU0UDN0cHVqdUJSbW9fdGVVQXY1bnhnWFRvQzQwc0RCZWZPa2NDUFdDdlh0NUw3aFRKQnA4aHdOcnV0YWk3a1F2Q2dxQ0w0M0d0LXA4YWZwZDA5d1JmR3kyYU5SejZ5RFNmem1qdGRQNVBMZVA3Uk44anRrWHhZWE9TcE8za1lKMmhKbzlRUXVvSXFDVjhUODNvTTlPcmlpaDZCR2NUaGlpZ2l0dThESUtIdXVrZXRMd2VSMS1fc2t2djliT3VJTGpGaDRybEVYTXRocW9hbzNqSFNsUWJmUE1Kajl1b2kzMVUySDRwVlk0Z3pmRGtaU3ZMaTA5SHdLa0t4TDg1OXZjQ1hmZ0RmUjlfMXJsSV9JWVRYN0g0UE1CWFBwS1h6ZWFkOU1NcHVab043WGFyaExwTTJBdlI1VDI0cjg3aGxsSDJzRVhV?oc=5",
-    "time": "2026-12-10T05:57:03.000Z",
+    "title": "ASIC 族群受青睞 高盛看好聯發科三大成長動能、重申7,100元目標價",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UTEJOS3hGeG5OeDlGWUVjcEZHOGd1N3F2bERkaHJRNDBxOU9VbW4xLUx1aVFWNW5fdEZqSFIwQmlmVzI0M0p1Y1BMUzhIMmhrNGNZaURZa0JOUdIBX0FVX3lxTE9OWFlZS0M5X3VUeEt1Y1ltUGhHbjhYZmtHeVBsTGZ5aFRkeFZIYjdPS0VHaWFfdFo2R2Flei1RVFBBX1ZybmkyNmhra1pmbjFEUVpPYmNtZURCUHA4UDFn?oc=5",
+    "time": "2026-12-10T12:33:01.000Z",
     "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "聯發科11月營收715億元創歷史新高，年增52.48%-財經焦點情報站",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdFFpVFlsa1BxVHJycDZsTVhocE9lLXFjbFo4RUFMcW5UbTBzV2tFZ3pONXlaMUZHdGFYNm5fQnhyQ2phRkh6V0VrQ1RXdDhPdnJNWmItWG1WcG5POWtXZVNtZ05MZTBZZ3BKOWUtVE82Nm5lZ2E0Q1p3ZlJQLUxCbktB?oc=5",
+    "time": "2026-12-10T12:29:52.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【即時新聞】聯發科11月營收突破715億創歷史新高，AI加速器放量助攻！",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDV5anRXVWJ0N21VWVl2MG9oNVRXWVN5UDJhelVLY2JOS0hGdnQyT0lmMVh4b3lyaFdtWHhGYXJPd0Q1bnpqUUI1RmF6bG1zSDdqWUdTT3FfZW1QSEh2UnJkNFgyQUMzQi1CMDJwTTY4Q0VLR1B5ZUhHWEc2Yy1BaUM0SlVxc0Q2YUxDcW84YVc?oc=5",
+    "time": "2026-12-10T11:57:54.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【即時新聞】聯發科11月營收衝715億元創今年新高，AI ASIC放量帶動股價大漲",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVZkbXhyRzdCODZPLV90UVc5SGFxWVVmd0dzWHVnMGlYSzJ1M2VNOGltek5odzdWWDB3YmNhTjIxakVFR1d2d2NOdnJtOThnaE13QjZVZGNzcldGRjZwZUVLcm8yWHV3NWZuZ0ZyVm5zN19MV0M5bHc2R1JKRUdISGxmLW1VemtCdWRxSVN0WDY?oc=5",
+    "time": "2026-12-10T11:56:42.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯發科11月營收創新高 AI ASIC成最大動能",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY1h2Tk5WY0trVXBZSG1XQU1fRGRlUmFiR0EwM1V3MERyNy1ubUpCcGpNTGVoQm9tVGo5ZTBWaDVPdDZ3TTJBMG9ObHhCNEJQZ2FhRUxjNF9ZZDN1VVdQMjJkVFZPODFQZHJlalNadGJDZ2ZBdkRzTE5YM2FtNDdZNE1YNE9UVEZHVTZTeF9SRW1HOVViNmxHOHVjM3BvYnotV2JfRjFPaV9MMFdNeWFOVmtmaW5DUDF3VE0xMl9ldXJDejl0MGxFRFlUTDk0V3g4LXEyZFN6QXdjb1BHd0tsRTNsQVlLRmZPWjA1a2luWmRia0JIWnF1VUdncUpvNjMtS1lVUGtUbms?oc=5",
+    "time": "2026-12-10T11:31:04.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯發科11月營收衝破715億元創新高 AI晶片放量年增逾52％",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaG5pYXJHSFF5SkN5M0lnaTZHb2Yta0RZR2VRYkhIdFNnV2c4QmpvX0JZcnhaR1J3MVhxWVFkeWY0UUpQcmxsMnJtY1lmY3RUZXlaeHlqWW9UUkxOTGQzSmJKeGlXXzA5ZFAxQzAwcWFIT0pRWGFzdWlJSDdUanZZV2ZTX2IweXRlQ0RPMDlpQTN6Q3QzZTdsOEdyeVdIc3dUTDZnZktjREkyaWFfcDBRQzRoQ2VXUkNleTd0aUhxZWJvZmp3WFpQQXZXMlNOTmxmSzNzbm9Tb053X1ltU05JcjE3LWEyVHBhVXYtVk5YTDYxNGpxc1lxcFo2dEpzOTRHNmVxOVduWFZBN2ZhN0RubDJicDFISnB3cDZId0Ewb1BIR05GdHRtZmlMYmZGcHp2aW9xU0xQZEFQVmsyOHhfQjFRa3dtZEFqandqaDU4c085WVJJallHSw?oc=5",
+    "time": "2026-12-10T11:26:42.000Z",
+    "tags": [
+     "公司事件"
+    ],
     "trusted": false
    }
   ],
   "market": [
+   {
+    "title": "白宮幕僚發信施壓聯準會降息 央行獨立性爭端再度浮上檯面",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOcWZRa25FUU5jcXo5dFUzd2RuTmx2ZWtkVElFT1h1WGpmem9YVFpucllGc3hhc3hIcWpUUjZFSWJacEFzc0kxYkZRdUxlekh2VnZTTTlHYnA2Y0JVVXhucnl6RlJWb0RXRm1ybGlmQ3dNYWtRVU1LcVczV3lLWjBsVXFtS2N5ejJHLUlYakVieURSVF9jQ1ZDdkhtZnJfd2FhWTNJMVVKTzBCUzRPdEkyNmRsZ2Y0enBxbkV6cUIyVTdLUGFHN3V5WjdvbUJZbWg3bmtYdi1wdms1VUhXZERUclgxTDNCRm10VVlkdHA2OFl6LXVYSGRPMm5NTlBCN3pQLUNHTkJyX091TWowVjduSV9aa1N6aF9IU09QT0VWVmQ4RmdXeGZiS29HM0lmamFPVGgyQVA2VFd0Y2NuT1kxNUM3Um1ZUzZ6Q0F5WDhGekV5LW5SbXZDbnVFUmhmM1pqTmExOWlLajNyeUE5RjBBUVNySDU3QjhpUXRJRXhsb0hmdFE0S05BdmtacWlsdFZYaTJhNQ?oc=5",
+    "time": "2026-12-10T18:29:13.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美通膨數據強化聯準會再度升息預期 歐股收黑",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YbkxZRnh3QXVidlFSTWVvSHFFNmRZR0oxVG4zbWt6N21RWEszRmV5T0hMYVNoS3pJRW90N0xYd29JUjZ3SlNBNEZ4T3QyaFBlZ1ZJLXRSTWw?oc=5",
+    "time": "2026-12-10T17:38:05.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美通膨數據強化聯準會再度升息預期　歐股收黑",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSldTX1dPazctc2lVZzJ2NmloX1NlM2dVQzBsRV9NZjVUdWdGVXNaZ09qZHQzZkV3N29JOE5MbEljRjdwUmE3RVZab183UkZ2QTI5QVdmMUNEUdIBX0FVX3lxTE5xRnZVZ3J2V3VZYlo0bFUwME1yNWR5LUVUSTR5RmpUY1ZIQU1JOHhHS1hGMlBWbHZ3N2JicXY5Y0toYldkUkc5S0Y1d3I3SG5FSG1NcFR6by05emZwbERz?oc=5",
+    "time": "2026-12-10T17:36:46.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObkxZaU1qNFM2NzBCNTZFZXlRSGFVaGQ5V2JJRXFkMXJGTFM3ZXJxeTdhOUJJcmtlRlBrUUZDaDFuUnpQNUZDbmc3VmxKb0YwNk54X21fUmJGRDl1eTJwaUpqQUtmdGxTOUNYUzhhQTVZVklreUtYbDRxd0MyVkxLZnRMaVdrbjVJTmtMQkFNUXoybnJiSnFvX2R4MnBmQ3BhOFBUdXpqSVYzMUNDMDFWaXpwMlhuUWRCOWtiODdMTXdUMml4bElna213R0xXUXpmcTloTUE1UV9hOFJQVFIxRWVvQW9wWUNMRGt0dE1nV0dWZGd6QVpQUFZTRmlBQVE4ajNZUUdqWVRYVGZDMktWT19Ud0dlQzViMGw5d3JsaERBRG55b2hqVWd4MHFtbjJYeFFHN3VTRnVnQ3k1OE1CRlZlb01jbWZGd1JyRW1YQlR0UQ?oc=5",
+    "time": "2026-12-10T12:10:13.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
+    "source": "公視新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWnE5Si1OQVZRUXhiTHcxQ19mc2pVU3hnVHk0ZVlzdWpTZDFWU3pDUmVHU0hpTWpGLTBDNzRhbENvZ1JrSlRReGUwdHhCVk0?oc=5",
+    "time": "2026-12-10T11:40:05.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金護盤不等於危機解除！台股跌深 融資者2招自保",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOUFlRmNpRFhETDhzSnBZYnFRR09iZkVnM1Nrd2VDMmZBZVhXVHR1dTBZTEFmbDFiTmV5WGtUOG92b1hCUWRPYlFtRjRzcHpDUzJjOU5kUGlfaUw3eVlrcVVRbnZKcTBFVEltUnl4RVhISVQ4WTNZVXBWeS1pUXpFYTFzMVIxWUFmdHNpZzNsSGlFcklSSi1kd3RuNTdKTjEzTmxJQlA5TktWOEtJZ3gxb3R2Y3BTNFlvdUJkU1hYQlVoU3BSaWtxaG9nbm5WdEVOM2dqRXNPdGkwRy1BVEt2Snh1eE9Sc2JHUVB1TUhGcXEtMnVZQVBYMk9HSm9Fb2Z5eUNTOWtHZWRINng0M2ZiX3BsbnNpcXhuWGh4V0Mzc3FxQWlVNkE1WlRkZjNPSjlmQzQwRmdrRFNRRkJMYXRfd2ZuaWxRRlQzWmdtbjNRNTF1cGFsR0E3T19sUmRKS1FUanJucmNfVko2dW8?oc=5",
+    "time": "2026-12-10T11:12:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
    {
     "title": "聯準會升息後台股劇烈震盪｜新聞事件整理與重點摘要",
     "source": "Yahoo股市",
@@ -121,22 +185,6 @@
     "tags": [
      "利率"
     ],
-    "trusted": false
-   },
-   {
-    "title": "輝達風暴未息 台股10日持續量縮 3萬9000點曇花一現",
-    "source": "Taiwan News",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PZE11YjFvZnN1SExpNzk4LW4tTVRzaC1veVBkcmlDTF93ODF0bEFKbkVQX0ZBWU9VT3pmOWJRU3h6YVpOaUlpSkUzbzh0ZFdLbldtcjV3UDM?oc=5",
-    "time": "2026-12-10T07:44:11.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台股終於利空出盡？專家揭2大利空明朗「不只輝達」：多軍可以開心一下了 | 張大任 | 新聞",
-    "source": "風傳媒",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aMEh5UDg3T1RHUXphRzdlTnJwZ0JRUU90NEtEbmFwSlRSN09vUFgtNHNjMW10NGNsWVRRM09jdGZ6bGR3NmVVS25XMDVxUQ?oc=5",
-    "time": "2026-12-10T06:01:00.000Z",
-    "tags": [],
     "trusted": false
    }
   ]
@@ -148,17 +196,11 @@
   "basedOn": "2026-12-10",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-10T09:43:08.806Z",
+  "fetchedAt": "2026-12-10T21:46:51.471Z",
   "newsSince": "2026-12-10T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-09）早於台股最後收盤日 2026-12-10"
-  ],
-  "warnings": [
-   "證交所尚未公布 2026-12-10 借券賣出餘額",
-   "證交所尚未公布 2026-12-10 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-12-09）早於台股最後收盤日 2026-12-10。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4904,8 +4946,21 @@
    "dealerHedge": 67
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-10",
+  "marginPrev": 11121,
+  "marginToday": 11108,
+  "shortPrev": 36,
+  "shortToday": 49
+ },
+ "lending": {
+  "date": "2026-12-10",
+  "prev": 8498,
+  "today": 8634,
+  "change": 136,
+  "sold": 136,
+  "returned": 0
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 71505078,
@@ -4921,11 +4976,11 @@
   "institutional": {
    "date": "2026-12-10",
    "foreign": -83,
-   "trust": 12.6,
+   "trust": 18.4,
    "dealer": -4.6,
    "dealerSelf": -8.8,
    "dealerHedge": 4.2,
-   "total": -74.9
+   "total": -69.1
   },
   "txf": {
    "date": "2026-12-10",
@@ -4940,9 +4995,9 @@
    "night": {
     "session": "2026-12-10",
     "contract": "臺指期126",
-    "close": 38808,
+    "close": 37695,
     "ref": 38968,
-    "changePct": -0.41
+    "changePct": -3.27
    }
   },
   "foreignFuturesOI": {
@@ -4968,9 +5023,9 @@
       "dealerSelf": -2346,
       "dealerHedge": -38944
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 5556,
+     "marginBalance": 376982,
+     "lendingChange": -16
     },
     {
      "code": "00632R",
@@ -4988,9 +5043,9 @@
       "dealerSelf": 61,
       "dealerHedge": -21421
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 1174,
+     "marginBalance": 270391,
+     "lendingChange": 3198
     }
    ]
   },
@@ -5110,49 +5165,49 @@
    {
     "date": "2026-12-10",
     "foreign": -83,
-    "usdtwd": 33.042
+    "usdtwd": 33.051
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-09",
-   "close": 9228.14,
-   "prevClose": 8933.82,
-   "changePct": 3.29,
+   "date": "2026-12-10",
+   "close": 8794.95,
+   "prevClose": 9228.14,
+   "changePct": -4.69,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-09",
-   "close": 24063.38,
-   "prevClose": 24026.11,
-   "changePct": 0.16,
+   "date": "2026-12-10",
+   "close": 23334.34,
+   "prevClose": 24063.38,
+   "changePct": -3.03,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-09",
-   "close": 7258.07,
-   "prevClose": 7257.08,
-   "changePct": 0.01,
+   "date": "2026-12-10",
+   "close": 7046.57,
+   "prevClose": 7258.07,
+   "changePct": -2.91,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-09",
-   "close": 50735.17,
-   "prevClose": 50738.8,
-   "changePct": -0.01,
+   "date": "2026-12-10",
+   "close": 49148.59,
+   "prevClose": 50735.17,
+   "changePct": -3.13,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-09",
-   "close": 20.73,
-   "prevClose": 21.83,
-   "changePct": -5.04,
+   "date": "2026-12-10",
+   "close": 26.23,
+   "prevClose": 20.73,
+   "changePct": 26.53,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5174,16 +5229,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-10",
-   "close": 33.04,
+   "close": 33.05,
    "prevClose": 32.96,
-   "changePct": 0.25,
+   "changePct": 0.27,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.039,
-    "to": 33.042,
+    "to": 33.051,
     "fromTime": "2026-12-10 14:00",
-    "toTime": "2026-12-10 17:42",
-    "changePct": 0.01
+    "toTime": "2026-12-11 05:46",
+    "changePct": 0.04
    }
   },
   "taiex": {
@@ -5240,15 +5295,15 @@
    "source": "證交所 T86，2026-12-10"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-10 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 11,108 張（-0.12%），融券餘額 49 張",
+   "source": "證交所 MI_MARGN，2026-12-10"
   },
   "txf": {
    "signal": "偏空",
-   "strength": "弱",
-   "data": "臺指期126夜盤 38808（-0.41%，相對日盤收盤 38968）",
+   "strength": "強",
+   "data": "臺指期126夜盤 37695（-3.27%，相對日盤收盤 38968）",
    "source": "期交所即時行情，夜盤 2026-12-10"
   },
   "futures_oi": {
@@ -5258,9 +5313,9 @@
    "source": "期交所 OpenAPI，2026-12-09"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-10 晚間的美股收盤（最新為 2026-12-09，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "強",
+   "data": "費半 -4.69%、那指 -3.03%、標普 -2.91%（2026-12-10 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5278,8 +5333,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.01%（美元兌台幣 33.039 → 33.042）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-10 14:00～2026-12-10 17:42"
+   "data": "台股收盤後新台幣貶值 0.04%（美元兌台幣 33.039 → 33.051）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-10 14:00～2026-12-11 05:46"
   }
  }
 }
