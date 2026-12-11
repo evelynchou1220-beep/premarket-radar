@@ -1,182 +1,128 @@
 {
  "news": {
-  "fetchedAt": "2026-12-11T01:27:51.448Z",
-  "since": "2026-12-10T13:30+08:00",
+  "fetchedAt": "2026-12-11T09:43:22.894Z",
+  "since": "2026-12-11T13:30+08:00",
   "stock": [
    {
-    "title": "台股盤中狂瀉逾1800點！3萬8關卡沒了 市值蒸發近6兆元",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOblBJQ1FKMFRnTTgzeVNxdDBpT3l4WkhkNVcwclhBZk5WbzhIb1FUQnhJTE54aXFPWGJtVjZtMDI0ZGNjQ1A4UjRUeldLR0drakhXMEdUMk5aSnNYZF9rNWJTQXNZUkVsQmUwRXB2RjZFT3NVREFYd3NFWjF1VS0zc3pGdXNYX0M2Qk1qbmNWU3BramE0Z2RtWTZDTV81V192WlZVTlVPWXRuZWtURjI1dVdwWkRmZ0otR2lENHI0XzBrRWlxODdfUUZJVEU0eEhxZlZqYnNZa2VfZVB3SFlsU1BpZ0pqTUpmMEtfMUNzWWs1R1hHblFhR1kxaW8wWUVtaVItTW14NElCU0VIX1FVMWRjcmJIaU43cE9LdFFlOVhVcU1XQXhzTXhMUHJBcklSS01Tc2xnVkd1RkJKVUNGaHE4eXZTcVlHWHkyRy16bTZNcjhXbnlLNTItMnQ1c2d6blE?oc=5",
-    "time": "2026-12-11T01:18:45.000Z",
+    "title": "加權指數重挫 2,065.73 點，創歷史第 6 大跌點！股災潛在原因、盤面焦點與歷史紀錄一次看｜股市話題",
+    "source": "永豐金證券",
+    "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQc1V5WlF0N19BeXBZTjV1cUJ2ekhLcGNKMVFrTUFwTXQ0Njl3VmZES194RU43VGdJbXZJOXVuOXFiYTBqSUVlbWlXRzBWLXhNMmx6ZW1pbjF1bXVSWlIyOWFSTjhORWRKOEhBNUEwNjZlT0VXWnQ1QkFmaktvZGR1NXZmTURHc2hOd3FvVzVBYnk0VW9IdXZIUjVzazFWSk9sNmFTR29qVVRwdzNMY2RtSnJHUUw0dVRENXVDdWxjOEoyVnZRc1VLbTd2d3VnaHVQMUdXVzczcXZsTXJWbkVTYTZPVDRSZFE3bzZwUFA0b2ppd0RaUmJ1NDdKTFRVOHBJdS15Y2JiOWROZkEwQ2JLVXlVcHpDQWdOUGl1c2F0cVdnOEpWSE1ndXJiN3FWMzZIUURyUlhWVDVxZVZLSnNFb0lhNmYtNUJ2TlJiYUlqM2NRakVxT1hkVzRaY2Z5M05NOHBQeEowS1JvNzhKS01vcVVORWF2MGJWTk4tci00azc2M2NqWkUzdWd2OXMxWE9tZnlFTHBMZG9Qd3VKclI3cXlXNG5pdmFTNERhaVVDUmV4N1hoUS1NSU5Iel95V29HX24xVGg4TFJUVnJhcjdOTk43Nm91T0FvSlNEQnU2eGtFQzFiTGx0OUtMbmUzcVF4czFsdzBaTTJuUmZmSGF4STRNTWtYRks2VmpKODFTUFRSTGxBSXhjeGR4aDhUbGhzWEIxaTRfdUx5bC01YmpMSDcxODFKenpYSTBQSUkwby1SOU0?oc=5",
+    "time": "2026-12-11T07:53:59.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "台達電崩8%、聯發科挫5%！台積電重摔100元至2010元 台股開低跌1814點失守37100點大關",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNWEFzNVNLTF9Qc2djanc5Z0d5czlWR2RnY2dqZ21rWHBWeUpvZkwzd09KZXU5VzlCT1k2Xy1NcjNObk5pNEw0emZUVklxZmVOZExXRjRzanNfWnlCcEZ2MVFVX0dmNFpqMlhDS2FpT0IxYTk1WWY0Q0ZLTTFubGI1TDZKQlpIb2l4Y2JGdUcwS0VNUUhMbUdoWUUtVHZlZ2dNcW1ZX182azdnc1loRFlaSFhacTZ1aV9IamV6NGJ6TXlsbzBIaTVLOXRNZkY3X2RXM0VGOW5NMnhsdHVjcU85TEVpemRkMnA3c2tkR2l0N2E5NWx1cnpZQXlVSGN6aVpFNDhKR25qc3BIZU5PM2ZGcTJxQmYydV83M1E1UnhEeEM3T2RtTGc5LWNuNW9MS0FVbk9iTHhrZFplcmR0aERzb05NdXNCZ0Y1dVpPRDA1cDl5Xy1nWEFRS2o5UURqNkg0V19zN0pPMF9WNVB2YU1wUmZpSFN2ZHUwUU11b1pTR3BhcUg3NTV1OE4yNkw1emdsVlh1SHZ0SkJwTWc5bUdiREtYU2pkcE5XUE0xQXlJYmFsdmNjUnpCN3VTQQ?oc=5",
-    "time": "2026-12-11T01:13:16.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台達電第三季營收年增31%，資料中心占比首破五成，子公司斥3.7億買設備！",
-    "source": "JUKSY 街星",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EakhILVFCRUloRDZJRDRrSUpYTm5VYVR0eFF1MWlOWFMzdWxoWko1WXNCS2ZzaVl4RWJfU1VQdnpwR1pjQl94cnpmSWU?oc=5",
-    "time": "2026-12-11T00:19:36.000Z",
+    "title": "台股大跌原因3禍首！暴跌2000點破37K，外資6天賣超1710億，台積電台達電聯發科⋯國安基金護盤銀彈何時補",
+    "source": "今周刊",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWZzdUs1eER2N2dhaDM4T1I4aWJoZWxMNm95a0FJNlFvNWJQbWhtSG1jM1cxMkNvV3hUcWNPT1paUzB6WjJ5c3VLblBSZnF5NHQ0NVYzVnRXU3NMbVQ2SXJ1aGdDcC1XeGhKZFZZR2RiYU9Ob2htVVpSQnVWNlAwbA?oc=5",
+    "time": "2026-12-11T07:37:00.000Z",
     "tags": [
-     "公司事件"
+     "國安基金"
     ],
     "trusted": false
    },
    {
-    "title": "市場變化日報︱穩懋再添新商機，台達電GM露曙光，波若威卻遭下修！哪些投資邏輯變了？",
-    "source": "優分析 UAnalyze",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pREJyRkFVTGlNMy13cWtKOV9xRVMyUTFzMHRtcGxhbE9MMmhVU0E1UmlKSUFZNGFiRTh3c19vdVN1WVJsdV84T2s3dDhFM2loZFRqY0x3?oc=5",
-    "time": "2026-12-10T23:00:00.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "擁AI題材 台達電、智邦明年營運看俏",
-    "source": "中時新聞網",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51Y1JTTmJkamt3ZEFnajZBNW4ybFptU3lFWVc0QkVaakRMT1hrNndER3ZCWjlGaE1PNTRiN202S01WY25SUE1TRnF4clZoUVVfT2NBY2dCMEY0V3NJeEJ5WWhzZTdTZ0FINmRB?oc=5",
-    "time": "2026-12-10T20:10:00.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "擁AI題材台達電、智邦明年營運看俏- 日報",
-    "source": "工商時報",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaFJ5MXhNejJscjNhbVJGc0NHTGw4QVVVU2UzbDNBeWVJWGs0MGZteW9scTAwODZXRlFKRGRaaW5aRm40OTc3VmljUnFIRFpsWXBrZzhSdFBocWhIc2dz?oc=5",
-    "time": "2026-12-10T19:00:00.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "郭哲榮激喊「現在就是用力進場時機」！首選10檔AI股 欣興、台達電、國巨全入列",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOLUNGTzZjb1RxNTRCQWtLNmdkeHgwcUktc0hCNUF0RG1nbXpRMU11a1NPOHBOcTgxcktFOWxQRzNVMTFRZEkwUExTZl91UTMzT21SQWx6TzlTM19FNnVJSUdualRVWVJDb3ZxYk80R25oOEljLVppNm81ODE1WDRLc3Z3VkF4Z2VoOEU0bkgyUTM0cjhsSHpXVjRCMG1TeVFrM0lIRWx1UVYzNklFOU1ac2FtYUV0eXY3akdUbkltR21JeVZKaDlUanNjdnZSQTNZY0M0RUY2RFRWVWNfR1pUMGt1Q3NUZGRpNDFnQmxpTmc5OE4yT3R4STVlZU9DWjlhZVEtU091bGlnOTVZUW1qLVd0SkZhQ1lGenp3LXQyX1NSTUZDbDlfYmdwYThXa2VyaUFRVFVZenNYbmdYLU5Cd2NDRC1QdzBoamQwTmh3Q1JIc0I3aDQ4RGxBSml3Qy14MnlNSERVRUQwZExYaExKaGNmVjkxNTQwMWhYMDREdXZUcnkwd0E?oc=5",
-    "time": "2026-12-10T14:00:00.000Z",
+    "title": "台股大跌2000點，AI融資疑慮再起，台達電崩8%，摔出千元俱樂部！｜口袋日報｜2026.12.11",
+    "source": "口袋證券",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10Y0x0b2VvVVZjRk1vdnBHci1OX0FOTU00UUczT1QwcmVXM3VXcFNJa2lMMnRvQmpqTHBqY0RHSDRUTHFXNDFDU1FubzE3bWNYamVPek9kQmNBNFBJdTBabQ?oc=5",
+    "time": "2026-12-11T06:56:22.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "2308 台達電 - 【台達電(2308)盤後解析】千元大關多空拉鋸 今日台達電微... - 股市爆料同學會",
+    "title": "台股暴跌2065點創史上第6大收盤跌點 台積電跌100元、台達電聯發科跌逾8%",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOc1hFRFFUeDFWVE5fZndDNWl4eWYxNWY0MFhrZk9SN0lVQWlKR1gwT1JTZ3ZEOWIxaElnOWd2Q0x3OWhILXZZbm1zLXg0ZVZHWFpxajYySU9YZzd6a3p0ZzF2d2NtaENiWVg5YXRGS0xuVUlia2xrOUliT1p4c2k2Mm5xNUJ3d3ByWWEyd3VqdFJqRU1PSmw5Mjh2VngzQkcxUjFnQ2d4UFUza0VLX0RWWGp6OFhaVFlfeGZWalU0V2FJZFJOUmlNWFlJZjU4Nm5TN3k5ODNZTjBMcmZyblRNeVdfajJNVTVNMVlOLVRwQ08wbVFBWVJMRTc3aUVnMHBwMW9ielp2NlI3RUFDSzF2SFdkUUxNZjNsaTdVRzlTNXRadW45Nll1djR3WUtjNW10MVYwelUzdk9LdzJDSjBHR1dIVUZWWjRWUENtTjJGbllURjR6Z0NCMXk1NjUxWS1fX2FZQ1ZjbWQtcnVxYTBkR0YwRVdwNm9rbHpKVHNseG5oX1pobFlOeWZoMWh2SUdMZ2lzQUxaazROY2Z2a29RdENuZFJYQQ?oc=5",
+    "time": "2026-12-11T06:55:26.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "2308 台達電- 台達電11月營收719億年增42%！AI電源撐「連2月破700億」 - 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iZGdOcFgzdFBQNmRoYlFaU0t3WFNWRmg4U0tTUkJpcVVjeEFfTndGZWZCeGRHTDlYNUVVaHVHTllWQ3FWOUkxTXJiR2YzTktfNHh3TDJldW8?oc=5",
-    "time": "2026-12-10T12:22:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15TmZDNGp2a3JtSE9FYlB1ZmNrbWdTWE1SVEdoSUxCMjBXUk94aDVxZG14RXhxMG90OXBJa1ZPdXExQ1RPQ2NrNDdieVhCRVBDcnlSQTRLNnI?oc=5",
+    "time": "2026-12-11T06:27:02.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股暴跌2065點寫史上第6大跌點！終場失守3萬7大關台積電大跌100元、台達電、聯發科挫逾8%",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOSmlJN012QXBLSS1Za1k3WHhscUxfZjlvVGxRUVcxckJjTWh1Y1VFTnMzQWVFdzB3QjJiLWl5RTd5bGR6cjRiT0kxclpUZ1dxSlZQN1owS2hRSUs1dTFOd2JULWFwb3JjdFA4YnNrREtidWFjNTV2Rm8tTW1yUkdMc2JVSGN5QXlWQTZJMzBtZWV1Q1E0NHJhdkJRM3U2SGZ0ZGdydG5ZTi1UNFp4d3A4LWhvaThfT1J2Y2xCN2pqUGlSMmZ1NzR5LW13V05WSnZGNWptMi1PaFZpS0N6eHEtMlBQVkJIbmtjVmdobVZuV092SzJOQ1JwU0dkNllxOE92LTFsREZxVHduMF9MNmQ1Z0Nod0NhdTdpN1FuYkdIN1l0YW5mWmZMOWVkU0xGaGItdFlmT3dma3hWM0kwam1rR2o5SW9hM3NMdzBFQm9ISFQtVnRCTFVsemdfVlg2WktrcmMzM1hsMURLRlk2cUFjUC1EdjVUWlZ0dnZOdlEzQUxYa2dybGpmVjQ4TVdXd0FMTHZfUnFJRGhIMHlrOUJWYWxwYlZvVmctXzRXdUlYd3BKQ3A1V0p1U09tem5IZkttaUVFb3p3Qnc3WUE3cHo1RngzZXdKWU95cXI4QWtZZnJIdktHRUw4bURjaHlNZHNPcGJ1NUZCcUdhS00?oc=5",
+    "time": "2026-12-11T05:58:22.000Z",
     "tags": [],
     "trusted": false
    }
   ],
   "market": [
    {
-    "title": "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPUVB0elZHek1qdWtZNlZpcTVQNzlwTzZrVXhjVlRkMDJJaGlxT1A3b1lwaHJSdkRSNmEtZUZwYjBFNHVHZDFNc3pkWWVTVXdjTGFWUWIzeFczQWRPblhMVU9JQUI2SHI5aHJhaG1ocjRZSk14RHE3ckV0Z3ZVUm5nOHkxV1JnQTc1dkZaSG43QUR5emhMRmx6eGNlTW4yUjlzbVQ1M3ZOS0VxaG1tdjZ6a2c2c1E4YWU2d0Nvb2RsOHdZLWJjV29JZmdGYmlCRTVNZ0stYnRZZ2JBSGxQS0RndldUMmtUTGJfS19NZzNhcnl0TUo1RzJ0ZGdROTUxc0ZHU1dVV2pkWThPVlBNcW83bzQzMmhUQ1hqeGlpSUZnanVyVjNaRjdGWTRMV0oybzU3V3pDUUJIUzVvUXQtWnlRY0g2b3pkbDFleW9Kcw?oc=5",
-    "time": "2026-12-10T22:54:21.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQajVXWURTOUFLV0NaRlhmMGdWRVJudlFxWXZvSUJZOGxhZTF0T3pHVUZCSUtxWTlnMTR6dEtLQVhrNTVpSFcwdmZiaVFLVU4weEZJT2xJUG5BR2NsdEdNTzN3SDNIYkt0dUpaa0ZMMnpTcnlvMFYxNGttXy1KTWFKLTljb2ZwZUk1alZvdTJJa1FSWXpkdXNyeTNuMHNTd0hGS1k2Qmg1Z2dEd1VJLTZmWUJWYTBfXzJDbmhwRHdSUE1nSHlNT0xYZ1Fzbm9YN2FlREJTTmNiX0F1eHBWcXdaNERQZ3VhVmZsb3pUTWFUeXFMeDNvUnlIUHpuT3NObUJILTZueExObnNFQktrb190OFZreUMxeVdFRzZ0Z2EweE82VUxTWmxTbTNLbERHOWp1c0FUaTBjX3NnYy16WF9HSVhXbEhVNDJZV0F2RHNoLW44V2tBQjFiM0JrSkpSSzJlNng5VGJB?oc=5",
-    "time": "2026-12-10T22:51:02.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "【盤前】台指夜盤殺1273點 台股今恐不妙",
-    "source": "鏡週刊Mirror Media",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Yb0wxOUxvVlA4eWZIUTk1SXFKNHdFRndvQjFlZHVUc2hYTnNqY3ZTSm05X0hCQXpwVzlTVURlOHlaNnBTNlVXODdoQkcxeGNTWmlxZUlicEVacm11?oc=5",
-    "time": "2026-12-10T22:20:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台股耶誕行情倒數？法人點名中小型股接棒反攻下周國安基金公聽會、CPI成兩大變數- 日報",
-    "source": "工商時報",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CdWgxcUVZVl9OLV84TU85ZVVSOWwxdGZuTWV5SmxIdXV5S0ZQUGVvUVR5SlRMWVduUzcwMy1FTFZDNVY0SDRVdk9PRWNSQWszc05ZUGpnbkxZUGhtdUR3?oc=5",
-    "time": "2026-12-10T19:00:00.000Z",
-    "tags": [
-     "利率",
-     "國安基金"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "白宮幕僚發信施壓聯準會降息 央行獨立性爭端再度浮上檯面",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOcWZRa25FUU5jcXo5dFUzd2RuTmx2ZWtkVElFT1h1WGpmem9YVFpucllGc3hhc3hIcWpUUjZFSWJacEFzc0kxYkZRdUxlekh2VnZTTTlHYnA2Y0JVVXhucnl6RlJWb0RXRm1ybGlmQ3dNYWtRVU1LcVczV3lLWjBsVXFtS2N5ejJHLUlYakVieURSVF9jQ1ZDdkhtZnJfd2FhWTNJMVVKTzBCUzRPdEkyNmRsZ2Y0enBxbkV6cUIyVTdLUGFHN3V5WjdvbUJZbWg3bmtYdi1wdms1VUhXZERUclgxTDNCRm10VVlkdHA2OFl6LXVYSGRPMm5NTlBCN3pQLUNHTkJyX091TWowVjduSV9aa1N6aF9IU09QT0VWVmQ4RmdXeGZiS29HM0lmamFPVGgyQVA2VFd0Y2NuT1kxNUM3Um1ZUzZ6Q0F5WDhGekV5LW5SbXZDbnVFUmhmM1pqTmExOWlLajNyeUE5RjBBUVNySDU3QjhpUXRJRXhsb0hmdFE0S05BdmtacWlsdFZYaTJhNQ?oc=5",
-    "time": "2026-12-10T18:29:13.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美通膨數據強化聯準會再度升息預期　歐股收黑",
-    "source": "經濟日報",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSldTX1dPazctc2lVZzJ2NmloX1NlM2dVQzBsRV9NZjVUdWdGVXNaZ09qZHQzZkV3N29JOE5MbEljRjdwUmE3RVZab183UkZ2QTI5QVdmMUNEUdIBX0FVX3lxTE5xRnZVZ3J2V3VZYlo0bFUwME1yNWR5LUVUSTR5RmpUY1ZIQU1JOHhHS1hGMlBWbHZ3N2JicXY5Y0toYldkUkc5S0Y1d3I3SG5FSG1NcFR6by05emZwbERz?oc=5",
-    "time": "2026-12-10T17:36:46.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObkxZaU1qNFM2NzBCNTZFZXlRSGFVaGQ5V2JJRXFkMXJGTFM3ZXJxeTdhOUJJcmtlRlBrUUZDaDFuUnpQNUZDbmc3VmxKb0YwNk54X21fUmJGRDl1eTJwaUpqQUtmdGxTOUNYUzhhQTVZVklreUtYbDRxd0MyVkxLZnRMaVdrbjVJTmtMQkFNUXoybnJiSnFvX2R4MnBmQ3BhOFBUdXpqSVYzMUNDMDFWaXpwMlhuUWRCOWtiODdMTXdUMml4bElna213R0xXUXpmcTloTUE1UV9hOFJQVFIxRWVvQW9wWUNMRGt0dE1nV0dWZGd6QVpQUFZTRmlBQVE4ajNZUUdqWVRYVGZDMktWT19Ud0dlQzViMGw5d3JsaERBRG55b2hqVWd4MHFtbjJYeFFHN3VTRnVnQ3k1OE1CRlZlb01jbWZGd1JyRW1YQlR0UQ?oc=5",
-    "time": "2026-12-10T12:10:13.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
-    "source": "公視新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWnE5Si1OQVZRUXhiTHcxQ19mc2pVU3hnVHk0ZVlzdWpTZDFWU3pDUmVHU0hpTWpGLTBDNzRhbENvZ1JrSlRReGUwdHhCVk0?oc=5",
-    "time": "2026-12-10T11:40:05.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美國聯準會12月升息決策｜新聞事件整理與重點摘要",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JQjFVeXNmWjdGUm9WLWpBb3dLeTlEcXdVLXRDT0lCY21zSGQ1empySjdWZUV6RnR3TlpQb3BLd2twMTV6c2NZQkVaOG9fQk5FX1k3Vl94ZzhkUGRPOEtFTkROcEpRNjJmOW45X2hHeElQcUpVVWZxS2Z2ZG9sNGs?oc=5",
-    "time": "2026-12-10T11:21:30.000Z",
-    "tags": [
-     "利率"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金護盤不等於危機解除！台股跌深 融資者2招自保",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOUFlRmNpRFhETDhzSnBZYnFRR09iZkVnM1Nrd2VDMmZBZVhXVHR1dTBZTEFmbDFiTmV5WGtUOG92b1hCUWRPYlFtRjRzcHpDUzJjOU5kUGlfaUw3eVlrcVVRbnZKcTBFVEltUnl4RVhISVQ4WTNZVXBWeS1pUXpFYTFzMVIxWUFmdHNpZzNsSGlFcklSSi1kd3RuNTdKTjEzTmxJQlA5TktWOEtJZ3gxb3R2Y3BTNFlvdUJkU1hYQlVoU3BSaWtxaG9nbm5WdEVOM2dqRXNPdGkwRy1BVEt2Snh1eE9Sc2JHUVB1TUhGcXEtMnVZQVBYMk9HSm9Fb2Z5eUNTOWtHZWRINng0M2ZiX3BsbnNpcXhuWGh4V0Mzc3FxQWlVNkE1WlRkZjNPSjlmQzQwRmdrRFNRRkJMYXRfd2ZuaWxRRlQzWmdtbjNRNTF1cGFsR0E3T19sUmRKS1FUanJucmNfVko2dW8?oc=5",
-    "time": "2026-12-10T11:12:00.000Z",
+    "title": "【台股失守3萬7「周末恐還有鬼故事」 專家驚：國安基金請支援護盤】\n國安基金要來了沒！  （#01J）",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPWTdpamxFdndUZkI5Qmt4V01kdmlvVmE2dUFBOVhFc0g1bDN3bjRDQ2xtZl92UkxmZzZRVU03LXZGNldSSnp4TTZvSXY2QjF4dVRST1RTYnZGdXdNbTdnZTgyOVlya2pPSzRZZjFHWF9LaHFSVC0yYnpZQm5tVXlJRDI2WjZqVkZhbGM4Q0JpRWVuN2lPYThRdFhFQ3VGNG44U2V3RnlER0ZWbUJKYU9OTHM3YmNNUUZfd0dzWWp5MGZIWmJ4d010Z3d0b2RXengzbzFsdUZVNUI3YTBMZXdIcDZUUEZ6YWZYTzVrZXFkeEdWTFJpYmN2TmN2cEFRelZkbVR1ZXBFV1p4OG5MM0lGdGFsdERJWS0yNXYxdlYzazI1UG9lemJCNEJ3bW1YMWVydVJFNVBOQ0lRUmQ1ejRGR0hGRWtsMHJiUm54SEtOeVpySDRkZWp3YU1SMVN2RGdra3hlWjlTU3h3bVY1S19XWUZPSjBqX19ldF9raTdIQ3lzSDdZUlpaU1lFVjQ3dE5JNk8yZUtGTTVXenBZV0xZcTY1V1lpTXFlUmJDV1Q3RWYzVXR0XzdHbXRkTUlOQm0xVjRIRk1kWC1oZzdSOXlXSHBxYnRGd3RFckhaMWJCb0pEOWwwNjdoTHQ2ajd0SlM1SVlRVGZESk5IbnBxVXZr?oc=5",
+    "time": "2026-12-11T09:31:17.000Z",
     "tags": [
      "國安基金"
     ],
     "trusted": false
    },
    {
-    "title": "聯準會升息後台股劇烈震盪｜新聞事件整理與重點摘要",
+    "title": "美股重挫、台股慘崩2000點，聯準會真的會終結牛市嗎？",
+    "source": "天下雜誌",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Id291cU1HQmJBbnotUzhmQW9vMmdYbFpfQXg2YkRRamRfWGpOc3NINUpGUXo1VXNFVVNuYkdJSFdfRFYtQUc3OHRfMGh3QQ?oc=5",
+    "time": "2026-12-11T09:27:39.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "財經一週：台股創史上第6大跌點、黃仁勳年薪降至1美元、聯準會升息1碼",
+    "source": "天下雜誌",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nTFA1X05mRkpEb2JMeFFMMGIweVY4Mi0wRWlIY1MzaXRjREE5ZmxqdGdvMzRkaDJRT21QWmR3bXpuOWFqSVRVYzVVSEFVdw?oc=5",
+    "time": "2026-12-11T09:27:39.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "好市多財報報喜、關稅退款回饋降價！囤貨潮帶動計劃外消費 連1,300美元按摩椅都賣得更好",
     "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsZ3IzN21BY1dqSHctdl9YdWUzQTRHTGtnQzRFN2ZrSnpLQWgtY3I1X2g2UXF0b295MkJxSy1KZjJadlpoMjJZQkNpSk9Dcy1MZW5RU1hjSlI4eVlnRHB6bXg4aVlDZXlZLXF0NHotbXE0RmtPTS01M192V2xwVEE?oc=5",
-    "time": "2026-12-10T08:31:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQU05QWE5iZmt4Q0cteFFnbVgxQjV5OFV5c2tOdXJ3SWJvN21wTWJuY3VGNEt4VFpWclBKRXI4VUZQRzRndm1oakp1NU1uLU9vT3RadmlLUFF0NGtnRDcxZDRDa3o4cGUtR1kxcE10X19nVWVObjNfNXRoNl9JX2FoNmZoSTJ1Q3J5R1MyNWRtVlhzY1p1SmZNczdFT3ZCdkZRNmk4V3FJcDNUSlQxZ1JaeWRYOG0wbWJWNTRTNDJlaGptX1pjaFdPLUNzNGx1YnBBN2xnMjlMMFhBUnZxdG1BZ1V2UVpMb1BNRGw5cE5aU3JELUdNdnhwTF9FRkVIaENIZnZET0IyTGo3cHNqeHVSSVBtNEs4X2dhZ0NrSTFVOTZKNVgzTjFJZy1zRGsyeVBQcVVrYlZtMnlyR2ZNWHRsUHI2Z000bVpaTWFTRlBWemlxN3JLY3ktb1VyZmNxUkNXaElCSG5JMTRteEtvQXVBRWdCeEhrYUhudWZXbGhod1dPT0pYQTNQRDc3ajZZWjh0c25OLVRGcDY5Q09VNm1KNzJZR3RQWHJUZnJ6TU1fbWluYjIyeGY2Z280NmNMQ0NEQS1ZTjhDeGdhbU15N29iMWVhMW11OGQ0eEphNGFNRFhmbTNFMHNfSTd1TE0wWmlsdnlOcVN6Z2lmb3ZPVjhLajNOV3JvY2dUYi02SFpvVFczdld1R1E?oc=5",
+    "time": "2026-12-11T07:48:25.000Z",
+    "tags": [
+     "關稅貿易",
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股大跌原因3禍首！暴跌2000點破37K，外資6天賣超1710億，台積電台達電聯發科⋯國安基金護盤銀彈何時補",
+    "source": "今周刊",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWZzdUs1eER2N2dhaDM4T1I4aWJoZWxMNm95a0FJNlFvNWJQbWhtSG1jM1cxMkNvV3hUcWNPT1paUzB6WjJ5c3VLblBSZnF5NHQ0NVYzVnRXU3NMbVQ2SXJ1aGdDcC1XeGhKZFZZR2RiYU9Ob2htVVpSQnVWNlAwbA?oc=5",
+    "time": "2026-12-11T07:37:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "川普怒轟親點聯準會主席升息「瘋狂」！美股暴跌、降息省6,600億算盤真打得響？",
+    "source": "理財周刊",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WOG90azdGeHZlLVJwWEVfVlllM1RCWnpuVjktTHhCWmVjTEtIUWVGenplQmN6cVh2Z0ZxYkJXTlMwckZmLWZJSnY5RDBPb09LUU11VDctZWpoMmVaa0dDNFhsc0Z3WVJCYXJ0VjRBdw?oc=5",
+    "time": "2026-12-11T07:12:39.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "貝萊德無懼聯準會延續鷹派立場 優質債券收益躍亮點",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQaW1ocUp3ZFZrNUxHTGxBSEs0MTNENFNQWlRndk12LXpMel9qR3JrNnNWR3hhV2ptTllUaDJMLW9XQkV5ellXNGVONU5KQlFlaFhOUXdKd2lSa212ZjNTSUE4cktHYS10QUNOQ1VKbFUwd3EwODhzSVl2YWVGOW5SVERYcWxiaWF0eWRTUjhLNmxTQ0tsdXlOQUV4NDJNYWFqbzc5OHNlemNhS2tiNDFHRXlMbXJjMGNVWGpaaGMySjBLcDRWMVMyNmNkN19YVU9ZU0htTVVkTXFtVE00UEQ3WUdwN1NRVkVIVXFDVFBYUENZY09JRW8wS2I5WTJZWnppazZPZVhIU2g1SlM1YW93NE9MTEk0a2lfbnRmVTAtMDFnaHJUX29IcjFuTmpRTG82MGRvOXl0NmVfZnhNcGZMcFVka3dOZlpYTkZBSkgxY0w0OHU5UkpxajlobVh1VFA4Nk9JWEp1ckExcE1MRE1kZg?oc=5",
+    "time": "2026-12-11T07:00:17.000Z",
     "tags": [
      "利率"
     ],
@@ -188,22 +134,22 @@
   "code": "2308",
   "name": "台達電",
   "target": "2026-12-14",
-  "basedOn": "2026-12-10",
+  "basedOn": "2026-12-11",
   "closedDays": [
-   "2026-12-11",
    "2026-12-12",
    "2026-12-13"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-11T01:27:51.448Z",
-  "newsSince": "2026-12-10T13:30+08:00",
+  "fetchedAt": "2026-12-11T09:43:22.894Z",
+  "newsSince": "2026-12-11T13:30+08:00",
   "timingOk": false,
   "stale": [
-   "尚無 2026-12-10 晚間的台指期夜盤"
+   "美股（2026-12-10）早於台股最後收盤日 2026-12-11"
   ],
   "warnings": [
-   "台指期夜盤尚無最新資料（夜盤 15:00 開盤、隔日 05:00 收盤）",
-   "⏰ 時序檢查未通過：尚無 2026-12-10 晚間的台指期夜盤。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
+   "證交所尚未公布 2026-12-11 借券賣出餘額",
+   "證交所尚未公布 2026-12-11 融資融券",
+   "⏰ 時序檢查未通過：美股（2026-12-10）早於台股最後收盤日 2026-12-11。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
    {
@@ -253,23 +199,23 @@
   ]
  },
  "indicators": {
-  "close": 1045,
-  "prevClose": 1040,
-  "changePct": 0.48,
-  "ma5": 1088,
-  "ma10": 1125.5,
-  "ma20": 1094,
-  "ma60": 1451,
-  "rsi14": 39.8,
-  "k": 24.2,
-  "d": 42.9,
-  "prevK": 32.8,
-  "prevD": 52.2,
-  "volumeRatio": 0.61,
+  "close": 955,
+  "prevClose": 1045,
+  "changePct": -8.61,
+  "ma5": 1039,
+  "ma10": 1108.5,
+  "ma20": 1079.75,
+  "ma60": 1439.92,
+  "rsi14": 35,
+  "k": 17.4,
+  "d": 34.4,
+  "prevK": 24.2,
+  "prevD": 42.9,
+  "volumeRatio": 1.1,
   "candle": {
-   "bodyPct": -3.85,
-   "upperShadowPct": 0.48,
-   "lowerShadowPct": 0.48
+   "bodyPct": -2.68,
+   "upperShadowPct": 0.57,
+   "lowerShadowPct": 1.34
   },
   "high60": 2115,
   "low60": 864
@@ -4378,496 +4324,505 @@
    "low": 1040,
    "close": 1045,
    "volume": 11016119
+  },
+  {
+   "date": "2026-12-11",
+   "open": 983,
+   "high": 989,
+   "low": 941,
+   "close": 955,
+   "volume": 17637079
   }
  ],
  "intraday": [
   {
    "time": "09:00",
-   "ts": 1796864400,
-   "open": 1085,
-   "high": 1090,
-   "low": 1070,
-   "close": 1085,
-   "volume": 1558614
+   "ts": 1796950800,
+   "open": 983,
+   "high": 989,
+   "low": 964,
+   "close": 964,
+   "volume": 0
   },
   {
    "time": "09:05",
-   "ts": 1796864700,
-   "open": 1085,
-   "high": 1085,
-   "low": 1075,
-   "close": 1075,
-   "volume": 349402
+   "ts": 1796951100,
+   "open": 965,
+   "high": 965,
+   "low": 959,
+   "close": 961,
+   "volume": 855712
   },
   {
    "time": "09:10",
-   "ts": 1796865000,
-   "open": 1075,
-   "high": 1080,
-   "low": 1065,
-   "close": 1070,
-   "volume": 381527
+   "ts": 1796951400,
+   "open": 961,
+   "high": 972,
+   "low": 961,
+   "close": 966,
+   "volume": 496434
   },
   {
    "time": "09:15",
-   "ts": 1796865300,
-   "open": 1065,
-   "high": 1075,
-   "low": 1065,
-   "close": 1070,
-   "volume": 381728
+   "ts": 1796951700,
+   "open": 966,
+   "high": 968,
+   "low": 960,
+   "close": 960,
+   "volume": 427842
   },
   {
    "time": "09:20",
-   "ts": 1796865600,
-   "open": 1070,
-   "high": 1085,
-   "low": 1070,
-   "close": 1085,
-   "volume": 294398
+   "ts": 1796952000,
+   "open": 961,
+   "high": 964,
+   "low": 959,
+   "close": 959,
+   "volume": 403002
   },
   {
    "time": "09:25",
-   "ts": 1796865900,
-   "open": 1085,
-   "high": 1085,
-   "low": 1070,
-   "close": 1070,
-   "volume": 478714
+   "ts": 1796952300,
+   "open": 959,
+   "high": 961,
+   "low": 953,
+   "close": 955,
+   "volume": 636961
   },
   {
    "time": "09:30",
-   "ts": 1796866200,
-   "open": 1075,
-   "high": 1080,
-   "low": 1070,
-   "close": 1070,
-   "volume": 180602
+   "ts": 1796952600,
+   "open": 955,
+   "high": 957,
+   "low": 951,
+   "close": 951,
+   "volume": 347330
   },
   {
    "time": "09:35",
-   "ts": 1796866500,
-   "open": 1075,
-   "high": 1075,
-   "low": 1065,
-   "close": 1065,
-   "volume": 255971
+   "ts": 1796952900,
+   "open": 952,
+   "high": 954,
+   "low": 948,
+   "close": 953,
+   "volume": 610029
   },
   {
    "time": "09:40",
-   "ts": 1796866800,
-   "open": 1065,
-   "high": 1070,
-   "low": 1060,
-   "close": 1060,
-   "volume": 360408
+   "ts": 1796953200,
+   "open": 952,
+   "high": 953,
+   "low": 948,
+   "close": 949,
+   "volume": 284757
   },
   {
    "time": "09:45",
-   "ts": 1796867100,
-   "open": 1060,
-   "high": 1065,
-   "low": 1050,
-   "close": 1050,
-   "volume": 298883
+   "ts": 1796953500,
+   "open": 949,
+   "high": 950,
+   "low": 946,
+   "close": 946,
+   "volume": 280201
   },
   {
    "time": "09:50",
-   "ts": 1796867400,
-   "open": 1050,
-   "high": 1060,
-   "low": 1045,
-   "close": 1060,
-   "volume": 532256
+   "ts": 1796953800,
+   "open": 946,
+   "high": 947,
+   "low": 941,
+   "close": 941,
+   "volume": 1129046
   },
   {
    "time": "09:55",
-   "ts": 1796867700,
-   "open": 1060,
-   "high": 1065,
-   "low": 1050,
-   "close": 1060,
-   "volume": 235469
+   "ts": 1796954100,
+   "open": 941,
+   "high": 947,
+   "low": 941,
+   "close": 945,
+   "volume": 787594
   },
   {
    "time": "10:00",
-   "ts": 1796868000,
-   "open": 1060,
-   "high": 1060,
-   "low": 1050,
-   "close": 1055,
-   "volume": 78453
+   "ts": 1796954400,
+   "open": 946,
+   "high": 946,
+   "low": 944,
+   "close": 945,
+   "volume": 178942
   },
   {
    "time": "10:05",
-   "ts": 1796868300,
-   "open": 1055,
-   "high": 1060,
-   "low": 1050,
-   "close": 1050,
-   "volume": 160276
+   "ts": 1796954700,
+   "open": 945,
+   "high": 945,
+   "low": 943,
+   "close": 943,
+   "volume": 128345
   },
   {
    "time": "10:10",
-   "ts": 1796868600,
-   "open": 1050,
-   "high": 1050,
-   "low": 1045,
-   "close": 1050,
-   "volume": 233970
+   "ts": 1796955000,
+   "open": 943,
+   "high": 946,
+   "low": 943,
+   "close": 945,
+   "volume": 207302
   },
   {
    "time": "10:15",
-   "ts": 1796868900,
-   "open": 1050,
-   "high": 1055,
-   "low": 1040,
-   "close": 1055,
-   "volume": 439100
+   "ts": 1796955300,
+   "open": 946,
+   "high": 946,
+   "low": 942,
+   "close": 942,
+   "volume": 391522
   },
   {
    "time": "10:20",
-   "ts": 1796869200,
-   "open": 1055,
-   "high": 1055,
-   "low": 1045,
-   "close": 1045,
-   "volume": 111984
+   "ts": 1796955600,
+   "open": 943,
+   "high": 943,
+   "low": 941,
+   "close": 942,
+   "volume": 518849
   },
   {
    "time": "10:25",
-   "ts": 1796869500,
-   "open": 1045,
-   "high": 1050,
-   "low": 1045,
-   "close": 1050,
-   "volume": 65882
+   "ts": 1796955900,
+   "open": 942,
+   "high": 942,
+   "low": 941,
+   "close": 941,
+   "volume": 242338
   },
   {
    "time": "10:30",
-   "ts": 1796869800,
-   "open": 1050,
-   "high": 1060,
-   "low": 1050,
-   "close": 1055,
-   "volume": 236893
+   "ts": 1796956200,
+   "open": 942,
+   "high": 942,
+   "low": 941,
+   "close": 941,
+   "volume": 1396180
   },
   {
    "time": "10:35",
-   "ts": 1796870100,
-   "open": 1055,
-   "high": 1060,
-   "low": 1045,
-   "close": 1045,
-   "volume": 101102
+   "ts": 1796956500,
+   "open": 941,
+   "high": 941,
+   "low": 941,
+   "close": 941,
+   "volume": 276843
   },
   {
    "time": "10:40",
-   "ts": 1796870400,
-   "open": 1050,
-   "high": 1055,
-   "low": 1050,
-   "close": 1050,
-   "volume": 47165
+   "ts": 1796956800,
+   "open": 941,
+   "high": 942,
+   "low": 941,
+   "close": 941,
+   "volume": 153273
   },
   {
    "time": "10:45",
-   "ts": 1796870700,
-   "open": 1055,
-   "high": 1055,
-   "low": 1045,
-   "close": 1050,
-   "volume": 92422
+   "ts": 1796957100,
+   "open": 941,
+   "high": 943,
+   "low": 941,
+   "close": 942,
+   "volume": 96289
   },
   {
    "time": "10:50",
-   "ts": 1796871000,
-   "open": 1045,
-   "high": 1055,
-   "low": 1045,
-   "close": 1055,
-   "volume": 148198
+   "ts": 1796957400,
+   "open": 943,
+   "high": 948,
+   "low": 943,
+   "close": 947,
+   "volume": 168102
   },
   {
    "time": "10:55",
-   "ts": 1796871300,
-   "open": 1050,
-   "high": 1060,
-   "low": 1050,
-   "close": 1055,
-   "volume": 309254
+   "ts": 1796957700,
+   "open": 947,
+   "high": 953,
+   "low": 947,
+   "close": 950,
+   "volume": 197644
   },
   {
    "time": "11:00",
-   "ts": 1796871600,
-   "open": 1055,
-   "high": 1055,
-   "low": 1050,
-   "close": 1055,
-   "volume": 50217
+   "ts": 1796958000,
+   "open": 950,
+   "high": 951,
+   "low": 945,
+   "close": 950,
+   "volume": 354151
   },
   {
    "time": "11:05",
-   "ts": 1796871900,
-   "open": 1055,
-   "high": 1060,
-   "low": 1050,
-   "close": 1055,
-   "volume": 156179
+   "ts": 1796958300,
+   "open": 950,
+   "high": 950,
+   "low": 948,
+   "close": 949,
+   "volume": 41887
   },
   {
    "time": "11:10",
-   "ts": 1796872200,
-   "open": 1055,
-   "high": 1055,
-   "low": 1050,
-   "close": 1050,
-   "volume": 44330
+   "ts": 1796958600,
+   "open": 949,
+   "high": 949,
+   "low": 947,
+   "close": 947,
+   "volume": 64479
   },
   {
    "time": "11:15",
-   "ts": 1796872500,
-   "open": 1050,
-   "high": 1050,
-   "low": 1050,
-   "close": 1050,
-   "volume": 19551
+   "ts": 1796958900,
+   "open": 947,
+   "high": 949,
+   "low": 947,
+   "close": 949,
+   "volume": 60430
   },
   {
    "time": "11:20",
-   "ts": 1796872800,
-   "open": 1055,
-   "high": 1060,
-   "low": 1050,
-   "close": 1055,
-   "volume": 135958
+   "ts": 1796959200,
+   "open": 949,
+   "high": 953,
+   "low": 949,
+   "close": 952,
+   "volume": 72202
   },
   {
    "time": "11:25",
-   "ts": 1796873100,
-   "open": 1055,
-   "high": 1060,
-   "low": 1050,
-   "close": 1060,
-   "volume": 207251
+   "ts": 1796959500,
+   "open": 952,
+   "high": 954,
+   "low": 951,
+   "close": 954,
+   "volume": 108139
   },
   {
    "time": "11:30",
-   "ts": 1796873400,
-   "open": 1055,
-   "high": 1060,
-   "low": 1055,
-   "close": 1060,
-   "volume": 46327
+   "ts": 1796959800,
+   "open": 953,
+   "high": 957,
+   "low": 953,
+   "close": 955,
+   "volume": 171975
   },
   {
    "time": "11:35",
-   "ts": 1796873700,
-   "open": 1055,
-   "high": 1060,
-   "low": 1055,
-   "close": 1060,
-   "volume": 17800
+   "ts": 1796960100,
+   "open": 955,
+   "high": 957,
+   "low": 951,
+   "close": 955,
+   "volume": 162841
   },
   {
    "time": "11:40",
-   "ts": 1796874000,
-   "open": 1060,
-   "high": 1065,
-   "low": 1055,
-   "close": 1065,
-   "volume": 204906
+   "ts": 1796960400,
+   "open": 954,
+   "high": 955,
+   "low": 953,
+   "close": 953,
+   "volume": 125713
   },
   {
    "time": "11:45",
-   "ts": 1796874300,
-   "open": 1065,
-   "high": 1065,
-   "low": 1055,
-   "close": 1055,
-   "volume": 101666
+   "ts": 1796960700,
+   "open": 953,
+   "high": 953,
+   "low": 950,
+   "close": 951,
+   "volume": 126474
   },
   {
    "time": "11:50",
-   "ts": 1796874600,
-   "open": 1055,
-   "high": 1060,
-   "low": 1055,
-   "close": 1055,
-   "volume": 21011
+   "ts": 1796961000,
+   "open": 950,
+   "high": 951,
+   "low": 949,
+   "close": 951,
+   "volume": 136054
   },
   {
    "time": "11:55",
-   "ts": 1796874900,
-   "open": 1060,
-   "high": 1060,
-   "low": 1055,
-   "close": 1060,
-   "volume": 23980
+   "ts": 1796961300,
+   "open": 951,
+   "high": 954,
+   "low": 950,
+   "close": 953,
+   "volume": 74511
   },
   {
    "time": "12:00",
-   "ts": 1796875200,
-   "open": 1060,
-   "high": 1060,
-   "low": 1050,
-   "close": 1050,
-   "volume": 85376
+   "ts": 1796961600,
+   "open": 952,
+   "high": 952,
+   "low": 951,
+   "close": 951,
+   "volume": 45571
   },
   {
    "time": "12:05",
-   "ts": 1796875500,
-   "open": 1050,
-   "high": 1055,
-   "low": 1050,
-   "close": 1055,
-   "volume": 66549
+   "ts": 1796961900,
+   "open": 951,
+   "high": 952,
+   "low": 951,
+   "close": 951,
+   "volume": 75755
   },
   {
    "time": "12:10",
-   "ts": 1796875800,
-   "open": 1055,
-   "high": 1055,
-   "low": 1050,
-   "close": 1050,
-   "volume": 50320
+   "ts": 1796962200,
+   "open": 951,
+   "high": 958,
+   "low": 951,
+   "close": 958,
+   "volume": 163359
   },
   {
    "time": "12:15",
-   "ts": 1796876100,
-   "open": 1055,
-   "high": 1055,
-   "low": 1050,
-   "close": 1055,
-   "volume": 25978
+   "ts": 1796962500,
+   "open": 958,
+   "high": 966,
+   "low": 957,
+   "close": 965,
+   "volume": 331176
   },
   {
    "time": "12:20",
-   "ts": 1796876400,
-   "open": 1050,
-   "high": 1055,
-   "low": 1050,
-   "close": 1050,
-   "volume": 39784
+   "ts": 1796962800,
+   "open": 965,
+   "high": 967,
+   "low": 963,
+   "close": 965,
+   "volume": 205008
   },
   {
    "time": "12:25",
-   "ts": 1796876700,
-   "open": 1055,
-   "high": 1060,
-   "low": 1050,
-   "close": 1060,
-   "volume": 115470
+   "ts": 1796963100,
+   "open": 966,
+   "high": 969,
+   "low": 965,
+   "close": 969,
+   "volume": 163248
   },
   {
    "time": "12:30",
-   "ts": 1796877000,
-   "open": 1060,
-   "high": 1060,
-   "low": 1055,
-   "close": 1060,
-   "volume": 48894
+   "ts": 1796963400,
+   "open": 969,
+   "high": 970,
+   "low": 966,
+   "close": 967,
+   "volume": 196651
   },
   {
    "time": "12:35",
-   "ts": 1796877300,
-   "open": 1060,
-   "high": 1060,
-   "low": 1055,
-   "close": 1060,
-   "volume": 146771
+   "ts": 1796963700,
+   "open": 966,
+   "high": 969,
+   "low": 966,
+   "close": 968,
+   "volume": 168403
   },
   {
    "time": "12:40",
-   "ts": 1796877600,
-   "open": 1065,
-   "high": 1065,
-   "low": 1060,
-   "close": 1065,
-   "volume": 66854
+   "ts": 1796964000,
+   "open": 968,
+   "high": 969,
+   "low": 961,
+   "close": 962,
+   "volume": 265831
   },
   {
    "time": "12:45",
-   "ts": 1796877900,
-   "open": 1065,
-   "high": 1065,
-   "low": 1060,
-   "close": 1065,
-   "volume": 54361
+   "ts": 1796964300,
+   "open": 961,
+   "high": 962,
+   "low": 959,
+   "close": 960,
+   "volume": 142158
   },
   {
    "time": "12:50",
-   "ts": 1796878200,
-   "open": 1065,
-   "high": 1065,
-   "low": 1060,
-   "close": 1065,
-   "volume": 61845
+   "ts": 1796964600,
+   "open": 960,
+   "high": 960,
+   "low": 957,
+   "close": 958,
+   "volume": 82412
   },
   {
    "time": "12:55",
-   "ts": 1796878500,
-   "open": 1065,
-   "high": 1065,
-   "low": 1050,
-   "close": 1055,
-   "volume": 276928
+   "ts": 1796964900,
+   "open": 958,
+   "high": 961,
+   "low": 957,
+   "close": 959,
+   "volume": 113491
   },
   {
    "time": "13:00",
-   "ts": 1796878800,
-   "open": 1050,
-   "high": 1055,
-   "low": 1050,
-   "close": 1050,
-   "volume": 94626
+   "ts": 1796965200,
+   "open": 959,
+   "high": 962,
+   "low": 958,
+   "close": 958,
+   "volume": 151467
   },
   {
    "time": "13:05",
-   "ts": 1796879100,
-   "open": 1050,
-   "high": 1055,
-   "low": 1050,
-   "close": 1055,
-   "volume": 216775
+   "ts": 1796965500,
+   "open": 959,
+   "high": 960,
+   "low": 956,
+   "close": 956,
+   "volume": 174036
   },
   {
    "time": "13:10",
-   "ts": 1796879400,
-   "open": 1050,
-   "high": 1055,
-   "low": 1045,
-   "close": 1045,
-   "volume": 142763
+   "ts": 1796965800,
+   "open": 957,
+   "high": 962,
+   "low": 956,
+   "close": 960,
+   "volume": 234434
   },
   {
    "time": "13:15",
-   "ts": 1796879700,
-   "open": 1050,
-   "high": 1050,
-   "low": 1045,
-   "close": 1045,
-   "volume": 103933
+   "ts": 1796966100,
+   "open": 960,
+   "high": 960,
+   "low": 957,
+   "close": 958,
+   "volume": 135847
   },
   {
    "time": "13:20",
-   "ts": 1796880000,
-   "open": 1050,
-   "high": 1050,
-   "low": 1045,
-   "close": 1050,
-   "volume": 255972
+   "ts": 1796966400,
+   "open": 959,
+   "high": 959,
+   "low": 953,
+   "close": 956,
+   "volume": 310024
+  },
+  {
+   "time": "13:30",
+   "ts": 1796967000,
+   "open": 955,
+   "high": 955,
+   "low": 955,
+   "close": 955,
+   "volume": 0
   }
  ],
  "institutional": [
-  {
-   "date": "2026-11-27",
-   "foreign": -2084,
-   "trust": 41,
-   "dealer": -39,
-   "dealerSelf": 4,
-   "dealerHedge": -44
-  },
   {
    "date": "2026-11-30",
    "foreign": -1451,
@@ -4939,23 +4894,18 @@
    "dealer": 65,
    "dealerSelf": 28,
    "dealerHedge": 37
+  },
+  {
+   "date": "2026-12-11",
+   "foreign": -821,
+   "trust": -1900,
+   "dealer": -276,
+   "dealerSelf": -117,
+   "dealerHedge": -159
   }
  ],
- "margin": {
-  "date": "2026-12-10",
-  "marginPrev": 9300,
-  "marginToday": 9432,
-  "shortPrev": 31,
-  "shortToday": 64
- },
- "lending": {
-  "date": "2026-12-10",
-  "prev": 10972,
-  "today": 10931,
-  "change": -41,
-  "sold": 190,
-  "returned": 231
- },
+ "margin": null,
+ "lending": null,
  "revenue": {
   "month": "2026-11",
   "revenue": 71958955,
@@ -4969,13 +4919,13 @@
  },
  "market": {
   "institutional": {
-   "date": "2026-12-10",
-   "foreign": -83,
-   "trust": 18.4,
-   "dealer": -4.6,
-   "dealerSelf": -8.8,
-   "dealerHedge": 4.2,
-   "total": -69.1
+   "date": "2026-12-11",
+   "foreign": -501.9,
+   "trust": -97.5,
+   "dealer": -108.5,
+   "dealerSelf": -75.8,
+   "dealerHedge": -32.7,
+   "total": -707.9
   },
   "txf": {
    "date": "2026-12-11",
@@ -4983,58 +4933,64 @@
    "day": {
     "session": "2026-12-11",
     "contract": "臺指期126",
-    "close": 37059,
+    "close": 36554,
     "ref": 38968,
-    "changePct": -4.9
+    "changePct": -6.19
    },
-   "night": null
+   "night": {
+    "session": "2026-12-11",
+    "contract": "臺指期126",
+    "close": 36520,
+    "ref": 36522,
+    "changePct": -0.01
+   }
   },
   "foreignFuturesOI": {
    "date": "2026-12-10",
    "net": -100001
   },
   "leveraged": {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "items": [
     {
      "code": "00631L",
      "name": "元大台灣50正2",
      "side": "bull",
-     "date": "2026-12-10",
-     "close": 24.57,
-     "changePct": 1.74,
-     "volume": 417746,
-     "volumeRatio": 0.93,
+     "date": "2026-12-11",
+     "close": 21.6,
+     "changePct": -12.09,
+     "volume": 811425,
+     "volumeRatio": 1.76,
      "inst": {
-      "foreign": -4004,
-      "trust": -249,
-      "dealer": -41290,
-      "dealerSelf": -2346,
-      "dealerHedge": -38944
+      "foreign": -10802,
+      "trust": -150,
+      "dealer": -261876,
+      "dealerSelf": -1673,
+      "dealerHedge": -260203
      },
-     "marginChange": 5556,
-     "marginBalance": 376982,
-     "lendingChange": -16
+     "marginChange": null,
+     "marginBalance": null,
+     "lendingChange": null
     },
     {
      "code": "00632R",
      "name": "元大台灣50反1",
      "side": "bear",
-     "date": "2026-12-10",
-     "close": 11.27,
-     "changePct": -0.97,
-     "volume": 323253,
-     "volumeRatio": 0.86,
+     "date": "2026-12-11",
+     "close": 11.99,
+     "changePct": 6.39,
+     "volume": 316752,
+     "volumeRatio": 0.85,
      "inst": {
-      "foreign": 3339,
+      "foreign": 4839,
       "trust": 0,
-      "dealer": -21360,
-      "dealerSelf": 61,
-      "dealerHedge": -21421
+      "dealer": 45665,
+      "dealerSelf": 2789,
+      "dealerHedge": 42876
      },
-     "marginChange": 1174,
-     "marginBalance": 270391,
-     "lendingChange": 3198
+     "marginChange": null,
+     "marginBalance": null,
+     "lendingChange": null
     }
    ]
   },
@@ -5056,11 +5012,6 @@
    "putCallVolumeRatio": 87.72
   },
   "flows": [
-   {
-    "date": "2026-11-13",
-    "foreign": 288.4,
-    "usdtwd": 32.939
-   },
    {
     "date": "2026-11-16",
     "foreign": -701.9,
@@ -5155,6 +5106,11 @@
     "date": "2026-12-10",
     "foreign": -83,
     "usdtwd": 32.999
+   },
+   {
+    "date": "2026-12-11",
+    "foreign": -501.9,
+    "usdtwd": 33.06
    }
   ]
  },
@@ -5201,41 +5157,41 @@
   },
   "nikkei": {
    "symbol": "^N225",
-   "date": "2026-12-09",
-   "close": 59354.99,
-   "prevClose": 60012.33,
-   "changePct": -1.1,
+   "date": "2026-12-11",
+   "close": 57564.61,
+   "prevClose": 59814.04,
+   "changePct": -3.76,
    "label": "日經 225"
   },
   "kospi": {
    "symbol": "^KS11",
-   "date": "2026-12-09",
-   "close": 5260.88,
-   "prevClose": 5328.41,
-   "changePct": -1.27,
+   "date": "2026-12-11",
+   "close": 5064.32,
+   "prevClose": 5351.09,
+   "changePct": -5.36,
    "label": "韓國 KOSPI"
   },
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-11",
-   "close": 33.08,
+   "close": 33.06,
    "prevClose": 33,
-   "changePct": 0.24,
+   "changePct": 0.18,
    "label": "美元／新台幣",
    "afterClose": {
-    "from": 33.039,
-    "to": 33.072,
-    "fromTime": "2026-12-10 14:00",
-    "toTime": "2026-12-11 09:27",
-    "changePct": 0.1
+    "from": 33.078,
+    "to": 33.06,
+    "fromTime": "2026-12-11 14:00",
+    "toTime": "2026-12-11 17:43",
+    "changePct": -0.05
    }
   },
   "taiex": {
    "symbol": "^TWII",
-   "date": "2026-12-09",
-   "close": 38633.29,
-   "prevClose": 38976.81,
-   "changePct": -0.88,
+   "date": "2026-12-11",
+   "close": 36814.39,
+   "prevClose": 38880.12,
+   "changePct": -5.31,
    "label": "台灣加權指數"
   }
  },
@@ -5243,57 +5199,57 @@
  "hints": {
   "kline": {
    "signal": "偏空",
-   "strength": "強",
-   "data": "2026-12-10 黑 K，實體 -3.85%，上影 0.48%、下影 0.48%",
+   "strength": "中",
+   "data": "2026-12-11 黑 K，實體 -2.68%，上影 0.57%、下影 1.34%",
    "source": "證交所 STOCK_DAY 日成交資訊"
   },
   "ma": {
    "signal": "偏空",
    "strength": "強",
-   "data": "收盤 1045｜MA5 1088｜MA20 1094｜MA60 1451",
+   "data": "收盤 955｜MA5 1039｜MA20 1079.75｜MA60 1439.92",
    "source": "由日 K 計算"
   },
   "volume": {
    "signal": "中性",
    "strength": null,
-   "data": "成交量為前 5 日均量的 0.61 倍，當日漲跌 +0.48%",
+   "data": "成交量為前 5 日均量的 1.1 倍，當日漲跌 -8.61%",
    "source": "由日 K 計算"
   },
   "momentum": {
    "signal": "中性",
    "strength": null,
-   "data": "RSI14 39.8｜K 24.2｜D 42.9",
+   "data": "RSI14 35｜K 17.4｜D 34.4",
    "source": "由日 K 計算"
   },
   "foreign": {
-   "signal": "偏多",
+   "signal": "偏空",
    "strength": "弱",
-   "data": "2026-12-10 外資買超 155 張（占成交量 1.4%）；近 5 日合計賣超 1,376 張",
-   "source": "證交所 T86，2026-12-10"
+   "data": "2026-12-11 外資賣超 821 張（占成交量 4.7%）；近 5 日合計買超 239 張",
+   "source": "證交所 T86，2026-12-11"
   },
   "trust": {
    "signal": "偏空",
    "strength": "強",
-   "data": "2026-12-10 投信賣超 1,179 張（占成交量 10.7%），連 3 日同向；近 5 日合計賣超 2,402 張",
-   "source": "證交所 T86，2026-12-10"
+   "data": "2026-12-11 投信賣超 1,900 張（占成交量 10.8%），連 3 日同向；近 5 日合計賣超 5,549 張",
+   "source": "證交所 T86，2026-12-11"
   },
   "dealer": {
    "signal": "中性",
    "strength": null,
-   "data": "2026-12-10 自營商（自行買賣）買超 28 張（占成交量 0.3%）；近 5 日合計賣超 185 張",
-   "source": "證交所 T86，2026-12-10"
+   "data": "2026-12-11 自營商（自行買賣）賣超 117 張（占成交量 0.7%）；近 5 日合計賣超 115 張",
+   "source": "證交所 T86，2026-12-11"
   },
   "margin": {
-   "signal": "中性",
-   "strength": null,
-   "data": "融資餘額 9,432 張（+1.42%），融券餘額 64 張",
-   "source": "證交所 MI_MARGN，2026-12-10"
-  },
-  "txf": {
    "signal": "缺漏",
    "strength": null,
-   "data": "尚無 2026-12-10 晚間夜盤資料（日盤 37059，-4.9%）",
-   "source": "期交所即時行情"
+   "data": "證交所尚未公布 2026-12-11 融資融券資料",
+   "source": "證交所 MI_MARGN"
+  },
+  "txf": {
+   "signal": "中性",
+   "strength": null,
+   "data": "臺指期126夜盤 36520（-0.01%，相對日盤收盤 36522）",
+   "source": "期交所即時行情，夜盤 2026-12-11"
   },
   "futures_oi": {
    "signal": "偏空",
@@ -5302,15 +5258,15 @@
    "source": "期交所 OpenAPI，2026-12-10"
   },
   "us_market": {
-   "signal": "偏空",
-   "strength": "強",
-   "data": "費半 -4.69%、那指 -3.03%、標普 -2.91%（2026-12-10 美股收盤；以費半判斷）",
+   "signal": "缺漏",
+   "strength": null,
+   "data": "尚無 2026-12-11 晚間的美股收盤（最新為 2026-12-10，已反映在台股收盤）",
    "source": "Yahoo Finance"
   },
   "asia": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-10 的日韓收盤（最新為 2026-12-09，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "中",
+   "data": "日經 -3.76%、KOSPI -5.36%（平均 -4.56%，2026-12-11）",
    "source": "Yahoo Finance"
   },
   "revenue": {
@@ -5322,8 +5278,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.1%（美元兌台幣 33.039 → 33.072）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-10 14:00～2026-12-11 09:27"
+   "data": "台股收盤後新台幣升值 0.05%（美元兌台幣 33.078 → 33.06）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-11 14:00～2026-12-11 17:43"
   }
  }
 }
