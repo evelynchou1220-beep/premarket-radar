@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "createdAt": "2026-12-14T07:40+08:00",
+  "items": [
+    {
+      "title": "國安基金：全力維持台股穩定，沒有縮手",
+      "point": "第 10 次護盤仍在進行、未見退場公告，對權值股開盤提供弱支撐",
+      "impact": "偏多",
+      "source": "UDN",
+      "url": "https://udn.com/news/story/7238/9926434"
+    },
+    {
+      "title": "台股國家隊衝年終作帳，力拚封關指數重返 40K",
+      "point": "市場預期護盤資金延續到年底，但基金不公布每日買賣，僅作背景參考",
+      "impact": "偏多",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00XzZBc2xCOUZta0FnT0dGbFc1V1BlT0NuN0xHR3JwdUJJQ2ltYUowZU5MMWNtME1RZ1owMERmQmxXSzRQeHowUUd4WWVaM1dxOERqWGFHZFQzUQ?oc=5"
+    },
+    {
+      "title": "美商務部長 12/17 赴參院就輝達晶片轉運中國作證",
+      "point": "聽證尚未舉行、無新管制措施，台積電、日月光暫無確定影響，需留意結果",
+      "impact": "中性",
+      "source": "UDN",
+      "url": "https://money.udn.com/money/story/5599/9916840"
+    },
+    {
+      "title": "多國央行利率決策將至，台股風向球觀望",
+      "point": "Fed 升息已被 12/11 美股消化，費半反彈 +4.24%，週末無新決策",
+      "impact": "中性",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TRGNXZWJlWExFc2dGelJGM3R4bkpDS3poMENHUGpTdEs1TUFCNUp6MDZ3MTJ0cXdXbXprWHVkRy13V09zbk0xYTRWUmUyNms?oc=5"
+    }
+  ]
+}
