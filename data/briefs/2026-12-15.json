@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-15",
+  "createdAt": "2026-12-15T07:25+08:00",
+  "items": [
+    {
+      "title": "美股費半重挫 3.07%，輝達與 AI 類股領跌",
+      "point": "台積電 ADR -2.35%、台指期夜盤 -1.28%，電子權值股開盤偏空",
+      "impact": "偏空",
+      "source": "UDN",
+      "url": "https://money.udn.com/money/story/123398/9940335"
+    },
+    {
+      "title": "國家隊衝年終作帳，力拚封關指數重返 4 萬點",
+      "point": "國安基金第 10 次護盤未見退場公告，只對權值股提供弱支撐",
+      "impact": "偏多",
+      "source": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9937891"
+    },
+    {
+      "title": "美商務部長 12/17 赴參院就輝達晶片轉運中國作證",
+      "point": "聽證尚未舉行、無新管制措施，AI 供應鏈需留意聽證結果",
+      "impact": "中性",
+      "source": "UDN",
+      "url": "https://money.udn.com/money/story/5599/9916840"
+    },
+    {
+      "title": "多國央行利率決策將至，台股風向球觀望",
+      "point": "Fed 12/9 升息已被消化，這段期間沒有新決策，對開盤無新增方向",
+      "impact": "中性",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TRGNXZWJlWExFc2dGelJGM3R4bkpDS3poMENHUGpTdEs1TUFCNUp6MDZ3MTJ0cXdXbXprWHVkRy13V09zbk0xYTRWUmUyNms?oc=5"
+    }
+  ]
+}
