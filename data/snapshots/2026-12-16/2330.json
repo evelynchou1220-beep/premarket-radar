@@ -1,23 +1,31 @@
 {
  "news": {
-  "fetchedAt": "2026-12-15T16:15:03.179Z",
+  "fetchedAt": "2026-12-15T21:55:55.463Z",
   "since": "2026-12-15T13:30+08:00",
   "stock": [
    {
-    "title": "台積電夜盤站回2,000大關 帶動台指期夜盤反彈 | 期貨市場 | 期貨",
+    "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關",
     "source": "經濟日報",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11d01CbmZMWGRGQUs0blJid3BvZjh6bnZkNVZXVW1SaTFvYWNjLTFneFhGYk5JTmdBZTF5bmZQN0dkQ0tkRm01ZDJsU2RFZG9acVVFNEkzbDBjdEk?oc=5",
-    "time": "2026-12-15T13:08:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLXNSNWNpQUxTQlRMTm5KMU8yMkktcFhndzAxTGk4eW16NkpDejlURElXMmY4TnEwOUozR1Vxa1FMcG8tZC1CX3NXd1lELUwwR19rOXFjeEFHQdIBX0FVX3lxTE1zOUZialdmdnNqd2Q1VWNaYjBlUHlwOFl4X2F1NlRxR2dDcGVjYlJTak44alk5RkZ5NThQOXE1V0VXa3J5UHNxU0VoMEM2M3c4NUwwajAtNDhpXzNjczhR?oc=5",
+    "time": "2026-12-15T18:46:57.000Z",
     "tags": [],
     "trusted": true
    },
    {
-    "title": "台積電等科技業員工免教召？ 國防部：軍需工業人員優先緩召",
-    "source": "公視新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GbmdvbGd5NVJ2WktFN1RpSFBEZlZBVWwtMTBDUk1KZEpUX3dRZ1l6clNLUDFrSkZPdy1DQkYzYXVpQklRYXBPTFlIM3hTM0E?oc=5",
-    "time": "2026-12-15T12:43:53.000Z",
+    "title": "台積電美國廠爆性別歧視！主管遭控開會秀比基尼照　官方回應了",
+    "source": "ETtoday財經雲",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yRXFOXzdhb3lvUm8wazQ5YWszbEM0aFRHaHdNNlFMMHlNTXR6SE9RNExXMUNib2toZndYVnhCQjZRaEtZdGR0OXJ6eDNiNnhIbmfSAVBBVV95cUxPR05EMDJ0dWpjWUVaemRvcDNkdnBOU2dKTjFhaFM1Mzc2aDN0XzBPcFhBUFU5dVRlNzZab0c0dkhxRzFaTzh5WVFwNkppNmRzSQ?oc=5",
+    "time": "2026-12-15T14:13:00.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "台積電夜盤站回2,000大關 帶動台指期夜盤反彈",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JWFljbVpJblhXQWFZbTFmbmc3MVJ3RGMzLWs0NkJsN192T0dNTjBXdWJ4Vld0LVFmS0hLaFpidWNTNkVQamlCNjcxelBXX2tv0gFWQVVfeXFMT1ZTcXYzT3BQSkhoTXcwR3RXcC1FRXNVZ2NPT3BjaXJvR1hQX2FuVWsyUm9xSzk1TEtJemFlRnFtREs4cG1jUXp3Vng2cVRwNWNTU1RNY1E?oc=5",
+    "time": "2026-12-15T13:11:00.000Z",
+    "tags": [],
+    "trusted": true
    },
    {
     "title": "【國防部指教召選員公平且隨機 但台積電員工可優先「緩召」】\n（#嘴邊肉）",
@@ -38,14 +46,6 @@
     "trusted": false
    },
    {
-    "title": "【Follow法人】外資又提款台積電191億元！反手掃貨長榮航 南亞也獲萬張買超",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPRUs5V29CYTdtUThTbHRXT05meVI3M0FkSGpZOUU4cVBiV3U4MDVxV2lpLXBoNk95cERVa0pHYUxZUWg0ZXhRQ0xaU3F4SHhKSERqZW5Xc3RBaDVaUDdwOU85b0xmbW1zM2xXVnNPWkRSbW52WmI1NkRIQm5fUS1YbVlxUURVTFdYU29vVmZpUjBDcjdCNkdWQmF0NDB0Unh5d0x6bk1KZnJuOVNTRzdDQ1NQc3JDZlV5UjN5QVh6SFQycWRwRlRVUTdZdmJtc2VQN0Fvc2ttOGRWVkRlRzB3eUhObFpiQm9KUkhLQkdsZVRWb1d2T3Rwd3RHVUFWRGJ5WHdOYWRoaFlhRk1hSXJmOFYwdWRZcXBUckkxNV8tYUhzdWdZbHBBT19sTHI3cFdTSUw3ZlFxRnA4ajBxdEVQemI4U3hZQ1Z3ZXl6MXduTzYtbHNiTDRnMHBFdjlFR2dUWWhHQ3VWNGk2ekNDNG90ZHhjbEVPQ3JNaWNzZEp1U2IyZzRBVnZaa3VybFFUajFjVEx4YUJjV24wZzUtWW85Y0dVMHdONU9RZUpIamJOQV95V3FyQXFCckd1c1J1ejJKZ3l4eWxMTU9NQXIwT2RwMw?oc=5",
-    "time": "2026-12-15T08:23:10.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
     "title": "台股下探 台積電險守2,000元關卡",
     "source": "UDN",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3Z0U4RGFjWWhzMjRLLThTTG5NNzJFQ1MwbG0ybEhYSWEzYXBCanVOVDVfSHZWdEhVdTV2Tmt2VWZZakRnNVZtbjU5Um81U0F40gFWQVVfeXFMTU9OejV5enNXY1ItN2NzM1RfZ1VaZU8xS1YtRThnT3hSQlkxYTZwdU51UVo5VHdQMGF3Ry1tT1FYQTlSVUpOX0plek1NN1Rnel94QXhNc3c?oc=5",
@@ -54,10 +54,10 @@
     "trusted": true
    },
    {
-    "title": "股災求生／台積電跌破2000元！多頭總司令張錫喊超級甜甜價 台股便宜程度媲美金融海嘯",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNQnY3TXVEQ2ZWaTdQckFxT3hqVVlaZmxSQzNYWUs3THF5SE05S1d4RTB6TWRXN0gwbVJKUXlRUTBrb25DWlExSVEzZjhwZlpScTVUU0ZwUmdWektpeXpJdFotUG1ZZ0dUdnVhWFpTeU0tOXdRUW1xOGluYTF4aVRMQ3RlVmQ4VkRfa3kxMHdoaTdFVS1jOTAtc1Zjc09ocXBXV0MyWWI3N0RnWXl2WVR1Z1lRQXJNSV9MY0gzTkNrZW42OERRSmh1Yi1lZ2tVdUk0eXloWDJjdXNHLWF6eUZpRFdkOFNJeGM0ZnBmWGRrSEYwODBMaFg2VFp3c2hLRUtRQVo4RGwtWkZEZHRzUS1MZkVhREhrc250Zms3bXR2bTNjNm1MTU41UHpmSkZBbF9XNW51Mk1jaVpSV1FyOUdiai1zRTMwdmhPTVEwd3h0aWlwMWdIUG1qcEFicHZDSnRVRE1wYUtnemVJNjVtWDQtNGlHa2NSdlFxRGd5QWNxbFlGNmpPbUg0TG1oOXhMZWV5cDhZTy1nVjRLVWF1X0NRelJCQ0tmRER6UHpPV2NvUTVVOVZLMThDeEtEWlo1TEFTZ0VPNFdrdFN4YmhQUDdja2Q2U25sRk5oZ0MzVFVhQ3JWanB0UTdNeXJiV0U3Y2FDcGVoeFNUNWpxMGZQZ1NwbQ?oc=5",
-    "time": "2026-12-15T06:50:46.000Z",
+    "title": "【Follow法人】外資又提款台積電191億元！反手掃貨長榮航 南亞也獲萬張買超",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPRUs5V29CYTdtUThTbHRXT05meVI3M0FkSGpZOUU4cVBiV3U4MDVxV2lpLXBoNk95cERVa0pHYUxZUWg0ZXhRQ0xaU3F4SHhKSERqZW5Xc3RBaDVaUDdwOU85b0xmbW1zM2xXVnNPWkRSbW52WmI1NkRIQm5fUS1YbVlxUURVTFdYU29vVmZpUjBDcjdCNkdWQmF0NDB0Unh5d0x6bk1KZnJuOVNTRzdDQ1NQc3JDZlV5UjN5QVh6SFQycWRwRlRVUTdZdmJtc2VQN0Fvc2ttOGRWVkRlRzB3eUhObFpiQm9KUkhLQkdsZVRWb1d2T3Rwd3RHVUFWRGJ5WHdOYWRoaFlhRk1hSXJmOFYwdWRZcXBUckkxNV8tYUhzdWdZbHBBT19sTHI3cFdTSUw3ZlFxRnA4ajBxdEVQemI4U3hZQ1Z3ZXl6MXduTzYtbHNiTDRnMHBFdjlFR2dUWWhHQ3VWNGk2ekNDNG90ZHhjbEVPQ3JNaWNzZEp1U2IyZzRBVnZaa3VybFFUajFjVEx4YUJjV24wZzUtWW85Y0dVMHdONU9RZUpIamJOQV95V3FyQXFCckd1c1J1ejJKZ3l4eWxMTU9NQXIwT2RwMw?oc=5",
+    "time": "2026-12-15T07:09:56.000Z",
     "tags": [],
     "trusted": false
    },
@@ -72,18 +72,18 @@
     "trusted": true
    },
    {
-    "title": "台股暴跌千點原因曝光！台積電殺破2千元 AI高價股狂瀉",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOSXVMd3JweWFLbUxaMmliMDFqLXBwX2wycTRnV1JpSXhGZEVQRDN0N0ZPaDFERVN6OUpqRDNBb3BSV1RLYjVfMjdXR09ZNV92Rm1ycFkwbURoMWUyMXFBU1ROMlVKd2wxQUE5dGFWRi0zdHU2SGpHb3JaUXNRc01YenVEdXZqQ3gxa0xUNDVzZWszQV9ESDdNWTM4S0R6ZTA5clNrUlJsbGJGQUtmZG5aZnFrQ25OMjFxbjRyQTYwQzRiSUN4Z2VETU9OSjZQampwbG42R2pLSGZvR01WbW93V3dkN2ZicDlNXzhXZ3ZsR0d2b3pqQXF6cjZVUTVJazBnVmhMNzdnMlBobzI3bWxBY2xRSWtBeWpQejhMRmFhRjQ5bFBNWmp6WUVabTZSYmhtUnc1dzVjczltTzRmOGpFME1kQ0N1a2FZNGxkejVLbmV2MDg2OXc?oc=5",
-    "time": "2026-12-15T06:35:09.000Z",
+    "title": "台積電工程師免教召？國防部曝真相：屬國防工業優先緩召、非人為操作",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNOExWTExvNWZveWpqSVdYQ2g3ZldoMGdzU3JNZWNIX0lxM3VYOGFLV3J5RmRzX1R5OE10VTI3aEdjZHlUMDhxLS13aTkzenNqZjZjSkFlcTY5aHhONVRtOFRXVF9VZGtoaVN1anZqYTh6SUlHY2lWYjEtelZhUGdDWmdTeE1mcGttVkMyajJLNkRZQ1dxMTMyOFNNMHdoZ1RjSWU1c0J3dXdSeWxiZGFLUWYtcU56UC1ZX1BieWQxeXlWQkZPallUTWFvaUc4T3RGcHZ1ampUd1AwbG1RakNvalFWVjBLTi01VHNseHRwa01Jb04yWlR3LWFvTW9pMU41RzFjUlJkZ0Z4UEN1elFnTl9rbFhpOENJZmVmOElUamU1LUdhSThhTy1CZU11WDRCR2E4cng1V05ubXhZWGZBQ2w4dFdfdUdsNjJJNkJJTHh4dzlobG5DSG5SUTNaUEJxSDJBcHFDSHBEdG5LQ05iRmY4NU5JMmFzcXl3Wm1KdkVwdGQ0eEtKZ2pYQ1hRdjVrenBvWmJVZU1Td2xRV0RmdnJ0SHozYUU4LTh1eDRkMkh0UW8?oc=5",
+    "time": "2026-12-15T06:42:39.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "台積電工程師免教召？國防部曝真相：屬國防工業優先緩召、非人為操作",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNOExWTExvNWZveWpqSVdYQ2g3ZldoMGdzU3JNZWNIX0lxM3VYOGFLV3J5RmRzX1R5OE10VTI3aEdjZHlUMDhxLS13aTkzenNqZjZjSkFlcTY5aHhONVRtOFRXVF9VZGtoaVN1anZqYTh6SUlHY2lWYjEtelZhUGdDWmdTeE1mcGttVkMyajJLNkRZQ1dxMTMyOFNNMHdoZ1RjSWU1c0J3dXdSeWxiZGFLUWYtcU56UC1ZX1BieWQxeXlWQkZPallUTWFvaUc4T3RGcHZ1ampUd1AwbG1RakNvalFWVjBLTi01VHNseHRwa01Jb04yWlR3LWFvTW9pMU41RzFjUlJkZ0Z4UEN1elFnTl9rbFhpOENJZmVmOElUamU1LUdhSThhTy1CZU11WDRCR2E4cng1V05ubXhZWGZBQ2w4dFdfdUdsNjJJNkJJTHh4dzlobG5DSG5SUTNaUEJxSDJBcHFDSHBEdG5LQ05iRmY4NU5JMmFzcXl3Wm1KdkVwdGQ0eEtKZ2pYQ1hRdjVrenBvWmJVZU1Td2xRV0RmdnJ0SHozYUU4LTh1eDRkMkh0UW8?oc=5",
-    "time": "2026-12-15T06:35:00.000Z",
+    "title": "台股暴跌千點原因曝光！台積電殺破2千元 AI高價股狂瀉",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOSXVMd3JweWFLbUxaMmliMDFqLXBwX2wycTRnV1JpSXhGZEVQRDN0N0ZPaDFERVN6OUpqRDNBb3BSV1RLYjVfMjdXR09ZNV92Rm1ycFkwbURoMWUyMXFBU1ROMlVKd2wxQUE5dGFWRi0zdHU2SGpHb3JaUXNRc01YenVEdXZqQ3gxa0xUNDVzZWszQV9ESDdNWTM4S0R6ZTA5clNrUlJsbGJGQUtmZG5aZnFrQ25OMjFxbjRyQTYwQzRiSUN4Z2VETU9OSjZQampwbG42R2pLSGZvR01WbW93V3dkN2ZicDlNXzhXZ3ZsR0d2b3pqQXF6cjZVUTVJazBnVmhMNzdnMlBobzI3bWxBY2xRSWtBeWpQejhMRmFhRjQ5bFBNWmp6WUVabTZSYmhtUnc1dzVjczltTzRmOGpFME1kQ0N1a2FZNGxkejVLbmV2MDg2OXc?oc=5",
+    "time": "2026-12-15T06:35:09.000Z",
     "tags": [],
     "trusted": false
    },
@@ -126,10 +126,30 @@
     "trusted": true
    },
    {
+    "title": "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNelF0a0E4NW5ZZjl1eVZuaXlZUHAxV08tNERVODB4ajFUUGM3RWZNWEJqY1hUc005Z0x5dVQ2akY2UTYyVHhuZk1UX000a2lCVFJQOFhnX19MOHUyY0N5ZXltbUJaZ3dWejN2NG5PN0plTndKRW5vSFY3dzgxOGkwMGFNdDNTdDBmbW5tSVRKQmJNT09xSUxsNUxGZE41TmIyZzBHV1F6YzFsVC1wRHF4dGY2S3dROGNEQmhsR0ZEaUZnd3NOV3o0cjZtWmtGVE1TWFRlejFyZVdOVGRCRDdpd3VVeUdaajZKVkFHQkdXc3U5ODFkZ0lLeFJZWWxBR29aVUVvYmRObkJhX2RYbkczakVSRUZNc1VJTnFtVWJRRFBEa0lQcjZEVFFQY0JYU2VNSG8xRHdlZ3FaZlBVRy1tNUROSjBSaU15cEM0a3ppTzFwbnpLSHplT25hVy1xTGItT2haaWgzOW9MX2hFZnkyME9fTHY5d1gtZlhsMGdRdmhJOTg?oc=5",
+    "time": "2026-12-15T11:45:52.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
     "title": "聯準會鷹派立場已見頂 大摩：第二次抄底機會來了",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNWRtamF4TlhGZ1BxZm5kTmMtdFRZX2xHdm9UOFI1MVA3dHZjSmJ0bVlsR3FkOU1HQzJkTm1hajdzWVI0dmVmSW95TXp3ZWlYeHZ3UDZHd2JCaC0wQXFlMmVqWkstOTN5ZmJSOWtFNWVSUWw1eF9DdjBHdjdEVzE5MWZURHhUbU8td2hLdFNhTkwzUEstVEw4MDJiWEhWTTFpS1BKVWwtOWtnWVZqWU5ERlozOFBvZDQ2VG9vVkw2bkc5djBiR0JxQXROTGg2ZFdVRS1Pa0oxUXZsOXZJcjJnUVFIUDJtMTgwQmhXSmxXOVUybkdpU3VkZjVvWGhjd21qZG50TjJoQmdwd1R6b2FRUUJSRGRobW9MRGxxT3lHNDlKaThheGUwT2Z5aV90VGl3VjBTVjVBamhLU0VyVFczUXFmSVJaMkVqLUt1RUwzcVNkaEpha0pmTjNB?oc=5",
     "time": "2026-12-15T09:52:00.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯準會鷹派+科技股拋售 華爾街憂慮美股重現2018年底暴跌行情",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPWFktdTJhNHhQZFdXQWJlQ254ODdoaUVNSzgyM1N0Z1FRVEdwcGtYZ0RlbFFPdXU1NEFMZlQ1c0RKQ01kMmk4S3I1MTV0cmVRVTJraFJoNFVzcVF2Qi1CQW41U3VmTVlNM29XOTFyMlMtS1dqa2RwZUpKdE1kQ2tfRHNXNDBiNmp2NUV5R3JrSElNYXpKSVVmbmlxLTVCLUF6bXVsemdHSTFSc3d6MzhBeHZLM011TnRld05FWGYzRURVem9CbkZiZXdsMHYwcmVaQzBUVXZoRUhSaXFCcE53SmFNRVhsSkFKZV9fME41QW15XzV4LXdnbU9zV2tQVmRwYWo3NkxLMWhIVWpkUHNXMEZIRGdTZi1SbmdMU2xlNUVMYnI4MzlwY25ZNngwSzV5Z1BWaTBZLWZBbzFkdG5kb3haWTR6UVhqa2EwVmlja2YzVm9UTnhyVFNJUjU1NUxiZFJjTGppaDNlOEVIZnZvTzJtV1pNWm5Kc19sbkliRnlpSWhvWmR0a2JBbExya1k?oc=5",
+    "time": "2026-12-15T08:45:24.000Z",
     "tags": [
      "利率"
     ],
@@ -154,16 +174,11 @@
   "basedOn": "2026-12-15",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-15T16:15:03.179Z",
+  "fetchedAt": "2026-12-15T21:55:55.463Z",
   "newsSince": "2026-12-15T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-14）早於台股最後收盤日 2026-12-15",
-   "ADR（2026-12-14）早於台股最後收盤日 2026-12-15"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-14）早於台股最後收盤日 2026-12-15；ADR（2026-12-14）早於台股最後收盤日 2026-12-15。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4367,7 +4382,7 @@
   {
    "time": "09:00",
    "ts": 1797296400,
-   "open": 2005,
+   "open": 2000,
    "high": 2015,
    "low": 1995,
    "close": 2010,
@@ -4982,9 +4997,9 @@
    "night": {
     "session": "2026-12-15",
     "contract": "臺指期126",
-    "close": 36059,
+    "close": 35788,
     "ref": 35984,
-    "changePct": 0.21
+    "changePct": -0.54
    }
   },
   "foreignFuturesOI": {
@@ -5152,49 +5167,49 @@
    {
     "date": "2026-12-15",
     "foreign": -89.8,
-    "usdtwd": 33.093
+    "usdtwd": 33.089
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-14",
-   "close": 8886.08,
-   "prevClose": 9167.84,
-   "changePct": -3.07,
+   "date": "2026-12-15",
+   "close": 8840.19,
+   "prevClose": 8886.08,
+   "changePct": -0.52,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-14",
-   "close": 23308.75,
-   "prevClose": 23587.96,
-   "changePct": -1.18,
+   "date": "2026-12-15",
+   "close": 23106.43,
+   "prevClose": 23308.75,
+   "changePct": -0.87,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-14",
-   "close": 6984.58,
-   "prevClose": 7066.17,
-   "changePct": -1.15,
+   "date": "2026-12-15",
+   "close": 6893.46,
+   "prevClose": 6984.58,
+   "changePct": -1.3,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-14",
-   "close": 48499.55,
-   "prevClose": 48993.88,
-   "changePct": -1.01,
+   "date": "2026-12-15",
+   "close": 47713.51,
+   "prevClose": 48499.55,
+   "changePct": -1.62,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-14",
-   "close": 24.61,
-   "prevClose": 23.25,
-   "changePct": 5.85,
+   "date": "2026-12-15",
+   "close": 25.4,
+   "prevClose": 24.61,
+   "changePct": 3.21,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5218,14 +5233,14 @@
    "date": "2026-12-15",
    "close": 33.09,
    "prevClose": 33.04,
-   "changePct": 0.15,
+   "changePct": 0.13,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.1,
-    "to": 33.093,
+    "to": 33.089,
     "fromTime": "2026-12-15 14:00",
-    "toTime": "2026-12-16 00:14",
-    "changePct": -0.02
+    "toTime": "2026-12-16 05:54",
+    "changePct": -0.03
    }
   },
   "taiex": {
@@ -5239,13 +5254,13 @@
  },
  "adr": {
   "symbol": "TSM",
-  "date": "2026-12-14",
-  "close": 323.2,
-  "prevClose": 330.97,
-  "changePct": -2.35,
+  "date": "2026-12-15",
+  "close": 317.41,
+  "prevClose": 323.2,
+  "changePct": -1.79,
   "name": "台積電 ADR",
   "ratio": 5,
-  "impliedTwd": 2138.9
+  "impliedTwd": 2100.6
  },
  "hints": {
   "kline": {
@@ -5297,9 +5312,9 @@
    "source": "證交所 MI_MARGN，2026-12-15"
   },
   "txf": {
-   "signal": "偏多",
-   "strength": "弱",
-   "data": "臺指期126夜盤 36059（+0.21%，相對日盤收盤 35984）",
+   "signal": "偏空",
+   "strength": "中",
+   "data": "臺指期126夜盤 35788（-0.54%，相對日盤收盤 35984）",
    "source": "期交所即時行情，夜盤 2026-12-15"
   },
   "futures_oi": {
@@ -5309,16 +5324,16 @@
    "source": "期交所 OpenAPI，2026-12-14"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-15 晚間的美股收盤（最新為 2026-12-14，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "費半 -0.52%、那指 -0.87%、標普 -1.3%（2026-12-15 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "adr": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-15 晚間的 ADR 收盤（最新為 2026-12-14，已反映在台股收盤）",
-   "source": "Yahoo Finance TSM"
+   "signal": "偏空",
+   "strength": "中",
+   "data": "台積電 ADR 317.41 美元（-1.79%，2026-12-15 美股收盤）。ADR 長期有溢價，只看漲跌幅",
+   "source": "Yahoo Finance TSM，2026-12-15"
   },
   "asia": {
    "signal": "偏空",
@@ -5335,8 +5350,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.02%（美元兌台幣 33.1 → 33.093）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-15 14:00～2026-12-16 00:14"
+   "data": "台股收盤後新台幣升值 0.03%（美元兌台幣 33.1 → 33.089）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-15 14:00～2026-12-16 05:54"
   }
  }
 }

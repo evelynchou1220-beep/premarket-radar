@@ -1,8 +1,34 @@
 {
  "news": {
-  "fetchedAt": "2026-12-15T16:15:12.547Z",
+  "fetchedAt": "2026-12-15T21:56:05.923Z",
   "since": "2026-12-15T13:30+08:00",
   "stock": [
+   {
+    "title": "TWA00 加權指數- 算力引爆基建潮！台塑與鴻海砸重金卡位- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ueFhJOU95N2k2dUtTQWZkeW5yYnpNWXcyeUZSbU41Z1p0OWl1d2tPOXNXODExTXhxcVQ4NXd6NmlrUGZJdHBRSFFPYk5xc1FiSHVJejR6M0U?oc=5",
+    "time": "2026-12-15T19:03:42.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台達電、鴻海營收亮眼- 日報",
+    "source": "工商時報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TckJIcy1DNDZFNXlNaEdiX3R0VW5SQm9PSGV2dWN2aHE5cC1KWXFtNWhVeFBkVzI1Y2lCVTRSbGI4Rkdiek9RMXFmUHk5OGRwSlNhTEl6VG83YjdnX0pj?oc=5",
+    "time": "2026-12-15T19:00:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "鴻海46億拓展綠能版圖",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZm9TQWRnQ3lSWWFRdDNUeDRnMzJmeEhOVEJPdjNmY0ZZODRGREQ2OWpxUXFmWmNPRktWZkpKM1hGOExxNDJKcXU5R2JGeWNDdGM2SG54bkQxcE1iMjAyc3Nvb0g2S01LVkdIbl9BNWt2OERKVzdSbnd0WHBhX2ktetIBX0FVX3lxTFBPT085akJOZXNtc2gxZV9zRkVESXZjUlhXTzFTSE1BRWZFZ1A2NGNVakdyd19Cb2otVnNWdndxMXo4ZGNWNjBhWkVwREdjWHBETzZQdG1tQUhpUmRHcXZB?oc=5",
+    "time": "2026-12-15T18:09:25.000Z",
+    "tags": [],
+    "trusted": true
+   },
    {
     "title": "鴻海1萬元孫公司47億買綠能公司 富邦擬砸42億入股",
     "source": "Yahoo新聞",
@@ -18,6 +44,22 @@
     "time": "2026-12-15T12:56:00.000Z",
     "tags": [],
     "trusted": true
+   },
+   {
+    "title": "合歡溪步道遇濃霧！台積電、鴻海3工程師受困攔砂壩獲救",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETTEzTlQ2dDhqSzBSY2x3TVJaMHhtTHJXT2xlZVAxZjFGRnRnT085TF9ub1NyZHZ3V0YtR29Rc3lpY2ZkelVfOVVJSU51RFExLWVZQ1BycXNNQldSM0p6eEIwU1hvSDVW0gFuQVVfeXFMTkxlT05POWh3SkNvN3A3YlJaSTFGYjliR3VGTndpeWZlMmNiM0tYZ3Q1M2dDNmFwdEl2dHF1X2FWcEYwc3dmR1hOZUVBdnJqYWFiOXduZ1ZxbVpRdTIzYzVDNFgtRWZRZDlmYk1DT1E?oc=5",
+    "time": "2026-12-15T12:04:45.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "機器人調劑送藥鴻海攜北榮推AI化療自動化| 科技",
+    "source": "非凡新聞台",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EY0JtalVRTHNUTGk1ZHlKaUpFXzMxVUdvY2JuRjkyM0xQWEItVXM3Q3haOTM4UHZzSGcwbXZXcnRzZlFfS2tiZjU4cFU1YWZaQ1JPNEhZYXl2LWl3?oc=5",
+    "time": "2026-12-15T10:40:42.000Z",
+    "tags": [],
+    "trusted": false
    },
    {
     "title": "鴻海擴大再生能源布局！ 今豪砸近47億取得台灣和暄綠能100%股權",
@@ -58,48 +100,6 @@
     "time": "2026-12-15T09:34:49.000Z",
     "tags": [],
     "trusted": true
-   },
-   {
-    "title": "穆迪：鴻海信用評等「A2」、展望為穩定",
-    "source": "台視全球資訊網",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcy0wMm1HeFNveGpjOS1DcEc0MHhTNWhwcXpnX28ta0lxVzh0LWJpdFNycElSZkFsMEVEOU5FNHp4bXdteFZUYTlHR00tTWoxLU0xQ1FsU3NVWVVBR0RXR1B1MHFielhLLXZWTXdlUjBzVU1SLTlpRGd5amlLSmJuRkI1QjhkN0EydGRwbEVNWndGSC00Z09BeG9xWUs?oc=5",
-    "time": "2026-12-15T09:22:30.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "同拚AI基建卻不同命 鴻海首度受評就拿穆迪A2投資級",
-    "source": "鏡報",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEMTI4NjVWb1c1Y05aNzlQRFlsNVJZa0dwckNlR0xnTXJOcURSWXllVlFibU5WZHJJaDU2Z0l5Y0gzZmZILXRBMHo3ZGdHTS1qR3c4?oc=5",
-    "time": "2026-12-15T09:04:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻海首獲穆迪A2信用評等！未來12至18個月營收估年增30%",
-    "source": "科技島",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EMGpoNGg5QlRRTFpRZ2JTTm5HQWR4NFRRVlU5MUxwM280dlo0WnAycFNjQmhVd0QzaXBuTmFUcEcwbDR5bTVSVTE5dWhncGJrSnN2VGNwSi00N1ZrdDBmNnBET3Q5V3E2?oc=5",
-    "time": "2026-12-15T08:00:00.000Z",
-    "tags": [
-     "公司事件"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "穆迪給鴻海打分數！「A2」信評到手 兜裡1.4兆現金底氣驚人",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNZnpaTGowTFFreGJleFFNWUNHLXRQc09lUHhNR0MzVVYwaUI4U3VFMGhDVjRkT011SzZERjFtUTd0MjRiZjBwMXY5dFlLUmJuMTlxRUVobEJIeVF0MkYyVnM5WWx2bUVxb0t2cmVWZDZiTTdKNmdENjB2cDJic0V1QTQ4SXEwVnU4YWIybTY1dUJjQTdYN3h0YUZFRGJpVW84NEhXWkNPa3BoUWR2WE5udlFKT3lXYWRvNnZ4SG9oQmhPelNVU0I4X0xXWmxzWTEtQmVGQm9sOXJobldoX2ZEanRGM1ZtUXpqR1Y1YkM3TVRSRS1kRFdYQUF2SDE0Z0RjR0I0Zy1DNUVUS29BeGE2QnYxT1BlRUVxR2RVZTZWUXNlWGlnTjFGWm9iT2xWOG0yUFFkMGJoQzV6WDRLdzFGZnY5ZW5NaldZZVRNRmlyVW11QjRoeGtyVFB3?oc=5",
-    "time": "2026-12-15T07:38:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻海攜手北榮推智慧醫療 人機協作盼分擔醫療人員工作",
-    "source": "民視財經網",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iUndKUEQ0UDFZQ21ReE5xbVdEUGhiVUQ5N0dMellPd0FYcGx5d0F5OWJyOVNBS2VWWUJDamY3a21kWDlsbGZOZ1NweUxCTmN3cVd2S21yRnU1ZXgzay1BbWE2a3hQdw?oc=5",
-    "time": "2026-12-15T07:21:25.000Z",
-    "tags": [],
-    "trusted": false
    }
   ],
   "market": [
@@ -124,10 +124,30 @@
     "trusted": true
    },
    {
+    "title": "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNelF0a0E4NW5ZZjl1eVZuaXlZUHAxV08tNERVODB4ajFUUGM3RWZNWEJqY1hUc005Z0x5dVQ2akY2UTYyVHhuZk1UX000a2lCVFJQOFhnX19MOHUyY0N5ZXltbUJaZ3dWejN2NG5PN0plTndKRW5vSFY3dzgxOGkwMGFNdDNTdDBmbW5tSVRKQmJNT09xSUxsNUxGZE41TmIyZzBHV1F6YzFsVC1wRHF4dGY2S3dROGNEQmhsR0ZEaUZnd3NOV3o0cjZtWmtGVE1TWFRlejFyZVdOVGRCRDdpd3VVeUdaajZKVkFHQkdXc3U5ODFkZ0lLeFJZWWxBR29aVUVvYmRObkJhX2RYbkczakVSRUZNc1VJTnFtVWJRRFBEa0lQcjZEVFFQY0JYU2VNSG8xRHdlZ3FaZlBVRy1tNUROSjBSaU15cEM0a3ppTzFwbnpLSHplT25hVy1xTGItT2haaWgzOW9MX2hFZnkyME9fTHY5d1gtZlhsMGdRdmhJOTg?oc=5",
+    "time": "2026-12-15T11:45:52.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
     "title": "聯準會鷹派立場已見頂 大摩：第二次抄底機會來了",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNWRtamF4TlhGZ1BxZm5kTmMtdFRZX2xHdm9UOFI1MVA3dHZjSmJ0bVlsR3FkOU1HQzJkTm1hajdzWVI0dmVmSW95TXp3ZWlYeHZ3UDZHd2JCaC0wQXFlMmVqWkstOTN5ZmJSOWtFNWVSUWw1eF9DdjBHdjdEVzE5MWZURHhUbU8td2hLdFNhTkwzUEstVEw4MDJiWEhWTTFpS1BKVWwtOWtnWVZqWU5ERlozOFBvZDQ2VG9vVkw2bkc5djBiR0JxQXROTGg2ZFdVRS1Pa0oxUXZsOXZJcjJnUVFIUDJtMTgwQmhXSmxXOVUybkdpU3VkZjVvWGhjd21qZG50TjJoQmdwd1R6b2FRUUJSRGRobW9MRGxxT3lHNDlKaThheGUwT2Z5aV90VGl3VjBTVjVBamhLU0VyVFczUXFmSVJaMkVqLUt1RUwzcVNkaEpha0pmTjNB?oc=5",
     "time": "2026-12-15T09:52:00.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯準會鷹派+科技股拋售 華爾街憂慮美股重現2018年底暴跌行情",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPWFktdTJhNHhQZFdXQWJlQ254ODdoaUVNSzgyM1N0Z1FRVEdwcGtYZ0RlbFFPdXU1NEFMZlQ1c0RKQ01kMmk4S3I1MTV0cmVRVTJraFJoNFVzcVF2Qi1CQW41U3VmTVlNM29XOTFyMlMtS1dqa2RwZUpKdE1kQ2tfRHNXNDBiNmp2NUV5R3JrSElNYXpKSVVmbmlxLTVCLUF6bXVsemdHSTFSc3d6MzhBeHZLM011TnRld05FWGYzRURVem9CbkZiZXdsMHYwcmVaQzBUVXZoRUhSaXFCcE53SmFNRVhsSkFKZV9fME41QW15XzV4LXdnbU9zV2tQVmRwYWo3NkxLMWhIVWpkUHNXMEZIRGdTZi1SbmdMU2xlNUVMYnI4MzlwY25ZNngwSzV5Z1BWaTBZLWZBbzFkdG5kb3haWTR6UVhqa2EwVmlja2YzVm9UTnhyVFNJUjU1NUxiZFJjTGppaDNlOEVIZnZvTzJtV1pNWm5Kc19sbkliRnlpSWhvWmR0a2JBbExya1k?oc=5",
+    "time": "2026-12-15T08:45:24.000Z",
     "tags": [
      "利率"
     ],
@@ -152,15 +172,11 @@
   "basedOn": "2026-12-15",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-15T16:15:12.547Z",
+  "fetchedAt": "2026-12-15T21:56:05.923Z",
   "newsSince": "2026-12-15T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-14）早於台股最後收盤日 2026-12-15"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-14）早於台股最後收盤日 2026-12-15。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4971,9 +4987,9 @@
    "night": {
     "session": "2026-12-15",
     "contract": "臺指期126",
-    "close": 36059,
+    "close": 35788,
     "ref": 35984,
-    "changePct": 0.21
+    "changePct": -0.54
    }
   },
   "foreignFuturesOI": {
@@ -5141,49 +5157,49 @@
    {
     "date": "2026-12-15",
     "foreign": -89.8,
-    "usdtwd": 33.093
+    "usdtwd": 33.089
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-14",
-   "close": 8886.08,
-   "prevClose": 9167.84,
-   "changePct": -3.07,
+   "date": "2026-12-15",
+   "close": 8840.19,
+   "prevClose": 8886.08,
+   "changePct": -0.52,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-14",
-   "close": 23308.75,
-   "prevClose": 23587.96,
-   "changePct": -1.18,
+   "date": "2026-12-15",
+   "close": 23106.43,
+   "prevClose": 23308.75,
+   "changePct": -0.87,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-14",
-   "close": 6984.58,
-   "prevClose": 7066.17,
-   "changePct": -1.15,
+   "date": "2026-12-15",
+   "close": 6893.46,
+   "prevClose": 6984.58,
+   "changePct": -1.3,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-14",
-   "close": 48499.55,
-   "prevClose": 48993.88,
-   "changePct": -1.01,
+   "date": "2026-12-15",
+   "close": 47713.51,
+   "prevClose": 48499.55,
+   "changePct": -1.62,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-14",
-   "close": 24.61,
-   "prevClose": 23.25,
-   "changePct": 5.85,
+   "date": "2026-12-15",
+   "close": 25.4,
+   "prevClose": 24.61,
+   "changePct": 3.21,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5207,14 +5223,14 @@
    "date": "2026-12-15",
    "close": 33.09,
    "prevClose": 33.04,
-   "changePct": 0.15,
+   "changePct": 0.13,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.1,
-    "to": 33.093,
+    "to": 33.089,
     "fromTime": "2026-12-15 14:00",
-    "toTime": "2026-12-16 00:14",
-    "changePct": -0.02
+    "toTime": "2026-12-16 05:54",
+    "changePct": -0.03
    }
   },
   "taiex": {
@@ -5277,9 +5293,9 @@
    "source": "證交所 MI_MARGN，2026-12-15"
   },
   "txf": {
-   "signal": "偏多",
-   "strength": "弱",
-   "data": "臺指期126夜盤 36059（+0.21%，相對日盤收盤 35984）",
+   "signal": "偏空",
+   "strength": "中",
+   "data": "臺指期126夜盤 35788（-0.54%，相對日盤收盤 35984）",
    "source": "期交所即時行情，夜盤 2026-12-15"
   },
   "futures_oi": {
@@ -5289,9 +5305,9 @@
    "source": "期交所 OpenAPI，2026-12-14"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-15 晚間的美股收盤（最新為 2026-12-14，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "費半 -0.52%、那指 -0.87%、標普 -1.3%（2026-12-15 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5309,8 +5325,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.02%（美元兌台幣 33.1 → 33.093）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-15 14:00～2026-12-16 00:14"
+   "data": "台股收盤後新台幣升值 0.03%（美元兌台幣 33.1 → 33.089）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-15 14:00～2026-12-16 05:54"
   }
  }
 }
