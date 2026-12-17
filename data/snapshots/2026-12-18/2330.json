@@ -1,23 +1,79 @@
 {
  "news": {
-  "fetchedAt": "2026-12-17T09:33:16.624Z",
+  "fetchedAt": "2026-12-17T15:01:45.956Z",
   "since": "2026-12-17T13:30+08:00",
   "stock": [
    {
-    "title": "台積電赴美人才布局! 攜亞利桑那州立大學\"6週訓練計畫\"",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQRGotem40VjlRU2s2REJFMWI2V19IUWQ3YnE3cWxQS0wyalRLZHF5b3QxS2lkRlU1LWdaSVoyWWx3R3R3UTVNLVhLaU1CQmhDMGpyRlVHMjYwNHRjc0ExblhpWU5ZZHQtcjg4dE5jWEE5TnZWRVhoOEhpN2U3OEd3b2ttZDJKSTJxUzNlcVJCdFpHWWJadlVxTzZhTTJ2dS0xZTZWTlZLYk1aMmEwZUt6MUZIaWZjVERaMWxIaHBQOG5jNUg3QkJ1WERkVkhjSVp3X1ZSd3VNR2RhRmNPUzZGOXBIN3hZNlg3bjFmaGxDVUpxSllGMGN0Wkx5LVhBM2dYVlk4T0RPUjhMcWVIY3k1TTFJWjBXdldHNkd6UUNIT09GQUlUaFdDSC1rSEljYkJzZExjeV92YjJEZllCc1VjMHFqUnVjaUl5MElFMU54aUhkS0M3bUotVzNzT0pKRTNLT3d4VFI2LVM4M3FPMnh6Vk5LUQ?oc=5",
-    "time": "2026-12-17T07:48:44.000Z",
+    "title": "台積電3年後預估股價曝！外媒分析「3情境」恐迎最慘結局",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcG5FcVUxd1R5R0xkRElaZG1sOEN3SFJxVUttVlpsOVpfM3VvdUl1dUZSVllsc19CMEtsU1o4U1V4TDZscmY5RVR5akx2cVhnd0dXc092cHd1VWFOdGZCeERYdmJPbFJUT1E1b0lQLUZpNDh3Nnd6bDFSRjJ6X0FiQ0pOOVh5QXQ1S01NVnRsb0dxWmlVNWJBYWZyUzh0TWIxTTZFZFY1c0N4amVLekpvYkhRZm5WYk5TbExqNFBLcTdWSEU4WjZLRlZHNW1JLVBUOU5ZaVJ1YWJaVXJCRjdOZXdON1QtUWxzLUd3UjlpUnBSMkxKWDNUaHVZVkhTVlRQbW1wRlFxUkRCbEhtRE1WLXpqMHJyQ25JTUx3cVRfbXJLeXVDZGR4Y0pMTFZxUTFKUVVuV3YtTFhNTklDOVdlUG13TVllRUpkRjZzWHlYTE5Ed2lPcjd4YnNFVHlGWW1XcUE?oc=5",
+    "time": "2026-12-17T11:12:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "台積電為何選德州，而非亞利桑那？ASU 這樣看布局：兩州非競爭關係",
-    "source": "TechNews 科技新報",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NMll2R1JQdll1QWJQWHNhTGo2RlpQbnZnSmU3ODJQZ29aS29ra0NQMHdmUDhFLUhURVZlQVNDaHRlRFdya1dJNWo3bVRaQ3pGRU5OTG1KVWVmQWV3dms5aEhkcmw1YjFibVF0NDZ6SHFOaVlCSVdWVQ?oc=5",
-    "time": "2026-12-17T07:12:33.000Z",
+    "title": "台積電未來3年藏「雙面劇本」！外媒看好股價上看這數字 最慘結局曝光",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LU29VTW5rMDFFRk53aHpPOVJOTERHOVFlRG5XMkE2NUVVQ1JleExXREd6THY3MEYxWjNZR1NObGRVU0V2bW1tSWtqVmdCRlVSYU1PUTRibGU5UG83ZG1v0gFkQVVfeXFMTUZ5aE9qYWtIMlU0S2dBOXllNzlGMFkteDRrTXp1cEI0SVhuUGNJTUg0cTVUbnc3T0ZoQWVfQ0pTTTJRZGtuU1g4MHRER3VCUHp5akJFY05NbC1MRlVlOGFzTFFheA?oc=5",
+    "time": "2026-12-17T10:34:21.000Z",
     "tags": [],
     "trusted": true
+   },
+   {
+    "title": "台積電赴德州設廠，亞利桑那州不怕競爭！ASU助攻人才培育、200家企業進駐，打造亞利桑那半導體生態系",
+    "source": "財訊",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNWENMbk5QU2gzS3AxVUk4WkY1OUI5WkJvMF9JR2dTaERodmYxLTNaNEFmTVlSY1hlZjhnVHMyVmJiOUtYOEJlTE9YbW0xdTZiNm1uN3NjN3p5Y2JGQXZmc183SmZBRlpPSUVOWFhrUk1yRFB3UEZyUWVCYw?oc=5",
+    "time": "2026-12-17T10:16:50.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "政府救台股再出招！處置股大減6成 台積電「關禁閉」機率降9成",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNWmN1b1RPeTVVWVhjbXJ6TEE4LWRkR29NcTIySGdrTklrSkZqOURXU2pGeVdzUFVtTXZDNEVuZXhlcFVreGxjSDJuYXhqZ0JTbVdwRlpWTGRyeWNXOS1OYmg1ZHljVTRkSjR4SkUxR1JOM0dpRnlGUFlpMWN4OEV6T2ZwYU9YZmFMNXN6MENQNk5hLUtNYlVZR0RmNUpseWM3enItanVNR3E2c1BHZXpjZzB5NGxDMmR2cHV3SlNHSmhzNnp1WjdEYno2ZnFubm9ReWQ1NGN1alJsamdNUmJkTFRVeUhoYi1IcjFNaVZFSTdkSzFRUVBldUxvVGFwZUVGZ3BoM3lfMjF4aHdpb3ltVWVGaDdQdDNSV0E2UUdjT1VfMEdkRjc4MGw0YWVJNzliTXJFMFZRd1JOS1UxdWQxanZab0xxQ3NkOWxUUExsdkNyZ19fNkVYaW1jalVnTEpLYzNqZXk0VnZPTFVFWnhvTi11ZV80QnFNVjRjVFJxSVl1WlUtY2xLSVR3QTVLd1lNUTNjb3BXSUhLUlExdG0xOTUzMA?oc=5",
+    "time": "2026-12-17T09:43:29.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台積電插旗德州恐成「美積電」？張忠謀才說不認矽盾 專家揭3難題：台灣仍是生產核心",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOWWkxTTlRQVJ2WUQzYlo5b3ZuVm1TUjJPOUN0bzZlWjN3aHU4MHVTaU8za0t6eUFpVVRBRnFuWXU3RmlYZWVMa2ZOeTRQT09mbkNzdkVjTnB0NGxrTVhMc1RVenFENnloMGFQUTFrR2p4SWpJMnRkTV9NdFhDdXRvZHExS2ljbHNvWUw4SVVUTTQ2emhJOEIwd0ZBVmNqU014UUhGYzlxcXByMzJ1eWx6aTFGNm1pMUY3Z19KYmswRVNtTEhfMGhURkRKS3BpUXFmNzNDTnBid0FZZHpMY3ZZc2kwYl85SGdxdUlBejZqNjRTMXlVY1Q1by1kWFlTREIwakRaOU5NMWRJckxBOEM0YkxqX0FOUU5fREF3SEV5TDBoQWN2ZXVWZTZPakZVMTA2Sk1zdUNQY1JjX2NKX3JqNzJZZ09EVk4wcVdyVEwzSWxKWFVhSThrc05yMGVkOFdHa3ItcGpuTDB4MzVXTF9yTkRvQXVUanlPLURVRnJ4Znc5UTVXbjd0OXlialQ4R29iS1hTNXl4UXlnUGVHejFkYm5ZemNkd29lcHVhX09KZlE5d21teXMzS2xfLVFreTlxdFJaX2Z4OFZraUFsLTF4OGZnR1NWcmNlajJMak5vTXZXbW14cGRkdE94dHNpRDdEMng2ZkxMWW5Edw?oc=5",
+    "time": "2026-12-17T09:27:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "〈台股盤後〉台積電領軍科技股上攻 大漲1400點站回3萬8關卡及5日線",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5VktLcDlMeFluVHRRQ2pkNVcwREdCYV8tSW1rblBrZXU3MF9mT015YVJaUlJscG5ONW94RzRhUmRfaEpPanNSbjd0aHRMejd3bWg3OUtWYmVsTlp2RE1SaVJkSmw?oc=5",
+    "time": "2026-12-17T09:15:04.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台積電赴美人才布局! 攜亞利桑那州立大學\"6週訓練計畫\"",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQRGotem40VjlRU2s2REJFMWI2V19IUWQ3YnE3cWxQS0wyalRLZHF5b3QxS2lkRlU1LWdaSVoyWWx3R3R3UTVNLVhLaU1CQmhDMGpyRlVHMjYwNHRjc0ExblhpWU5ZZHQtcjg4dE5jWEE5TnZWRVhoOEhpN2U3OEd3b2ttZDJKSTJxUzNlcVJCdFpHWWJadlVxTzZhTTJ2dS0xZTZWTlZLYk1aMmEwZUt6MUZIaWZjVERaMWxIaHBQOG5jNUg3QkJ1WERkVkhjSVp3X1ZSd3VNR2RhRmNPUzZGOXBIN3hZNlg3bjFmaGxDVUpxSllGMGN0Wkx5LVhBM2dYVlk4T0RPUjhMcWVIY3k1TTFJWjBXdldHNkd6UUNIT09GQUlUaFdDSC1rSEljYkJzZExjeV92YjJEZllCc1VjMHFqUnVjaUl5MElFMU54aUhkS0M3bUotVzNzT0pKRTNLT3d4VFI2LVM4M3FPMnh6Vk5LUQ?oc=5",
+    "time": "2026-12-17T07:46:18.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台積電、三星大舉加碼德州！馬斯克Terafab將成台積新客戶？專家解析晶片戰局－中央社",
+    "source": "商業周刊",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMmxhc1hQdUc2V0QwT2toaWhReURxUTZKZ3VUS04teGRmYWQ3Mm41OG5JdmtTMVdlNXd2MXVpMWh0R056bjhNMV9JajIyX2gxbVhDd0RTUHVQem9pYy0wWFVtR2l2UQ?oc=5",
+    "time": "2026-12-17T07:10:03.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "SpaceX找博通造晶片台積電代工? 馬斯克闢謠",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVW8taEZxVExfX0dNRGR4X1U0WTIwVU5JRkIybHU2NDhKYTNKRnp1WFBWLTcxMjZyS0xja0VPMzhLRWFyNkJKN1FwTnVQRkF4c3NOUXNxZzFrNXNLYk9SSC1VMDEtLTV1UFVkbGk0WDNJa19QR0hyWU5oY01WVS0tTlViWm1ycHp2UklJYTRNS1dkenppMFBGQ2ZoLVNWWWlhVU5XQnJkWDdhOG1FazQ1WGNSSndGSDJZX0psM2VLWFVMNFlXZ2hZdjNzYXVQT2FXMkdJOEE1RWhoY3RiMFRabTFFZUdQTloxVmp0T2hVUkt2bHdmRU9VZV9Ob0FBbEZOZ1diVHVscTVlNjZzOTREMkJkZWhhYmNqVGtocFl1cE5yZ3Rp?oc=5",
+    "time": "2026-12-17T07:06:08.000Z",
+    "tags": [],
+    "trusted": false
    },
    {
     "title": "台積電砸 226 億美元前進德州 獲逾 2.6 億補助建新晶圓廠",
@@ -28,31 +84,93 @@
     "trusted": false
    },
    {
+    "title": "AI資本支出龐大卻沒錢！法人試算台積電EPS「最慘下修16%」 1情況仍點做防禦股…聯發科、日月光也被喊",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQMHluVEJDTGZVVzF0djMzTkZaZ18wRFNlemotQk9GTHdqQ3EtbXdzTWwydWEtNWp2al9iSWZ6aVBVZHk2V2llb3lvNjZUZFRHRXJHd2pKSGgxUmNLYldRcW1keF8wSDBYZWxvdUdiTUJPMjJfVmJRcDM0cnBmc05zbzE1V19temFmZXRoV1JnM2J3cEVHMTl1bHhCQUJpTk52dVdNLXFFZWREZERPOS1IVThWSGdGTG42eEV5UzMzR29KTzVUdGxxbkk5WnhQck4yTExJWXo2YUlpSy1BeTZrV1phYzJpWDRJSjFfcmJMdk1kNHA4bkdKeE1wbjQzNzVyYW5VV1RIOWVNbXpwcHVZWmE4V1ExQXRYU2lSd3RtTXNySHltNXFnNjUxOWJRcl9uX3Z6cUMxaExkY3dkclZiSDlfWjZibTdSenRwOEstZE45WnhpYjZDTGg3bkd1Q2ZQdXB0aTlZamUyelhZZ1YzRlFZQzRoY3lpeGxMbUZ0RkwtMlFOb25YSFhKZUZRUU1hUVhrNk5SVkhZeWhGLW83Yl8zMmI4VjJIbHZwMjlvdTJ6ZEZTU096VE1QcTdzTDdZZGlGaGtxMl9ySUZid1pDcHQ5RHk4a2JRb0JuYW9zVQ?oc=5",
+    "time": "2026-12-17T05:58:45.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
     "title": "【即時新聞】台積電強勢領軍台股反彈走勢，盤中推升大盤大漲逾千點！",
     "source": "CMoney投資網誌",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxtZnE1M2ZVbW16SXVTNGptSHBZSGowN1hmMUNJM2tMTkg2Yi1XU3Ita0tvZkNfdlIzMllmbmRQbDdzaHpxZ2I2aW9VWXg4YzUwLXRGQTNmbU84cjd5S2ZJZ1dlZWRQMXhVMUJqV1RaM0tHeUNpa0Ftck1VTEtKZ050SFM1eENJNnlBZkZXNDA?oc=5",
     "time": "2026-12-17T05:57:28.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "台股重返3萬8！台積電領1553家同樂 指數收漲1400點",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84YVJxNVZtWXJIdld0SVplVDljQU1ObU9yTTgtWFVxdjJPWDNWaERleEpsUzRqOFNLV2o1S0RzdVlqRUVrN0ZIVUd0RGVnLWhiVkhYUDgyVTBGT0NjaGVN0gFkQVVfeXFMTzhjSk9lZkhMYU5pR0VhRE8zNkVGRUI2MHZNSG1INk9pMDItMEgtUWZjRVkybzFsTjExeF8wQkJVejRMTWVYOGdTWnZmNVNsNWxwRTdVQ2pzcEZvTDdLeXUxRzRTTA?oc=5",
-    "time": "2026-12-17T05:57:00.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "SpaceX傳聯手博通研發AI晶片！台積電恐接代工 馬斯克回應了",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXUC1DQ2JYd1NyMWN0cmZqTXpneXhsbzYtYkItQlVUYmtuelBPNlZlNGZKbWwwMnN3VmxKSjRNdnplUC1HaHAwYWRyaC0zY01fdGhMOHVvQ0dfMVIwSUpv0gFkQVVfeXFMTUNKRVJ4V19oOHhDRURlemVabmVVLS1qeWdFemxQUDJVbHZyVEtQaTN4QWIyZDZpSWw2Z05sN01jLXBlUHV5anhoV25IWlQ3cTNrWEY5QzZ2enlsV2JzRkxLZVU2cA?oc=5",
-    "time": "2026-12-17T05:38:22.000Z",
-    "tags": [],
-    "trusted": true
    }
   ],
   "market": [
+   {
+    "title": "國安基金跟不上台股市值 阮清華：有擴增的必要",
+    "source": "大紀元",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Z2h3djBtanFxakN5cUxwcFBOMDlwc08tRUxsUU5tNDI3eFFDTHlyNE93SVBvMGdDX3otWTQwbDlQdGE1SHNMRnBEVVdlMWo4V1lRR09vSU5aRVZNcm85NWt30gFnQVVfeXFMTllVdzhReW5SSzBFeFdtY0dPZmRfQW5LcFQ4YmxoQmQzRGRucFRjMS1oeGRnMkZScWt3S1JKb2QyUHFndWxKMW1taTdaMnBsZ1FSYW1SUkxCbndBeHB3S05USWV0d0wwZw?oc=5",
+    "time": "2026-12-17T14:26:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股3萬8回來了 阮清華喊國安基金規模至1兆",
+    "source": "東森電視",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeHVaODZ1QmVuWldJM0tuMXZIMDExblBBb3lUYWVFOXEtRmc2ckZvRWtQMkxsLURFOUxmM2lMMThrZzc1Z2F0OHZ3YVVBSko2amF6Z2pQRThfZw?oc=5",
+    "time": "2026-12-17T13:03:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擴大規模至1兆 財委會公聽會達成共識.拚三讀通過",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxONXpKbXBDd1lXMG5yM1hnWlpiRnZDQWV1Q09KVHgtbmIyNDg0azhQYlRXYUNzb2lSWHgyQ0stRWdTdVpscTRwaTdTVTZHanBQSHJBczF2Zm5KY2tRdVN3TW5lbkNsSE9BOWtXaDRWdUh0MXVrSGhGWDhLN0FHbkpQakdIVjBsd1hhSk84bmJ5YUVNN21VQ1lKcm5MSk1uenk2US1jSGZBdVpiVWFDLUNhd2NKTFJyemgyaExSci13UzZYLVYwZ2pVQ1FvSFdTUTQ5djhfZDZwa2VHTm5Bd0ttdmhLRWQzQTlsOEpEYkU3LU56R09kTG1PQWpPRW11bEdTdGo5Z2lvNXREWTlNV1QzOXZTZU1hSThEU1d2b0YyQ2l2MXZ4blBqZVJwZlI0UF9vNE0tUzN6QUkxYTAxOWRQM2JnZGtWdlg2cVUzQVYzZ3lTSzJubkRSbzgtZThFanc0ZEJ1WlJTLXRxRzNBdlhJZ0doTTV5Um9XdkczTHNyYnN6dld2eWFhR3MtQQ?oc=5",
+    "time": "2026-12-17T12:22:54.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "立委提案擴大國安基金規模！財政部也表態了 盼資金總額提高數字曝",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNZlptZGtld0VfSHo2YXU2NUQwTHJSWFdZRzNxY1dvOWMyMWNqa1ZBQ0dVY2dpQ1lxSEQwajE2TmNiWElPMWUtVTBRUkIzc3hJc0hzbUthTndnQVpGaDhZbExXRnZkWms5cjRJU0FrWXBTQ0VlOU9NdFg1T1dtQlhXM3c2Zi1abkNnU3R5Sk15bUFhQnlQNkJVQ0xqQ3BBRHFZSVV6M25KWE5EeW5WMGJpWkpJV3gycC1DTnp2enZzRzdvYUJHMHhNeHJxSnJ6aFBscFJKTW51b0x1bFg3TG1uTDRkX0o5Q00ydV9WRklZV250bkhYTGdJWE53WmVMcFNjMlhwSUttbHFXTHlsbWhfYWphWDBxWDdfS2dQQ0h6dDlzazFxbEdoeWVQUzdPVXAxempueXBZRk51UUtSZEtlcUF0enc2cGYtcFo5RldlQ0pxZzlESGNna0t3UWtodFdKdEZiR0p3X051YnFEVDlfUHE4LUFCRjlYTWFDWTZhNjBsYS14a192M2lSQUlGa0pFSGdPT29IWUpWbFQ5Z2VSNVdRUXVsSFRXTlZhbHMtajhEZGhvRkdaaU1n?oc=5",
+    "time": "2026-12-17T11:10:16.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擬擴編至兆元 台股強彈千點登3萬8",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQN3FZeGNFOHp3U2hBcWlTRXRaYW9UU0p4ZXpMeFVUbUZrNWFhR0NpTE9LeXVMWFRpbzJ0eTQtSGd1d1ZOQVlCNHpSSWZjT0s0WE5yUUpwM0hEYWt1c1VFX0JhM1lwYllVVmgxbGV6Mk9NcEFDdzVBS21fcXV3dWVzX1VXYkpneExFbjRFLUJhUGxWYTdOTXV2T20xdXBqVURFQUhORnlZOWxydF8tN2s0azM0dmliUWRCUy1oVVBMUWJ4MUNPRkRUSklpdVVrdDdIM0Q1ek1CYmlGaFhWWWhKQTZwMmoxcm1HTHU4Ulo2UHhzbm9KZEZhdVZoZnZEc2JHTEVqbEJCTjJlMDgxMHhpTDNBcnFvWnhmMFg1V0duRXJIYWRvdDdEMHJjbjlBMUFJX0JqRUdOZw?oc=5",
+    "time": "2026-12-17T10:37:25.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【台股反攻訊號出現？ 專家說法一次看】\n國安基金有機會帶領台股重返高點嗎？  （#01J）",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQZ2s0RDNxY3dZYkh2ek9PVXdBbVV3aHZDbVR5Smx0VzlZVWRuVGlwX3ktZ18yUkRMRDBsaFAyeGJrNU5xZUpvbjdRSDRwbVBGbkZGVk92eVBpcm1JWjhUeXJkLXh2RVdMWkJHOXBJYkJmaFVjNDNIdmNjRE1CekdrNlotZVpHZkdrdlRoY3ZMVjltQkU4NVdGX0FSbHBOVnVPdm9VaXBKcDZ1bjZIRWhydjNYQU5Ubzl2Yi1WSzJFdWhlWng1TGp2QVpXTi15RS13OGRRc2NDdkxXXzBGbTRfRWUxMEFyT3lIMUhRNFV5MWtwb0JmeTJQVVlLMmQzdnhFUnNEWGYzYVo0RWZGWXZ6UWhoejlZc3B5Y0FaVWFDN1JQWnNkQ0wzRUp6Z2NVTU5TWWNwZ3VHb2t6cVB5Uzg1VlV5M3VfT1hsblAtVDlLYWRjQ3BrQXl5cVBycmx0UkhqM1Uxb0dDUXNBTUhmd2ZkTFVjZWROM293OVpZNG1aRF9qNWJnT2VyUU9zRnBpeDR2V2FuSkNNUVBQeTRDODMyanJTV0pldVhHVnNlOV8wamwxMEZwR3RzLUw3VXVLcUFDR1VHcHhvRVVwUTNMV2p6X2ljYmRhbkpvX3hLOEFzclZoWGdz?oc=5",
+    "time": "2026-12-17T10:30:42.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美國擴大AI晶片管制 晶背供電技術列入出口限制",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOLUhJQXJlX1VpeHd4YWdoZnE5bHRSaGw0U2Y3djQwNjI2Rkl5bVBxa2FiUlV3VzlEVkxEYWZXX0pXYWVycnhJeEo3dy1CZ0poMzJkMDJ3Ym11MHpzZ0diaHB4cW95MU54WnRsZFoyRGFlc21mV1VxX0ZPQ1VGbTgtbXJidDVsNlpkZXNHSzhXeEMwNTM5UGtWS3VpWEhBQVhCUXZWeXRWZlpXSkVqcnVnVnFkUmV4MFdIeDJMY2RWSERFWHRoOTJ0QWoxYUZWeFVRTUdHWEYxeEk0X0pKUl9fMmx3UXpETENuV1psMmx4MWRVRDRmbm5sSDdsbzJPcHpjMlRybnJNcm0zZzFiZVhocFJuT3EwUTF5cW51ZXEzLTRvV2NOS0JlWUotTUJab1BNTFlDRmU5aVg4al9rRlNnWHJvN1l0U2pLTkItLTBlNA?oc=5",
+    "time": "2026-12-17T09:04:30.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "國安基金沒這麼神！台股大暴V強拉分析師揭背後真正推手- 財經",
     "source": "中時新聞網",
@@ -64,30 +182,10 @@
     "trusted": true
    },
    {
-    "title": "立委提案擴大國安基金規模！財政部也表態了 盼資金總額提高數字曝",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNZlptZGtld0VfSHo2YXU2NUQwTHJSWFdZRzNxY1dvOWMyMWNqa1ZBQ0dVY2dpQ1lxSEQwajE2TmNiWElPMWUtVTBRUkIzc3hJc0hzbUthTndnQVpGaDhZbExXRnZkWms5cjRJU0FrWXBTQ0VlOU9NdFg1T1dtQlhXM3c2Zi1abkNnU3R5Sk15bUFhQnlQNkJVQ0xqQ3BBRHFZSVV6M25KWE5EeW5WMGJpWkpJV3gycC1DTnp2enZzRzdvYUJHMHhNeHJxSnJ6aFBscFJKTW51b0x1bFg3TG1uTDRkX0o5Q00ydV9WRklZV250bkhYTGdJWE53WmVMcFNjMlhwSUttbHFXTHlsbWhfYWphWDBxWDdfS2dQQ0h6dDlzazFxbEdoeWVQUzdPVXAxempueXBZRk51UUtSZEtlcUF0enc2cGYtcFo5RldlQ0pxZzlESGNna0t3UWtodFdKdEZiR0p3X051YnFEVDlfUHE4LUFCRjlYTWFDWTZhNjBsYS14a192M2lSQUlGa0pFSGdPT29IWUpWbFQ5Z2VSNVdRUXVsSFRXTlZhbHMtajhEZGhvRkdaaU1n?oc=5",
-    "time": "2026-12-17T08:32:34.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
     "title": "阮清華：國安基金擴大規模多獲共識；建議先增至1兆",
     "source": "台視全球資訊網",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThlZEdWdEU5Nk1UYjNDQkhuRzQ5VHpiQmNncS0yS1djWndYV0dDbFVUc0hmT0NfVS1aQlBnaDVNVDU0d1NmLVNwU0ZHaXhWVlltRGpfdVJpOHA4OE1BOGtjVklWYWhtWkNSOEFuV1haTXg3clE3dnk3QWhFdFo1LXpLdnViS191dGxYOGt0RGZXdw?oc=5",
-    "time": "2026-12-17T07:47:16.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金擬擴編到1兆！專家直呼「救命錢來了」：25年前的5000億已打不動台股 | 張大任 | 新聞",
-    "source": "風傳媒",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRckRaakdqQ0lvem9LVWRfdWRGYWhvc1A2VFcyWVVsaDhpWU9feVRPVl93LV8wZlpyR2NVUGYzblFGM3pxN0FyYUd0TVhpQQ?oc=5",
-    "time": "2026-12-17T07:36:00.000Z",
+    "time": "2026-12-17T07:50:23.000Z",
     "tags": [
      "國安基金"
     ],
@@ -102,16 +200,6 @@
      "國安基金"
     ],
     "trusted": false
-   },
-   {
-    "title": "【台股反攻訊號出現？ 專家說法一次看】\n國安基金有機會帶領台股重返高點嗎？  （#01J）",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQZ2s0RDNxY3dZYkh2ek9PVXdBbVV3aHZDbVR5Smx0VzlZVWRuVGlwX3ktZ18yUkRMRDBsaFAyeGJrNU5xZUpvbjdRSDRwbVBGbkZGVk92eVBpcm1JWjhUeXJkLXh2RVdMWkJHOXBJYkJmaFVjNDNIdmNjRE1CekdrNlotZVpHZkdrdlRoY3ZMVjltQkU4NVdGX0FSbHBOVnVPdm9VaXBKcDZ1bjZIRWhydjNYQU5Ubzl2Yi1WSzJFdWhlWng1TGp2QVpXTi15RS13OGRRc2NDdkxXXzBGbTRfRWUxMEFyT3lIMUhRNFV5MWtwb0JmeTJQVVlLMmQzdnhFUnNEWGYzYVo0RWZGWXZ6UWhoejlZc3B5Y0FaVWFDN1JQWnNkQ0wzRUp6Z2NVTU5TWWNwZ3VHb2t6cVB5Uzg1VlV5M3VfT1hsblAtVDlLYWRjQ3BrQXl5cVBycmx0UkhqM1Uxb0dDUXNBTUhmd2ZkTFVjZWROM293OVpZNG1aRF9qNWJnT2VyUU9zRnBpeDR2V2FuSkNNUVBQeTRDODMyanJTV0pldVhHVnNlOV8wamwxMEZwR3RzLUw3VXVLcUFDR1VHcHhvRVVwUTNMV2p6X2ljYmRhbkpvX3hLOEFzclZoWGdz?oc=5",
-    "time": "2026-12-17T06:44:42.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
    }
   ]
  },
@@ -122,7 +210,7 @@
   "basedOn": "2026-12-17",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-17T09:33:16.624Z",
+  "fetchedAt": "2026-12-17T15:01:45.956Z",
   "newsSince": "2026-12-17T13:30+08:00",
   "timingOk": false,
   "stale": [
@@ -130,8 +218,6 @@
    "ADR（2026-12-16）早於台股最後收盤日 2026-12-17"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-17 借券賣出餘額",
-   "證交所尚未公布 2026-12-17 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-16）早於台股最後收盤日 2026-12-17；ADR（2026-12-16）早於台股最後收盤日 2026-12-17。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4913,14 +4999,27 @@
   {
    "date": "2026-12-17",
    "foreign": -837,
-   "trust": 469,
+   "trust": 481,
    "dealer": 782,
    "dealerSelf": 369,
    "dealerHedge": 413
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-17",
+  "marginPrev": 28639,
+  "marginToday": 28596,
+  "shortPrev": 10,
+  "shortToday": 5
+ },
+ "lending": {
+  "date": "2026-12-17",
+  "prev": 15645,
+  "today": 13400,
+  "change": -2245,
+  "sold": 187,
+  "returned": 2432
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 561906541,
@@ -4936,11 +5035,11 @@
   "institutional": {
    "date": "2026-12-17",
    "foreign": -96.2,
-   "trust": 168.8,
+   "trust": 195.1,
    "dealer": 56.9,
    "dealerSelf": 37.4,
    "dealerHedge": 19.6,
-   "total": 129.5
+   "total": 155.8
   },
   "txf": {
    "date": "2026-12-17",
@@ -4955,9 +5054,9 @@
    "night": {
     "session": "2026-12-17",
     "contract": "臺指期017",
-    "close": 38945,
+    "close": 39378,
     "ref": 38537,
-    "changePct": 1.06
+    "changePct": 2.18
    }
   },
   "foreignFuturesOI": {
@@ -4983,9 +5082,9 @@
       "dealerSelf": -243,
       "dealerHedge": 45904
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -12253,
+     "marginBalance": 394598,
+     "lendingChange": 22434
     },
     {
      "code": "00632R",
@@ -5003,9 +5102,9 @@
       "dealerSelf": 2996,
       "dealerHedge": -19149
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -13081,
+     "marginBalance": 192567,
+     "lendingChange": 854
     }
    ]
   },
@@ -5125,7 +5224,7 @@
    {
     "date": "2026-12-17",
     "foreign": -96.2,
-    "usdtwd": 33.094
+    "usdtwd": 33.118
    }
   ]
  },
@@ -5189,16 +5288,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-17",
-   "close": 33.09,
+   "close": 33.12,
    "prevClose": 33.1,
-   "changePct": -0.03,
+   "changePct": 0.04,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.066,
-    "to": 33.084,
+    "to": 33.118,
     "fromTime": "2026-12-17 14:00",
-    "toTime": "2026-12-17 17:33",
-    "changePct": 0.05
+    "toTime": "2026-12-17 23:01",
+    "changePct": 0.16
    }
   },
   "taiex": {
@@ -5218,7 +5317,7 @@
   "changePct": 5.04,
   "name": "台積電 ADR",
   "ratio": 5,
-  "impliedTwd": 2206.4
+  "impliedTwd": 2208.4
  },
  "hints": {
   "kline": {
@@ -5254,7 +5353,7 @@
   "trust": {
    "signal": "偏多",
    "strength": "弱",
-   "data": "2026-12-17 投信買超 469 張（占成交量 1.4%）；近 5 日合計賣超 312 張",
+   "data": "2026-12-17 投信買超 481 張（占成交量 1.4%）；近 5 日合計賣超 300 張",
    "source": "證交所 T86，2026-12-17"
   },
   "dealer": {
@@ -5264,15 +5363,15 @@
    "source": "證交所 T86，2026-12-17"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-17 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 28,596 張（-0.15%），融券餘額 5 張",
+   "source": "證交所 MI_MARGN，2026-12-17"
   },
   "txf": {
    "signal": "偏多",
    "strength": "強",
-   "data": "臺指期017夜盤 38945（+1.06%，相對日盤收盤 38537）",
+   "data": "臺指期017夜盤 39378（+2.18%，相對日盤收盤 38537）",
    "source": "期交所即時行情，夜盤 2026-12-17"
   },
   "futures_oi": {
@@ -5308,8 +5407,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.05%（美元兌台幣 33.066 → 33.084）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-17 14:00～2026-12-17 17:33"
+   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 33.066 → 33.118）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-17 14:00～2026-12-17 23:01"
   }
  }
 }

@@ -1,8 +1,24 @@
 {
  "news": {
-  "fetchedAt": "2026-12-17T09:33:40.241Z",
+  "fetchedAt": "2026-12-17T15:02:09.264Z",
   "since": "2026-12-17T13:30+08:00",
   "stock": [
+   {
+    "title": "【即時新聞】南亞(1303)盤中強勢亮燈漲停，電子材料族群買氣增溫",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk5sVjQ4SW9jUU96SFRaLTNxV0sxeVdwM3pZYk1FN0hab0xFR2FiWjY5QXIyUmxpSEg0SHVLVjNQdnZnanR4Z1hCU1JJNlRtX2xTTXVzelE2eVhTYWplQmFWZHBSSjhSZHJzR0hpTVBtNjVsMlY5VnJzX2hxSGZSZlU0Um8xRlB2UExCcGFvY2Y?oc=5",
+    "time": "2026-12-17T10:56:11.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "玻纖布族群點亮「五燈獎」！南亞飆漲19.5元午後暴力亮燈 股民嗨喊：神龍擺尾",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOWGZiN2lZcHJHc0VDd2hGVEhrdm40cTQxQklFTmJYMmk5eVNtU1Y2Y3I3ZGt6LUcwNWVqWFB1eDFxUnh4WEs0S3NiQTRINDJJQkZWUVc2THB0YmN4TTFlU2Fuby1BUmM1SVNLSTdOcWpvS084ME9nT3EweDc5WmltOElRZk1sSnhuQjJ1RFBLbHJMUUtJeTQtQXlnTzBmQS12TkFKUmt5X2pJN3BFZWZxZ0h0V01XM2p1Z3VKZm05U3VsYnh1dlhEamFTUDJPZTlnNDYtU2FRQUlOQnVEN0ZPY1E3bHRzOEhCZXhTcGhFT1hWV0Y2ejZEemtEd0QwV1h3ZHp2VE9TTlRJV2FlRjVtUERJbml2ejB5WVdzTEJscHhtQjFYdDQ3dnF5T2tUN1RCZk12cUtZWkRSRktQZEFFUlFlU2V3V1J3UHp3TWlOb1RraHJvRGhsa0hCendKYVpKVXpKNGYyRk9Rb1p4WDIwejVlM3pmOVFrS1hJTm8xblY5cGRBSDgwaVg4U2Z2LUk3?oc=5",
+    "time": "2026-12-17T09:35:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "【即時新聞】南亞受惠玻纖布買氣升溫亮燈漲停收215.5元，單日貢獻大盤逾52點！",
     "source": "CMoney投資網誌",
@@ -15,12 +31,80 @@
     "title": "今日漲停股｜記憶體、玻纖布、載板齊攻，華邦電、南亞、台玻領軍亮燈1217｜豐雲學堂2026 年 12 月",
     "source": "永豐金證券",
     "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNT25ZU3lfcmxXQlY2cVFHdFRNQ3NuQi12T1dCdlhfdGVtckx5aTVrSjZKVVFSdDZyZGhpSXZwYXgyMkZpTVkwZHhPbjYzdGRXTThxbVFQRTN6MEItd1pCUFFMbjdCc1k5aXg1VlQtc2dIUkpXaWRyYllHdkxzd0tJMjRyTmdMTFlKRUpUQi1USG50SXJ6ZjgxaWVieExHN0paZDB6c0dIY3lsNng5UTU3MDZzNVdNdFpNQUhDcUZGQlNWRzVyaXBjNHg0SW1teEtjMHJ5YkhsNGVtRWhKaG1PanV1NEpjMl8zcUZ2Y1QwWnUxT0V2VlZkU201MkVZaW5Ea1VtcUttNGpEdGFrLWRpaUNQWEpHWjNHajdWbmw3UERraW13aF9GcVY4SkRkNUE0dnZnaWhtblhsSVBqRDFzOVdFX2E0WGxTVXpsczVBREppRVRHbzZWYWhaYXItQTkwRHNkOXl4ZFRETHBWbWkybHBxS0xVdmZlbmZqN0p6THBNVVdEWHlqWHZXc1lncFp2a0NDaUJZQnBtY1U5MkswN2lsTlp5QjdFb2hhd3h6YmFHZy1PRm1LcWdKS1RjNHlLWFQwYTFBSk8?oc=5",
-    "time": "2026-12-17T07:57:45.000Z",
+    "time": "2026-12-17T07:57:59.000Z",
     "tags": [],
     "trusted": false
    }
   ],
   "market": [
+   {
+    "title": "國安基金跟不上台股市值 阮清華：有擴增的必要",
+    "source": "大紀元",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3Z2h3djBtanFxakN5cUxwcFBOMDlwc08tRUxsUU5tNDI3eFFDTHlyNE93SVBvMGdDX3otWTQwbDlQdGE1SHNMRnBEVVdlMWo4V1lRR09vSU5aRVZNcm85NWt30gFnQVVfeXFMTllVdzhReW5SSzBFeFdtY0dPZmRfQW5LcFQ4YmxoQmQzRGRucFRjMS1oeGRnMkZScWt3S1JKb2QyUHFndWxKMW1taTdaMnBsZ1FSYW1SUkxCbndBeHB3S05USWV0d0wwZw?oc=5",
+    "time": "2026-12-17T14:26:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股3萬8回來了 阮清華喊國安基金規模至1兆",
+    "source": "東森電視",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeHVaODZ1QmVuWldJM0tuMXZIMDExblBBb3lUYWVFOXEtRmc2ckZvRWtQMkxsLURFOUxmM2lMMThrZzc1Z2F0OHZ3YVVBSko2amF6Z2pQRThfZw?oc=5",
+    "time": "2026-12-17T13:03:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擴大規模至1兆 財委會公聽會達成共識.拚三讀通過",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxONXpKbXBDd1lXMG5yM1hnWlpiRnZDQWV1Q09KVHgtbmIyNDg0azhQYlRXYUNzb2lSWHgyQ0stRWdTdVpscTRwaTdTVTZHanBQSHJBczF2Zm5KY2tRdVN3TW5lbkNsSE9BOWtXaDRWdUh0MXVrSGhGWDhLN0FHbkpQakdIVjBsd1hhSk84bmJ5YUVNN21VQ1lKcm5MSk1uenk2US1jSGZBdVpiVWFDLUNhd2NKTFJyemgyaExSci13UzZYLVYwZ2pVQ1FvSFdTUTQ5djhfZDZwa2VHTm5Bd0ttdmhLRWQzQTlsOEpEYkU3LU56R09kTG1PQWpPRW11bEdTdGo5Z2lvNXREWTlNV1QzOXZTZU1hSThEU1d2b0YyQ2l2MXZ4blBqZVJwZlI0UF9vNE0tUzN6QUkxYTAxOWRQM2JnZGtWdlg2cVUzQVYzZ3lTSzJubkRSbzgtZThFanc0ZEJ1WlJTLXRxRzNBdlhJZ0doTTV5Um9XdkczTHNyYnN6dld2eWFhR3MtQQ?oc=5",
+    "time": "2026-12-17T12:22:54.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "立委提案擴大國安基金規模！財政部也表態了 盼資金總額提高數字曝",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNZlptZGtld0VfSHo2YXU2NUQwTHJSWFdZRzNxY1dvOWMyMWNqa1ZBQ0dVY2dpQ1lxSEQwajE2TmNiWElPMWUtVTBRUkIzc3hJc0hzbUthTndnQVpGaDhZbExXRnZkWms5cjRJU0FrWXBTQ0VlOU9NdFg1T1dtQlhXM3c2Zi1abkNnU3R5Sk15bUFhQnlQNkJVQ0xqQ3BBRHFZSVV6M25KWE5EeW5WMGJpWkpJV3gycC1DTnp2enZzRzdvYUJHMHhNeHJxSnJ6aFBscFJKTW51b0x1bFg3TG1uTDRkX0o5Q00ydV9WRklZV250bkhYTGdJWE53WmVMcFNjMlhwSUttbHFXTHlsbWhfYWphWDBxWDdfS2dQQ0h6dDlzazFxbEdoeWVQUzdPVXAxempueXBZRk51UUtSZEtlcUF0enc2cGYtcFo5RldlQ0pxZzlESGNna0t3UWtodFdKdEZiR0p3X051YnFEVDlfUHE4LUFCRjlYTWFDWTZhNjBsYS14a192M2lSQUlGa0pFSGdPT29IWUpWbFQ5Z2VSNVdRUXVsSFRXTlZhbHMtajhEZGhvRkdaaU1n?oc=5",
+    "time": "2026-12-17T11:10:16.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擬擴編至兆元 台股強彈千點登3萬8",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQN3FZeGNFOHp3U2hBcWlTRXRaYW9UU0p4ZXpMeFVUbUZrNWFhR0NpTE9LeXVMWFRpbzJ0eTQtSGd1d1ZOQVlCNHpSSWZjT0s0WE5yUUpwM0hEYWt1c1VFX0JhM1lwYllVVmgxbGV6Mk9NcEFDdzVBS21fcXV3dWVzX1VXYkpneExFbjRFLUJhUGxWYTdOTXV2T20xdXBqVURFQUhORnlZOWxydF8tN2s0azM0dmliUWRCUy1oVVBMUWJ4MUNPRkRUSklpdVVrdDdIM0Q1ek1CYmlGaFhWWWhKQTZwMmoxcm1HTHU4Ulo2UHhzbm9KZEZhdVZoZnZEc2JHTEVqbEJCTjJlMDgxMHhpTDNBcnFvWnhmMFg1V0duRXJIYWRvdDdEMHJjbjlBMUFJX0JqRUdOZw?oc=5",
+    "time": "2026-12-17T10:37:25.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【台股反攻訊號出現？ 專家說法一次看】\n國安基金有機會帶領台股重返高點嗎？  （#01J）",
+    "source": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQZ2s0RDNxY3dZYkh2ek9PVXdBbVV3aHZDbVR5Smx0VzlZVWRuVGlwX3ktZ18yUkRMRDBsaFAyeGJrNU5xZUpvbjdRSDRwbVBGbkZGVk92eVBpcm1JWjhUeXJkLXh2RVdMWkJHOXBJYkJmaFVjNDNIdmNjRE1CekdrNlotZVpHZkdrdlRoY3ZMVjltQkU4NVdGX0FSbHBOVnVPdm9VaXBKcDZ1bjZIRWhydjNYQU5Ubzl2Yi1WSzJFdWhlWng1TGp2QVpXTi15RS13OGRRc2NDdkxXXzBGbTRfRWUxMEFyT3lIMUhRNFV5MWtwb0JmeTJQVVlLMmQzdnhFUnNEWGYzYVo0RWZGWXZ6UWhoejlZc3B5Y0FaVWFDN1JQWnNkQ0wzRUp6Z2NVTU5TWWNwZ3VHb2t6cVB5Uzg1VlV5M3VfT1hsblAtVDlLYWRjQ3BrQXl5cVBycmx0UkhqM1Uxb0dDUXNBTUhmd2ZkTFVjZWROM293OVpZNG1aRF9qNWJnT2VyUU9zRnBpeDR2V2FuSkNNUVBQeTRDODMyanJTV0pldVhHVnNlOV8wamwxMEZwR3RzLUw3VXVLcUFDR1VHcHhvRVVwUTNMV2p6X2ljYmRhbkpvX3hLOEFzclZoWGdz?oc=5",
+    "time": "2026-12-17T10:30:42.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美國擴大AI晶片管制 晶背供電技術列入出口限制",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOLUhJQXJlX1VpeHd4YWdoZnE5bHRSaGw0U2Y3djQwNjI2Rkl5bVBxa2FiUlV3VzlEVkxEYWZXX0pXYWVycnhJeEo3dy1CZ0poMzJkMDJ3Ym11MHpzZ0diaHB4cW95MU54WnRsZFoyRGFlc21mV1VxX0ZPQ1VGbTgtbXJidDVsNlpkZXNHSzhXeEMwNTM5UGtWS3VpWEhBQVhCUXZWeXRWZlpXSkVqcnVnVnFkUmV4MFdIeDJMY2RWSERFWHRoOTJ0QWoxYUZWeFVRTUdHWEYxeEk0X0pKUl9fMmx3UXpETENuV1psMmx4MWRVRDRmbm5sSDdsbzJPcHpjMlRybnJNcm0zZzFiZVhocFJuT3EwUTF5cW51ZXEzLTRvV2NOS0JlWUotTUJab1BNTFlDRmU5aVg4al9rRlNnWHJvN1l0U2pLTkItLTBlNA?oc=5",
+    "time": "2026-12-17T09:04:30.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "國安基金沒這麼神！台股大暴V強拉分析師揭背後真正推手- 財經",
     "source": "中時新聞網",
@@ -32,30 +116,10 @@
     "trusted": true
    },
    {
-    "title": "立委提案擴大國安基金規模！財政部也表態了 盼資金總額提高數字曝",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNZlptZGtld0VfSHo2YXU2NUQwTHJSWFdZRzNxY1dvOWMyMWNqa1ZBQ0dVY2dpQ1lxSEQwajE2TmNiWElPMWUtVTBRUkIzc3hJc0hzbUthTndnQVpGaDhZbExXRnZkWms5cjRJU0FrWXBTQ0VlOU9NdFg1T1dtQlhXM3c2Zi1abkNnU3R5Sk15bUFhQnlQNkJVQ0xqQ3BBRHFZSVV6M25KWE5EeW5WMGJpWkpJV3gycC1DTnp2enZzRzdvYUJHMHhNeHJxSnJ6aFBscFJKTW51b0x1bFg3TG1uTDRkX0o5Q00ydV9WRklZV250bkhYTGdJWE53WmVMcFNjMlhwSUttbHFXTHlsbWhfYWphWDBxWDdfS2dQQ0h6dDlzazFxbEdoeWVQUzdPVXAxempueXBZRk51UUtSZEtlcUF0enc2cGYtcFo5RldlQ0pxZzlESGNna0t3UWtodFdKdEZiR0p3X051YnFEVDlfUHE4LUFCRjlYTWFDWTZhNjBsYS14a192M2lSQUlGa0pFSGdPT29IWUpWbFQ5Z2VSNVdRUXVsSFRXTlZhbHMtajhEZGhvRkdaaU1n?oc=5",
-    "time": "2026-12-17T08:32:34.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
     "title": "阮清華：國安基金擴大規模多獲共識；建議先增至1兆",
     "source": "台視全球資訊網",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThlZEdWdEU5Nk1UYjNDQkhuRzQ5VHpiQmNncS0yS1djWndYV0dDbFVUc0hmT0NfVS1aQlBnaDVNVDU0d1NmLVNwU0ZHaXhWVlltRGpfdVJpOHA4OE1BOGtjVklWYWhtWkNSOEFuV1haTXg3clE3dnk3QWhFdFo1LXpLdnViS191dGxYOGt0RGZXdw?oc=5",
-    "time": "2026-12-17T07:47:16.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金擬擴編到1兆！專家直呼「救命錢來了」：25年前的5000億已打不動台股 | 張大任 | 新聞",
-    "source": "風傳媒",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRckRaakdqQ0lvem9LVWRfdWRGYWhvc1A2VFcyWVVsaDhpWU9feVRPVl93LV8wZlpyR2NVUGYzblFGM3pxN0FyYUd0TVhpQQ?oc=5",
-    "time": "2026-12-17T07:36:00.000Z",
+    "time": "2026-12-17T07:50:23.000Z",
     "tags": [
      "國安基金"
     ],
@@ -70,16 +134,6 @@
      "國安基金"
     ],
     "trusted": false
-   },
-   {
-    "title": "【台股反攻訊號出現？ 專家說法一次看】\n國安基金有機會帶領台股重返高點嗎？  （#01J）",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQZ2s0RDNxY3dZYkh2ek9PVXdBbVV3aHZDbVR5Smx0VzlZVWRuVGlwX3ktZ18yUkRMRDBsaFAyeGJrNU5xZUpvbjdRSDRwbVBGbkZGVk92eVBpcm1JWjhUeXJkLXh2RVdMWkJHOXBJYkJmaFVjNDNIdmNjRE1CekdrNlotZVpHZkdrdlRoY3ZMVjltQkU4NVdGX0FSbHBOVnVPdm9VaXBKcDZ1bjZIRWhydjNYQU5Ubzl2Yi1WSzJFdWhlWng1TGp2QVpXTi15RS13OGRRc2NDdkxXXzBGbTRfRWUxMEFyT3lIMUhRNFV5MWtwb0JmeTJQVVlLMmQzdnhFUnNEWGYzYVo0RWZGWXZ6UWhoejlZc3B5Y0FaVWFDN1JQWnNkQ0wzRUp6Z2NVTU5TWWNwZ3VHb2t6cVB5Uzg1VlV5M3VfT1hsblAtVDlLYWRjQ3BrQXl5cVBycmx0UkhqM1Uxb0dDUXNBTUhmd2ZkTFVjZWROM293OVpZNG1aRF9qNWJnT2VyUU9zRnBpeDR2V2FuSkNNUVBQeTRDODMyanJTV0pldVhHVnNlOV8wamwxMEZwR3RzLUw3VXVLcUFDR1VHcHhvRVVwUTNMV2p6X2ljYmRhbkpvX3hLOEFzclZoWGdz?oc=5",
-    "time": "2026-12-17T06:44:42.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
    }
   ]
  },
@@ -90,15 +144,13 @@
   "basedOn": "2026-12-17",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-17T09:33:40.241Z",
+  "fetchedAt": "2026-12-17T15:02:09.264Z",
   "newsSince": "2026-12-17T13:30+08:00",
   "timingOk": false,
   "stale": [
    "美股（2026-12-16）早於台股最後收盤日 2026-12-17"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-17 借券賣出餘額",
-   "證交所尚未公布 2026-12-17 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-16）早於台股最後收盤日 2026-12-17。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4886,8 +4938,21 @@
    "dealerHedge": 1244
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-17",
+  "marginPrev": 34004,
+  "marginToday": 33798,
+  "shortPrev": 1628,
+  "shortToday": 1619
+ },
+ "lending": {
+  "date": "2026-12-17",
+  "prev": 209275,
+  "today": 210116,
+  "change": 841,
+  "sold": 909,
+  "returned": 68
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 38133516,
@@ -4903,11 +4968,11 @@
   "institutional": {
    "date": "2026-12-17",
    "foreign": -96.2,
-   "trust": 168.8,
+   "trust": 195.1,
    "dealer": 56.9,
    "dealerSelf": 37.4,
    "dealerHedge": 19.6,
-   "total": 129.5
+   "total": 155.8
   },
   "txf": {
    "date": "2026-12-17",
@@ -4922,9 +4987,9 @@
    "night": {
     "session": "2026-12-17",
     "contract": "臺指期017",
-    "close": 38945,
+    "close": 39378,
     "ref": 38537,
-    "changePct": 1.06
+    "changePct": 2.18
    }
   },
   "foreignFuturesOI": {
@@ -4950,9 +5015,9 @@
       "dealerSelf": -243,
       "dealerHedge": 45904
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -12253,
+     "marginBalance": 394598,
+     "lendingChange": 22434
     },
     {
      "code": "00632R",
@@ -4970,9 +5035,9 @@
       "dealerSelf": 2996,
       "dealerHedge": -19149
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -13081,
+     "marginBalance": 192567,
+     "lendingChange": 854
     }
    ]
   },
@@ -5092,7 +5157,7 @@
    {
     "date": "2026-12-17",
     "foreign": -96.2,
-    "usdtwd": 33.094
+    "usdtwd": 33.118
    }
   ]
  },
@@ -5156,16 +5221,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-17",
-   "close": 33.09,
+   "close": 33.12,
    "prevClose": 33.1,
-   "changePct": -0.03,
+   "changePct": 0.04,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.066,
-    "to": 33.084,
+    "to": 33.118,
     "fromTime": "2026-12-17 14:00",
-    "toTime": "2026-12-17 17:33",
-    "changePct": 0.05
+    "toTime": "2026-12-17 23:01",
+    "changePct": 0.16
    }
   },
   "taiex": {
@@ -5222,15 +5287,15 @@
    "source": "證交所 T86，2026-12-17"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-17 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 33,798 張（-0.61%），融券餘額 1,619 張",
+   "source": "證交所 MI_MARGN，2026-12-17"
   },
   "txf": {
    "signal": "偏多",
    "strength": "強",
-   "data": "臺指期017夜盤 38945（+1.06%，相對日盤收盤 38537）",
+   "data": "臺指期017夜盤 39378（+2.18%，相對日盤收盤 38537）",
    "source": "期交所即時行情，夜盤 2026-12-17"
   },
   "futures_oi": {
@@ -5260,8 +5325,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.05%（美元兌台幣 33.066 → 33.084）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-17 14:00～2026-12-17 17:33"
+   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 33.066 → 33.118）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-17 14:00～2026-12-17 23:01"
   }
  }
 }
