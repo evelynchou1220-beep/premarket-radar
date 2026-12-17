@@ -1,8 +1,82 @@
 {
  "news": {
-  "fetchedAt": "2026-12-17T15:01:55.676Z",
+  "fetchedAt": "2026-12-17T21:47:07.421Z",
   "since": "2026-12-17T13:30+08:00",
   "stock": [
+   {
+    "title": "鴻海波蘭造車四大考驗 持股非主導品牌從零開始",
+    "source": "CARLINK鏈車網",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1hCS3pISnYwTVpHT0RGRm9zaUNwTllYZXdiSVA0MXZfZmt6TV9RcloxVXFhZmNXQ1ZLZV9OVFc5NWxkeWhMT3ltTkxTQm9rVjE5bnpsdnZWYUNIOWRnWThOUk1PQnVvUFdHUGFJZXRzMGtBVTIwQldOTEZSRDZUbjJSbXZDb3YtTVBzWDVZbHdyVDQwYXpF?oc=5",
+    "time": "2026-12-17T20:25:20.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "2317 鴻海 - 德州 AI 用電卡關影響180GW算力衝擊緯創、鴻海、廣達等出貨- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UTGgzaFhEa3A3SURQc1ZTbzdNcksxelRmRGZfZ3hNd0h2V1lrNHdYS0xqQkVwa0Nabzh4WWNLUVp5UG1OZUh0WGtCdHN6TEV1NXd6YUlraFU?oc=5",
+    "time": "2026-12-17T19:30:50.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海跨足歐洲電動車市場 力拚2029年生產第一輛車",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54QmZ2aXNyREIwdnBIeDNQN0RTNDdNZm0tM2ZDQVpGYjBkWkZWMGNyekkzNFMwWWR1bnpQakVpdFdNWC1lSDd5U2dCYnFjU2t5MWdTNU1ha1NaQdIBX0FVX3lxTFA5WUpxTm9FQjVWNV9oUTRZbW5NUDBteHpkT0lQamxuRlBzM1pHQzNKNk5KZEhMb2tNRG5RYXhMZnBNcmhKLWZhTXhhN2paN2hMZE50cktJYVRpeGJTOFQ0?oc=5",
+    "time": "2026-12-17T18:48:26.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "鴻海集團衝刺業績 多路進擊",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0RSTnBXV3VjNkVFbjU1eTRxdjc4blZwLVdORlNSNjVTb1FrTlFDRWMzWktUUk5nOXBTanlzcjVRQk12dVRrU05TNGFBWnNrc1A4Q09FcmlhZ9IBX0FVX3lxTFBPQ2RxLVhweUhfTVhpd1hvUHlpa2gtdnY0X1RPUUpkUXNvSkJ5b0FKT1hCNW1tSmtVdk5UYU1VX1pJb3JFOEtReV9tVmxvUXF5a1JHTmlvaWtQU3JCaGx3?oc=5",
+    "time": "2026-12-17T18:47:18.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "鴻海驚爆員工盜賣輝達晶片 集團報警配合調查",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UVmhlVmhYSjZHUklQdFlVb2tZTmNKUHEtNk90NEpqcVQ3YndUVlhCVFV0LUN3ZTdvUzdfdDJ2UjJwRHlSb3Z2QlR0S3BmY3pxZnVaaU5KUVNjQdIBX0FVX3lxTE5PX1RnU1dYZGZqWVdsazlSdjlVNzl3QVMtTzJrS0tNVUgzNEdlNGE3YWMxWXNqb2J1bTRDMUl3SzM1UmpJSVdEUGNtTlJ1Z0xKa2Vka2g2RktFXy1DSWgw?oc=5",
+    "time": "2026-12-17T18:47:01.000Z",
+    "tags": [
+     "風險事件"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "鴻海子公司爆內鬼! 輝達晶片疑遭竊 涉案員工解僱",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQOUs0SW82T0s0Smc0Qmg1UUxnX1U1Q05wTkw2dG00RGdwOFBaaWN2VVMzcHBIZzM3MFRRMUo1M002V3plZEl2NW9TTXAtcF9lSlRPTkNROE85bUNnOXp0RV9JWHNZY0NTN3FTX0pQLTcxOHFrX0FDMmY0R0tLamdmWmhJVFczam84R1pjcnI2d2lNYU9oS3J3ZW5LRUcxNFNPdmlJUUx0ZzA2S2hkbmJzZDZ6b3kxNi1STzdobXM4OWZvYWV1T3IwdGpZTm96SjM2czlYeG1Ma205cGZkYTRfejRoc0xVUnRwU2daRVNSaFVfei0xeW16S2FZNGlQWUFod01pNHhZVjdUWDh5ZTdHR3NuTkliQlJVSUh4cm5lcFduQmpEYm1zTjlrWENQaWNkOTlUc0w4YlRmVE00LWVmaEMwY2ExVk9LN0tEeDRsNlNBeGN6ZVlzc05B?oc=5",
+    "time": "2026-12-17T15:20:06.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻佰輝達晶片竊案：鴻海報案解僱，逾 10 人遭收押",
+    "source": "鏈新聞 ABMedia",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iRTZid1FXZzJMVFVLaER2UEltYUN1d2RfZWphNE9RQmRSaGJneDlGWjVfdHV4TllYMElkOHNGQWtJWDZqUFN1QWM0Z2VkeFQwd0p6OTdKMy1ZajRPTU05VHYzV1Q1TEptdC1V?oc=5",
+    "time": "2026-12-17T14:52:59.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海傳涉NVIDIA晶片外流案！官方證實主動報案、解僱涉案人員並強調營運正常",
+    "source": "mashdigi.com",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52MW1jaEZDZTVKTEE3Tk45ejBfVll2QmtyRElPQWFRNktHQzJiSDRocGtDVlZKYUJiellfRmJOeFhJVDQwR2wzc1R2VFVnQ3pNOXZuWDE3RXJXdWp4c0lWMGY5OGlWVElqdFIzVQ?oc=5",
+    "time": "2026-12-17T14:30:52.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海子公司爆內鬼！高階輝達AI晶片疑遭走私中國 11人遭聲押禁見",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPOV94VFd5VEdWVEp1YXU4SWJQTXlyLVdTZ1lCeElteFJTVEhfcmNVTjJocUc1X3hBUXlKUlhJbjlvbXZWTnE0OVVyNy16N1BwVGtCMzNBZk9QclRHajFzdF9RWU5tV0FaVFNsQ2RVT1Zlakt2bEVpRHNFNHlEemFJUmJFT0dYYXhhdHgxbmpaWmZESzhkV0lnN2syVmlBN1Bwc08tdUxYcGhWWHhZM3huTS15SGd6anV0UUsydHFmLXBYZWx5d0cwYlgwbXpsd0NWTlR6UGxQTi1qblNCT2VSYm9ldXpfZWk0N1k1QzVGX05zejVNZUY5MFF1TVBnczZ1V1F1OW9SSnhpRVlFRDBaUVJLNTdCTnBpcm5fbHhZQnlMekN0cGRLY2xkUXBmYTVJd01yYW00VXk1TWVpREZTODFsZW00WHU2WE1UUzFXTy0tVGI4M0lqc3EtdFJLQkFJckdqd1lrRkNRWHNubmFnU25tWmJZQWFveEZpaUVTaFpELXF4OFJNY2xtMUVtY1RYQV9n?oc=5",
+    "time": "2026-12-17T14:23:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "輝達中國晶片走私醜聞擴大，鴻海開除涉案子公司全體員工",
     "source": "BigGo 財經",
@@ -11,14 +85,6 @@
     "tags": [
      "風險事件"
     ],
-    "trusted": false
-   },
-   {
-    "title": "鴻海震怒發聲：\n全數解僱「零容忍」",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQjRoYlkwUmFBUE9lemJFaVRGZVR5QndIUGstY2toZ1JldHhGSUVyaFl2bi0welVVZWRFUDRhRmN2TTh5SHE5NXhjRlUzSzFOb1BVbHR5T2Q5MUwxdktoQjBPVjhILXNNOXdta1FZclF0bVUyT2kxalJ3VEYycW5pSnJ4YXhZT2xkM05tbGJfRnROZmlfSWJJVmRra2UzVmtJX1U0bWRjNEVGbGRZQ05yZWlwMWRUSUJuVEQ4akMyV2ZNYWFUZ0RxYlVzdllxakM1Z1hWMm8wSkdhM0RIYkswakwyMXBKMHM3aHo3Q2tVbGVhRjZqNFdWM2ZtcEhGNDZtb2NIMGpR?oc=5",
-    "time": "2026-12-17T13:39:13.000Z",
-    "tags": [],
     "trusted": false
    },
    {
@@ -36,72 +102,6 @@
     "time": "2026-12-17T13:18:51.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "鴻佰百片輝達晶片遭竊鴻海：報案解僱營運正常- 綜合",
-    "source": "華視新聞網",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFREh1LVlkN01odXRWY2x6VGtBMlZuUkx2ZmxlckhYckhpM0FSeVdYTzRvRzEtLU5TaXkwRUpIYXlaVmxORXkwYTNIWEhwQUo5MmtwSVFpa3kwMGRWVi1PektUWkxkY2FQc3Z6Qk1xMUY?oc=5",
-    "time": "2026-12-17T12:45:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻海結盟波蘭車廠砸18億歐元 建電動車研發製造中心",
-    "source": "商傳媒 - SUN MEDIA",
-    "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOREFoaFR6dnpyTGYyUlBjRnNTOUpadmFvV0ZhVHFQakdGS2p5Tmdzc3hzamhrN0JBc0xrOG01dVNmb2JubDJpRVdXSnJMOHc2cUlGcVUyV1c4TGc2am1NQjdsWXRpQ29LbHh0ZEVfZGhrQnJSMnJuS25rOFNvQTdSYnJwLWFObEEycHM2cnZJWjFDa1pNRnQwRjRnNTlucTFaSi1sbVRhNUllWll4N1FYbHN0eDlhQ3NaTXk5TXFSUlM1MlNWTllCQzQwYXZwQmVuWDNQZHliWGJKaUdxVV9WRExSaWRZOVgwQ282cFBRWGNTTlJ2dzR6cFZUbERCTWlhelB2Q2pCWE1qOVhOU1VlaFMwUzYxWEpwME9lSXNyNUZob3E5NVJqT2RHZkVQeTRjSXBSTGhVak5TT1NCTjk5R0ttMlFrSXR6b1BqeDVJTVFGUmhZcHViaXdZM1IyaldvcHlnT2RxamRaZzdWVEgxLXVkMkxMY19Kdzd5NkpWOA?oc=5",
-    "time": "2026-12-17T12:38:20.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "旗下鴻佰科技員工涉竊輝達晶片 鴻海：主動報案並全力配合調查",
-    "source": "公視新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Qa1ZkQWZGU2ZYR3VibThQdmxqRDJ2bUtfSmtCNkxvSHMwWHRzTk41UUY5a1lmMlhwV3loeDBQLXBUeDk2QTRGOF96ZEFLOHc?oc=5",
-    "time": "2026-12-17T12:23:46.000Z",
-    "tags": [
-     "風險事件"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "鴻海旗下鴻佰科技爆輝達晶片竊案，初估損失逾2000萬元-財經焦點情報站",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmJ4ZUxpZS0xUjFVaFNoNWxxZUcydzRQUUdNa2FFS1BIRFB5elYxb1gtVUZsTDRIVUxid2xxTGlGVGN5dG1melFfQ0NKNWRGU2R3MlExZG9fb19XQ2g1MVU0NE9kNUlTbUpCUXhzbEMtZUV6OC1KZzVZUjUzOGNybjZ3?oc=5",
-    "time": "2026-12-17T12:20:29.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻佰內鬼偷近百片輝達晶片 鴻海震怒：全部解僱",
-    "source": "東森新聞",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sM0pvLWNmYnB3SEdIdG9oamFPdE1Od3dib2VQTjBELTNLZDNZQ3pmbm04bG1WcWUwTGU1b25LQzh3c3owUDdkckY2aExWdjJMbWR2MlR2aw?oc=5",
-    "time": "2026-12-17T12:18:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "快訊／鴻佰傳輝達晶片遭竊 鴻海已報警",
-    "source": "優分析 UAnalyze",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOUlROTZJMWhodzlSeGZ0T2xfeUExOWg2SmdVZ0lHWlZ3WU1WcGpPcE05STlPZFRvQlJLem9jcDZuell5bnJNTE9NRVNLbzAyOUJMTTNB?oc=5",
-    "time": "2026-12-17T11:51:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻海旗下鴻佰員工盜賣輝達晶片 快刀斬不法全開除！",
-    "source": "鏡週刊Mirror Media",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TWXVjeFZkb3RIZmthMzhqWXBJUTVSOW14QmhyTi10LU9KOFBYSWhGTjRFdG9DM29TSUs0R284aGdLUUZQVXkyQkJFV2wwaWsyb2ZkZmpBbFhxWXdRaDFEUUxnRlpVQQ?oc=5",
-    "time": "2026-12-17T11:32:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻海子公司爆內鬼！產線主管、作業員涉竊輝達晶片銷陸 逾10人收押",
-    "source": "UDN",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UQ213ZFBPSzRfWndsV0UyeGVvRS12UzJManZjVDdWWVRLYmFVQW9ZaE1aM0NBZGRHZDhaVnBHemQ5bTV1aWpBU245dEVrZlR10gFWQVVfeXFMTlpZYWFzdjlpNDlxUGZCTzZhWC1yUFRsLWlYSjhuSnh3S0Y1UTFXdk9ubnVSXzZQRUNpR1VHNGxobzdXLWxFSlY1ODI0cWoyUnZsTElMQWc?oc=5",
-    "time": "2026-12-17T11:31:23.000Z",
-    "tags": [],
-    "trusted": true
    }
   ],
   "market": [
@@ -156,16 +156,6 @@
     "trusted": false
    },
    {
-    "title": "【台股反攻訊號出現？ 專家說法一次看】\n國安基金有機會帶領台股重返高點嗎？  （#01J）",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQZ2s0RDNxY3dZYkh2ek9PVXdBbVV3aHZDbVR5Smx0VzlZVWRuVGlwX3ktZ18yUkRMRDBsaFAyeGJrNU5xZUpvbjdRSDRwbVBGbkZGVk92eVBpcm1JWjhUeXJkLXh2RVdMWkJHOXBJYkJmaFVjNDNIdmNjRE1CekdrNlotZVpHZkdrdlRoY3ZMVjltQkU4NVdGX0FSbHBOVnVPdm9VaXBKcDZ1bjZIRWhydjNYQU5Ubzl2Yi1WSzJFdWhlWng1TGp2QVpXTi15RS13OGRRc2NDdkxXXzBGbTRfRWUxMEFyT3lIMUhRNFV5MWtwb0JmeTJQVVlLMmQzdnhFUnNEWGYzYVo0RWZGWXZ6UWhoejlZc3B5Y0FaVWFDN1JQWnNkQ0wzRUp6Z2NVTU5TWWNwZ3VHb2t6cVB5Uzg1VlV5M3VfT1hsblAtVDlLYWRjQ3BrQXl5cVBycmx0UkhqM1Uxb0dDUXNBTUhmd2ZkTFVjZWROM293OVpZNG1aRF9qNWJnT2VyUU9zRnBpeDR2V2FuSkNNUVBQeTRDODMyanJTV0pldVhHVnNlOV8wamwxMEZwR3RzLUw3VXVLcUFDR1VHcHhvRVVwUTNMV2p6X2ljYmRhbkpvX3hLOEFzclZoWGdz?oc=5",
-    "time": "2026-12-17T10:30:42.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
     "title": "美國擴大AI晶片管制 晶背供電技術列入出口限制",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOLUhJQXJlX1VpeHd4YWdoZnE5bHRSaGw0U2Y3djQwNjI2Rkl5bVBxa2FiUlV3VzlEVkxEYWZXX0pXYWVycnhJeEo3dy1CZ0poMzJkMDJ3Ym11MHpzZ0diaHB4cW95MU54WnRsZFoyRGFlc21mV1VxX0ZPQ1VGbTgtbXJidDVsNlpkZXNHSzhXeEMwNTM5UGtWS3VpWEhBQVhCUXZWeXRWZlpXSkVqcnVnVnFkUmV4MFdIeDJMY2RWSERFWHRoOTJ0QWoxYUZWeFVRTUdHWEYxeEk0X0pKUl9fMmx3UXpETENuV1psMmx4MWRVRDRmbm5sSDdsbzJPcHpjMlRybnJNcm0zZzFiZVhocFJuT3EwUTF5cW51ZXEzLTRvV2NOS0JlWUotTUJab1BNTFlDRmU5aVg4al9rRlNnWHJvN1l0U2pLTkItLTBlNA?oc=5",
@@ -184,10 +174,30 @@
     "trusted": true
    },
    {
+    "title": "「我的血壓往上飆」: 國安基金操盤手稱此次護盤台灣股市特別難",
+    "source": "Yahoo 財經",
+    "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPems3VFhxVDM1NUhTQWQzSjYwc3U3MDJwazJtNkpSSzdmTUFtZXM3dmVVclNva0NrbVI0SDVPRTY3blZ6VXBQZUZwcEh5TGhBajBpcTctWlJRVG9EMlZQeXdOVzRSeW03WG9qdUFTRUdPeDlodFVFRHI5NVY2Nk13UnVCNTZWck1yMF9jbElFLUtSbHJyeE9kVTVmSjNYZy1Od3M2Mm5iWTRoZlJzS1pUYUxwZjYwTzlTaGx1eENxRWd0ZmUxUzNMNVZrVTA5ZXlma3NNRzdoWXZzc1BUNC02OEpxR3V2WmI3NjZZVzRHNEI2T3ZEVktSMmxKa2Z2eU5ySGU0S0Z4TFBiSmhoclJIRXBQSUlkNWFaT1FJTW92U0pORE1JYzdPSWNEMWRrd203Z2NCNExLRWFlLU9HY0VuLVhocy1XMDAxS1BhbUxhX3BQNlQxR1dKc000eGRFOEdrWjkzOGtGUWhlNkptckI1WVVEQWNmRWhpbHpsSnRueEM5ZDMtbHFwWWJNdnFYb0g0X044VjROSQ?oc=5",
+    "time": "2026-12-17T08:05:17.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
     "title": "阮清華：國安基金擴大規模多獲共識；建議先增至1兆",
     "source": "台視全球資訊網",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeThlZEdWdEU5Nk1UYjNDQkhuRzQ5VHpiQmNncS0yS1djWndYV0dDbFVUc0hmT0NfVS1aQlBnaDVNVDU0d1NmLVNwU0ZHaXhWVlltRGpfdVJpOHA4OE1BOGtjVklWYWhtWkNSOEFuV1haTXg3clE3dnk3QWhFdFo1LXpLdnViS191dGxYOGt0RGZXdw?oc=5",
     "time": "2026-12-17T07:50:23.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金擬擴編到1兆！專家直呼「救命錢來了」：25年前的5000億已打不動台股 | 張大任 | 新聞",
+    "source": "風傳媒",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRckRaakdqQ0lvem9LVWRfdWRGYWhvc1A2VFcyWVVsaDhpWU9feVRPVl93LV8wZlpyR2NVUGYzblFGM3pxN0FyYUd0TVhpQQ?oc=5",
+    "time": "2026-12-17T07:36:00.000Z",
     "tags": [
      "國安基金"
     ],
@@ -212,15 +222,11 @@
   "basedOn": "2026-12-17",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-17T15:01:55.677Z",
+  "fetchedAt": "2026-12-17T21:47:07.421Z",
   "newsSince": "2026-12-17T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-16）早於台股最後收盤日 2026-12-17"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-16）早於台股最後收盤日 2026-12-17。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4477,9 +4483,9 @@
   {
    "time": "09:25",
    "ts": 1797470700,
-   "open": 215.5,
+   "open": 214.5,
    "high": 216,
-   "low": 215,
+   "low": 214.5,
    "close": 215.5,
    "volume": 1002880
   },
@@ -5047,9 +5053,9 @@
    "night": {
     "session": "2026-12-17",
     "contract": "臺指期017",
-    "close": 39378,
+    "close": 40075,
     "ref": 38537,
-    "changePct": 2.18
+    "changePct": 3.99
    }
   },
   "foreignFuturesOI": {
@@ -5217,49 +5223,49 @@
    {
     "date": "2026-12-17",
     "foreign": -96.2,
-    "usdtwd": 33.118
+    "usdtwd": 33.117
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-16",
-   "close": 9369.93,
-   "prevClose": 8840.19,
-   "changePct": 5.99,
+   "date": "2026-12-17",
+   "close": 10180.03,
+   "prevClose": 9369.93,
+   "changePct": 8.65,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-16",
-   "close": 23448.5,
-   "prevClose": 23106.43,
-   "changePct": 1.48,
+   "date": "2026-12-17",
+   "close": 24420.18,
+   "prevClose": 23448.5,
+   "changePct": 4.14,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-16",
-   "close": 6974.08,
-   "prevClose": 6893.46,
-   "changePct": 1.17,
+   "date": "2026-12-17",
+   "close": 7196.6,
+   "prevClose": 6974.08,
+   "changePct": 3.19,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-16",
-   "close": 47916.42,
-   "prevClose": 47713.51,
-   "changePct": 0.43,
+   "date": "2026-12-17",
+   "close": 48973.79,
+   "prevClose": 47916.42,
+   "changePct": 2.21,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-16",
-   "close": 23.77,
-   "prevClose": 25.4,
-   "changePct": -6.42,
+   "date": "2026-12-17",
+   "close": 20.38,
+   "prevClose": 23.77,
+   "changePct": -14.26,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5289,7 +5295,7 @@
     "from": 33.066,
     "to": 33.118,
     "fromTime": "2026-12-17 14:00",
-    "toTime": "2026-12-17 23:01",
+    "toTime": "2026-12-18 05:46",
     "changePct": 0.16
    }
   },
@@ -5355,7 +5361,7 @@
   "txf": {
    "signal": "偏多",
    "strength": "強",
-   "data": "臺指期017夜盤 39378（+2.18%，相對日盤收盤 38537）",
+   "data": "臺指期017夜盤 40075（+3.99%，相對日盤收盤 38537）",
    "source": "期交所即時行情，夜盤 2026-12-17"
   },
   "futures_oi": {
@@ -5365,9 +5371,9 @@
    "source": "期交所 OpenAPI，2026-12-16"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-17 晚間的美股收盤（最新為 2026-12-16，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "強",
+   "data": "費半 +8.65%、那指 +4.14%、標普 +3.19%（2026-12-17 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5386,7 +5392,7 @@
    "signal": "中性",
    "strength": null,
    "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 33.066 → 33.118）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-17 14:00～2026-12-17 23:01"
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-17 14:00～2026-12-18 05:46"
   }
  }
 }
