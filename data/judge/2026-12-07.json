@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-07",
+  "version": "v1",
+  "judgedAt": "2026-12-18T11:05:52.416Z",
+  "items": {
+    "2026-12-07-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「夜盤持平代表費半壓力尚未完整反映」推論存疑，但非明顯錯誤"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-07-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「夜盤持平代表費半壓力尚未完整反映」推論存疑，但非明顯錯誤"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-07-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「夜盤持平代表費半壓力尚未完整反映」推論存疑，但非明顯錯誤"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-07-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「夜盤持平代表費半壓力尚未完整反映」推論存疑，但非明顯錯誤"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-07-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "指標進入過熱區，短線有拉回壓力",
+          "reason": "RSI 48.6、K 57.4 在中性區，並非過熱，機制說明與數據不符"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-07-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「夜盤持平代表費半壓力尚未完整反映」推論存疑，但非明顯錯誤"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-12-07": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：鴻海營收則 point 稱利多被壓過，仍標偏多"
+        }
+      }
+    },
+    "recap-2026-12-07": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 12/08 05:47 重抓的版本，晚於撰寫時間，原判不通過（盤後數據當日匯率為 null，查無此數；投信 −67.8 億與資料 −67.2 ）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

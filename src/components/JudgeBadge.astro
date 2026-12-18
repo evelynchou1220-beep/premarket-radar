@@ -1,0 +1,45 @@
+---
+// AI Judge 結果：一排 ✓／✗，點開看不通過的原因。沒有檢查紀錄就不顯示。
+import { judgeItems, JUDGE_LABEL } from '../lib/site.mjs';
+
+interface Props { id: string }
+const it = judgeItems[Astro.props.id];
+const checks = it ? Object.entries(it.checks) as [string, { pass: boolean; quote: string; reason: string }][] : [];
+const fails = checks.filter(([, c]) => !c.pass);
+---
+{it && (
+  <details class:list={['judge', fails.length ? 'has-fail' : 'all-pass']}>
+    <summary>
+      <span class="jt">AI Judge</span>
+      <span class="jsum">{fails.length ? `✗ ${fails.length}/${checks.length} 未通過` : `✓ ${checks.length}/${checks.length} 通過`}</span>
+      {checks.map(([k, c]) => (
+        <span class:list={['jc', c.pass ? 'ok' : 'ng']} title={JUDGE_LABEL[k as keyof typeof JUDGE_LABEL]}>
+          {c.pass ? '✓' : '✗'} {JUDGE_LABEL[k as keyof typeof JUDGE_LABEL]}
+        </span>
+      ))}
+    </summary>
+    <div class="jbody small">
+      {fails.length
+        ? fails.map(([k, c]) => (
+            <p><b>{JUDGE_LABEL[k as keyof typeof JUDGE_LABEL]}</b>：「{c.quote}」<span class="muted">—{c.reason}</span></p>
+          ))
+        : <p class="muted">全部通過。</p>}
+      <p class="dim">另一個 AI 依固定是非題檢查這份文字（規則 {it.version}），只看當時的資料、不看實際漲跌；只記錄、不修改原文。</p>
+    </div>
+  </details>
+)}
+
+<style>
+  .judge { margin: 10px 0; }
+  .judge summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .judge summary::-webkit-details-marker { display: none; }
+  .jt { font-size: 12px; color: var(--muted); margin-right: 2px; }
+  .jc { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line-strong); white-space: nowrap; }
+  .jc.ok { color: var(--dim); }
+  .jc.ng { color: var(--accent); border-color: var(--accent); }
+  .jbody { margin-top: 8px; padding: 8px 12px; background: var(--panel-2); border-radius: var(--radius-sm); line-height: 1.7; }
+  .jbody p { margin: 4px 0; }
+  .jsum { display: none; font-size: 12px; }
+  .has-fail .jsum { color: var(--accent); }
+  @media (max-width: 640px) { .jc { display: none; } .jsum { display: inline; } }
+</style>

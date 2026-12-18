@@ -11,7 +11,9 @@ if (!isTradingDay(day)) { console.log(`📅 ${day} 休市，不需要盤後分�
 
 // 找 basedOn = day 的快照（16:10 排程抓的，目錄名稱是下一個交易日）
 const snaps = [];
-for (const dir of (await readdir('data/snapshots')).sort().reverse().slice(0, 3)) {
+// 由新到舊找，找齊六檔就停（回頭查舊日期時也找得到，例如 AI Judge 的檢查包）
+for (const dir of (await readdir('data/snapshots')).sort().reverse()) {
+  if (snaps.length >= watchlist.stocks.length) break;
   for (const { code } of watchlist.stocks) {
     const s = await readFile(`data/snapshots/${dir}/${code}.json`, 'utf8').then(JSON.parse, () => null);
     if (s?.meta.basedOn === day && !snaps.some((x) => x.meta.code === code)) snaps.push(s);

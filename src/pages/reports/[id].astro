@@ -1,5 +1,6 @@
 ---
 // 個股盤前預測報告頁。版面原則（CLAUDE.md §3.3）：上方只放「一眼就懂」的重點，細節全部收合在下方。
+import JudgeBadge from '../../components/JudgeBadge.astro';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PriceCharts from '../../components/PriceCharts.astro';
@@ -185,6 +186,7 @@ const confBar = (c: number) => `${c}%`; // 信心度＝歷史命中率（0～100
   </section>
 
   <p class="summary">{d.summary}</p>
+  {!isAuto && <JudgeBadge id={report.id} />}
   {fadeWarn && (
     <p class="alert-bar small fade">⚠ 前一日已大漲 {s.indicators.changePct}%，隔夜又大漲<span class="hide-sm">：三年回測同類情況 81% 開高，但開盤後平均回吐 0.8%，追高要小心（只提醒、不計分）</span></p>
   )}

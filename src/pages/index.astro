@@ -1,6 +1,7 @@
 ---
 // 盤後戰情（首頁）：只放數據與新聞，不放預測（預測在「戰況預測」頁，CLAUDE.md §3.3）。
 // 資料取最新一份快照：收盤後排程抓的盤後數據，隔天 05:45 再更新成含隔夜行情的版本。最上方是雲端 AI 的盤後分析（§7.6）。
+import JudgeBadge from '../components/JudgeBadge.astro';
 import Base from '../layouts/Base.astro';
 import MarketBoard from '../components/MarketBoard.astro';
 import NewsAlerts from '../components/NewsAlerts.astro';
@@ -44,6 +45,7 @@ const alertCount = (items: any[]) => items.filter((x) => x.tags.length).length;
         <section class="section panel recap">
           <div class="panel-title">AI 盤後分析</div>
           <p class="headline">{recap.headline}</p>
+          <JudgeBadge id={`recap-${recap.date}`} />
           <ul class="pts">{recap.points.map((p: string) => <li>{p}</li>)}</ul>
           <div class="small muted label">下個交易日注意</div>
           <ul class="pts watch">{recap.watch.map((p: string) => <li>{p}</li>)}</ul>

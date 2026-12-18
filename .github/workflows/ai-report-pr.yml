@@ -30,8 +30,8 @@ jobs:
           BRANCH: ${{ github.ref_name }}
         run: |
           case "$BRANCH" in
-            claude/ai-report-*) echo "day=${BRANCH#claude/ai-report-}" >> "$GITHUB_OUTPUT"; echo "allow=^(src/content/reports/|data/snapshots/|data/briefs/)" >> "$GITHUB_OUTPUT"; echo "deadline=08:59" >> "$GITHUB_OUTPUT" ;;
-            claude/recap-*) echo "day=${BRANCH#claude/recap-}" >> "$GITHUB_OUTPUT"; echo "allow=^data/recaps/" >> "$GITHUB_OUTPUT"; echo "deadline=23:59" >> "$GITHUB_OUTPUT" ;;
+            claude/ai-report-*) echo "day=${BRANCH#claude/ai-report-}" >> "$GITHUB_OUTPUT"; echo "allow=^(src/content/reports/|data/snapshots/|data/briefs/|data/judge/)" >> "$GITHUB_OUTPUT"; echo "deadline=08:59" >> "$GITHUB_OUTPUT" ;;
+            claude/recap-*) echo "day=${BRANCH#claude/recap-}" >> "$GITHUB_OUTPUT"; echo "allow=^(data/recaps/|data/judge/)" >> "$GITHUB_OUTPUT"; echo "deadline=23:59" >> "$GITHUB_OUTPUT" ;;
           esac
       - name: 接到最新的 main 之後
         run: |

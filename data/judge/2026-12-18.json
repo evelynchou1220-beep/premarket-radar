@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-18",
+  "version": "v1",
+  "judgedAt": "2026-12-18T11:05:52.420Z",
+  "items": {
+    "2026-12-18-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：綜合判斷把營收年增併入隔夜偏多理由，但主因仍為隔夜因子"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-18-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "外資投信同步買超，結論偏多",
+          "reason": "外資、投信、營收為參考因子，卻列為偏多主要理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-18-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "鴻海外資買超 4,636 張（占量 18.2%）",
+          "reason": "外資為參考因子不計分，卻作為摘要第一個偏多理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-18-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「占 0050 約六成權重」與聯準會利率區間無法由檢查包核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-18-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "K 線上影線 1.28% 顯示 3,700 元附近賣壓重",
+          "reason": "收盤3610、上影1.28%推得高點約3,656，算不出3,700；另12/16投信買超79張，summary「連賣」不符"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：summary 列外資買超（參考因子），但有並陳投信賣超"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-18-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：綜合判斷把營收、投信（參考因子）列在「隔夜因子偏多」之下"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "收盤接近最高點（下影 0%）",
+          "reason": "下影 0% 代表開盤即最低點；收盤離高點看上影 1.02%，因果寫錯"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-12-18": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": false,
+          "quote": "但費半收盤後仍大漲，市場視為既有消息",
+          "reason": "第3則 point 說已是既有消息，卻標偏空，方向推不出來"
+        }
+      }
+    },
+    "recap-2026-12-18": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": false,
+          "quote": "開 39,030.44、盤中高 39,409.04",
+          "reason": "開盤價與盤中高點屬行情數據，盤後數據與新聞標題都沒有"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

@@ -18,7 +18,9 @@
     "stocklist": "node scripts/stocklist.mjs",
     "govbanks": "node scripts/govbanks-import.mjs",
     "backtest": "node scripts/backtest/fetch.mjs && node scripts/backtest/backtest.mjs && node scripts/backtest/analyze.mjs && node scripts/backtest/variants.mjs && node scripts/backtest/calibrate.mjs && node scripts/backtest/walkforward.mjs",
-    "recap-data": "node scripts/recap-data.mjs"
+    "recap-data": "node scripts/recap-data.mjs",
+    "judge-input": "node scripts/judge-input.mjs",
+    "judge-save": "node scripts/judge-save.mjs"
   },
   "dependencies": {
     "astro": "^7.4.10",

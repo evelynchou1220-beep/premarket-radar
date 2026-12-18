@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-11",
+  "version": "v1",
+  "judgedAt": "2026-12-18T11:05:52.418Z",
+  "items": {
+    "2026-12-11-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（點陣圖、升息幅度）"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜訊號一面倒偏空",
+          "reason": "計分因子 3 空 2 多（日韓、國安基金偏多），卻寫成一面倒"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "外資賣超占成交量比重高",
+          "reason": "外資賣超只占成交量 1.1%，說比重高與數據矛盾"
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司端若出現正面事件（營收、訂單、法說）",
+          "reason": "三點與其他檔逐字相同，沒有針對這檔的價位或事件"
+        }
+      }
+    },
+    "2026-12-11-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（點陣圖、升息幅度）"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜訊號一面倒偏空",
+          "reason": "計分因子 3 空 2 多（日韓、國安基金偏多），卻寫成一面倒"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "外資買超占成交量比重高",
+          "reason": "外資買超只占成交量 1.4%，說比重高與數據矛盾"
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司端若出現正面事件（營收、訂單、法說）",
+          "reason": "三點與其他檔逐字相同，沒有針對這檔的價位或事件"
+        }
+      }
+    },
+    "2026-12-11-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（點陣圖、升息幅度）"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜訊號一面倒偏空",
+          "reason": "計分因子 3 空 2 多（日韓、國安基金偏多），卻寫成一面倒"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司端若出現正面事件（營收、訂單、法說）",
+          "reason": "三點與其他檔逐字相同，沒有針對這檔的價位或事件"
+        }
+      }
+    },
+    "2026-12-11-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "現貨開盤幾乎確定跟著大幅下殺",
+          "reason": "用「幾乎確定」斷言；且日韓偏多、計分2多4空，綜合判斷仍寫一面倒偏空"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-11-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜訊號一面倒偏空",
+          "reason": "計分因子2多3空、日韓偏多，方向分歧卻寫成一面倒"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-11-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "融資餘額實為 +4.37%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜訊號一面倒偏空",
+          "reason": "計分因子2多4空、日韓偏多，方向分歧卻寫成一面倒"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-12-11": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

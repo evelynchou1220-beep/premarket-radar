@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-16",
+  "version": "v1",
+  "judgedAt": "2026-12-18T11:05:52.419Z",
+  "items": {
+    "2026-12-16-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資減 5.86%，與「小於 3%」矛盾；summary 另提 ADR 但南亞無 ADR"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜美股已大跌（費半 -0.52%",
+          "reason": "費半僅跌 0.52%，寫成「大跌」誇大"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "開盤後外資是否續賣",
+          "reason": "外資前一日買超 10,350 張，寫「續賣」方向相反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點多為套版，但含當日數字與 200 元價位"
+        }
+      }
+    },
+    "2026-12-16-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜美股已大跌（費半 -0.52%",
+          "reason": "費半僅跌 0.52%，寫成「大跌」誇大"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "開盤後外資是否續賣",
+          "reason": "外資前一日買超 1,329 張，寫「續賣」方向相反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點多為套版，提到台達電沒有的 ADR"
+        }
+      }
+    },
+    "2026-12-16-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜美股已大跌（費半 -0.52%",
+          "reason": "費半僅跌 0.52%，寫成「大跌」誇大"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點多為套版，但含 46.74 億元綠能案等具體事件"
+        }
+      }
+    },
+    "2026-12-16-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜美股已大跌（費半 -0.52%",
+          "reason": "費半僅跌 0.52%，寫成「大跌」誇大"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-16-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "聯發科前一日連 2 跌收 3,450 元",
+          "reason": "快照 12/15 收盤 3,355 元，3,450 是 12/14 收盤價"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜美股已大跌（費半 -0.52%",
+          "reason": "費半僅跌 0.52%，寫成「大跌」誇大"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點多為套版，提到聯發科沒有的 ADR"
+        }
+      }
+    },
+    "2026-12-16-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "隔夜美股已大跌（費半 -0.52%",
+          "reason": "費半僅跌 0.52%，寫成「大跌」誇大"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點偏模板化，但有國安基金與數字"
+        }
+      }
+    },
+    "brief-2026-12-16": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：第5則偏多依據為營收與在美投資，point 又稱開盤受拖累，勉強可推"
+        }
+      }
+    },
+    "recap-2026-12-16": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 12/17 05:47 重抓的版本，晚於撰寫時間，原判不通過（盤後數據投信 11.8 億、合計 46.1 億（非 43.6）；匯率 33.10）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

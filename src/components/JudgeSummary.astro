@@ -1,0 +1,88 @@
+---
+// 戰績頁：AI Judge 總覽。被抓到問題的 AI 報告，命中率是否比全部通過的低？
+// 判斷只看當時的資料（不看結果），結果在這裡才和 results.json 對照。
+import { judgeItems, JUDGE_LABEL } from '../lib/site.mjs';
+
+interface Props { reports: any[] }
+const items = Object.entries(judgeItems);
+const total = items.length;
+const failed = items.filter(([, it]) => Object.values(it.checks).some((c: any) => !c.pass)).length;
+const codes = Object.keys(JUDGE_LABEL);
+const rows = codes.map((k) => {
+  const xs = items.filter(([, it]) => it.checks[k]);
+  return { k, label: JUDGE_LABEL[k as keyof typeof JUDGE_LABEL], n: xs.length, fail: xs.filter(([, it]) => !it.checks[k].pass).length };
+}).filter((r) => r.n);
+
+// 有結果的 AI 報告：被抓到 vs 全部通過
+const done = Astro.props.reports.filter((r) => r.data.mode === 'ai' && r.result && !r.void && judgeItems[r.id]);
+const grp = (flag: boolean) => {
+  const xs = done.filter((r) => Object.values(judgeItems[r.id].checks).some((c: any) => !c.pass) === flag);
+  const hits = xs.filter((r) => r.result.hit).length;
+  return { n: xs.length, hits, rate: xs.length ? Math.round((hits / xs.length) * 1000) / 10 : null };
+};
+const flagged = grp(true), clean = grp(false);
+---
+{total > 0 && (
+  <section class="panel section jsp">
+    <div class="head">
+      <span class="panel-title">AI Judge：AI 寫的文字有沒有問題？</span>
+      <button type="button" class="info-dot" aria-label="說明" aria-expanded="false">ⓘ</button>
+    </div>
+    <p class="note small muted" hidden>另一個 AI 依固定是非題檢查 AI 完整版報告、盤後分析、今早新聞重點。評審只看當時的資料、不看實際漲跌；只記錄、不修改原文。規則見 repo 的 .claude/skills/judge/SKILL.md。</p>
+
+    <div class="sum">
+      <div><span class="small muted">檢查</span><span class="num big">{total}</span><span class="small dim">份</span></div>
+      <div><span class="small muted">至少一題不通過</span><span class="num big">{failed}</span><span class="small dim">份（{Math.round((failed / total) * 100)}%）</span></div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <div class="small muted sub">各題不通過</div>
+        {rows.map((r) => (
+          <div class="row">
+            <span>{r.label}<span class="dim small"> {r.k}</span></span>
+            <span class="bar"><i style={`width:${(r.fail / r.n) * 100}%`}></i></span>
+            <span class="num small">{r.fail}/{r.n}</span>
+          </div>
+        ))}
+      </div>
+      {flagged.n > 0 && clean.n > 0 && (
+        <div>
+          <div class="small muted sub">報告的收盤命中率</div>
+          <div class="row2"><span>被抓到問題</span><span class="num v">{flagged.rate}%</span><span class="dim small num">{flagged.hits}/{flagged.n}</span></div>
+          <div class="row2"><span>全部通過</span><span class="num v">{clean.rate}%</span><span class="dim small num">{clean.hits}/{clean.n}</span></div>
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+<script>
+  document.querySelectorAll('.jsp .info-dot').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const note = btn.closest('.panel')?.querySelector('.note') as HTMLElement | null;
+      if (!note) return;
+      note.hidden = !note.hidden;
+      btn.setAttribute('aria-expanded', String(!note.hidden));
+    });
+  });
+</script>
+
+<style>
+  .head { display: flex; justify-content: space-between; align-items: center; }
+  .info-dot { cursor: pointer; background: none; padding: 0; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 50%; width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
+  .note { margin: 8px 0 0; padding: 8px 10px; background: var(--panel-2); border-radius: var(--radius-sm); line-height: 1.6; }
+  .sum { display: flex; gap: 32px; margin: 12px 0 16px; }
+  .sum > div { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .big { font-size: 24px; font-weight: 700; color: var(--accent); }
+  .cols { display: grid; grid-template-columns: 3fr 2fr; gap: 32px; }
+  .sub { margin-bottom: 6px; }
+  .row { display: grid; grid-template-columns: 130px 1fr 52px; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14px; }
+  .row .num { text-align: right; color: var(--muted); }
+  .bar { height: 8px; background: var(--panel-2); border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .row2 { display: grid; grid-template-columns: 1fr auto 56px; align-items: baseline; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .row2 .v { font-size: 20px; font-weight: 700; }
+  .row2 .dim { text-align: right; }
+  @media (max-width: 760px) { .cols { grid-template-columns: 1fr; gap: 16px; } .row { grid-template-columns: 110px 1fr 48px; } }
+</style>

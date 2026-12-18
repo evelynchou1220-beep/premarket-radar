@@ -3,6 +3,7 @@
 // 1. 每日追蹤：0050 前六大，開盤日 05:45 排程產生程式版，07:20 雲端晨報升級成 AI 完整版
 // 最上方是晨報的「今早新聞重點」
 // 2. AI 個股分析：使用者在對話中交辦的其他股票；收盤對完答案後只留在戰績，不再出現在這裡
+import JudgeBadge from '../components/JudgeBadge.astro';
 import Base from '../layouts/Base.astro';
 import { getReports, briefs, watchlist, url, md, weekday, factorDefs, verdictTone, signalTone, signalIcon, MODE_LABEL, isScored } from '../lib/site.mjs';
 
@@ -39,6 +40,7 @@ const mark = (hit?: boolean) => (hit == null ? '' : hit ? '✔' : '✘');
   {brief && (
     <section class="section panel brief">
       <div class="panel-title">今早新聞重點</div>
+      <JudgeBadge id={`brief-${brief.date}`} />
       <ul class="items">
         {brief.items.map((n: any) => (
           <li>

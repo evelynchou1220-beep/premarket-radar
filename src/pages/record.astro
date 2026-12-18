@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import VerdictBadge from '../components/VerdictBadge.astro';
 import AiScoreboard from '../components/AiScoreboard.astro';
+import JudgeSummary from '../components/JudgeSummary.astro';
 import { getReports, stats, rateText, url, md, weekday, pct, tone, verdictTone, MODE_LABEL } from '../lib/site.mjs';
 
 const all = await getReports();
@@ -52,6 +53,8 @@ const days = [...new Set(all.map((r) => r.data.target))].map((date) => {
   </section>
 
   <AiScoreboard reports={reports} />
+
+  <JudgeSummary reports={reports} />
 
   <section class="panel section">
     <div class="panel-title">全部紀錄</div>

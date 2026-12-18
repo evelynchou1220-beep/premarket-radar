@@ -67,7 +67,8 @@ HW9/
 │   ├── stocklist.json       ← 股票代號對照表（npm run stocklist，官方清單）
 │   ├── results.json         ← npm run verify 產生的驗證結果（不要手動修改）
 │   ├── recaps/<date>.json   ← AI 盤後分析（雲端 AI 每個開盤日收盤後撰寫，§7.6）
-│   └── briefs/<date>.json   ← 今早新聞重點（07:20 雲端晨報撰寫，§7.5）
+│   ├── briefs/<date>.json   ← 今早新聞重點（07:20 雲端晨報撰寫，§7.5）
+│   └── judge/<date>.json    ← AI Judge 檢查結果（npm run judge-save，§7.5、§7.6；規則在 .claude/skills/judge/SKILL.md）
 ├── scripts/
 │   ├── fetch.mjs            ← 手動抓資料：印出因子建議（hints）與警告
 │   ├── daily.mjs            ← 排程入口：predict（產生程式版報告）／verify（對答案）
@@ -132,7 +133,7 @@ HW9/
 | 個股列表（頁尾連結） | `src/pages/stocks/index.astro` | 分析過的股票會自動出現 |
 | 個股頁 | `src/pages/stocks/[code].astro` | 日 K 走勢圖＋該股所有歷史預測 |
 | 報告頁 | `src/pages/reports/[id].astro` | 單份報告：開盤／收盤預測、關鍵價位、走勢圖（見 3.3） |
-| 戰績 | `src/pages/record.astro` | 盤前開盤、盤前收盤命中率（只算資料完整的預測，§7.2；判定方式、資料不完整與作廢筆數收在「ⓘ 怎麼算」）＋戰績儀表板（`AiScoreboard.astro`：AI 完整版 vs 同批程式版 vs 永遠猜最常見結果、信心度校正前後對照、AI 推翻程式的每一筆）＋全部紀錄（依預測日收合，最新一天預設展開；手機一檔一行） |
+| 戰績 | `src/pages/record.astro` | 盤前開盤、盤前收盤命中率（只算資料完整的預測，§7.2；判定方式、資料不完整與作廢筆數收在「ⓘ 怎麼算」）＋戰績儀表板（`AiScoreboard.astro`：AI 完整版 vs 同批程式版 vs 永遠猜最常見結果、信心度校正前後對照、AI 推翻程式的每一筆）＋全部紀錄（依預測日收合，最新一天預設展開；手機一檔一行）＋AI Judge 摘要（`JudgeSummary.astro`） |
 | 判斷規則（不在導覽列，頁尾連結） | `src/pages/factors.astro` | 由 `factors.json` 自動產生；另有信心度校準表與滾動前進驗證（`WalkForward.astro`，每季命中率範圍條） |
 | 資料登錄（不在導覽列，頁尾連結） | `src/pages/input.astro` | 使用者貼上八大官股表格文字，解析後存到 GitHub（§7.4） |
 
@@ -162,6 +163,8 @@ HW9/
 **八大官股頁**：當日合計（億元）、近 10 日走勢、各行庫金額、個股買超與賣超前 10 名（追蹤股票標 ★）。上鎖規則：瀏覽器依現在時間判斷「最近一個已收盤（13:30 後）的交易日」，那天沒有資料就顯示 🔒 與「去上傳」按鈕（連到資料登錄頁），隱藏舊資料。
 
 **戰況預測頁**：標題為預測日。最上方是**今早新聞重點**（`data/briefs/<預測日>.json`，有才顯示，每則標 ▲▼■ 影響方向）。每檔一列：開盤預測｜收盤預測｜最關鍵的理由｜結果；有個股 ⚠ 新聞時在股票名稱旁標示。「AI 個股分析」區只顯示**還沒對答案**的交辦報告（追蹤清單以外的股票）。
+
+**AI Judge 標章**（`JudgeBadge.astro`）：AI 完整版報告的一句話摘要下方、首頁 AI 盤後分析標題下方、戰況預測頁今早新聞重點標題下方，顯示每一題 ✓／✗，點開看不通過的原文與原因；手機只顯示「✗ n/m 未通過」。
 
 **報告頁**（區塊順序固定，不可調換）：
 1. 標題：代號名稱、預測日、版本標籤、最後收盤價
@@ -476,12 +479,13 @@ daily.yml 執行的工作：
    - 3～5 則，挑**最後收盤 13:30 之後**、對台股影響最大的消息；`title` 是事實（不超過 40 字，可改寫成短句），`point` 是對台股或追蹤股票的影響（不超過 60 字）
    - `impact` 只能是偏多、偏空、中性；網址必須真實、遵守新聞可信度規則（check 會擋論壇、喊盤、空泛用語）
 7. `npm run check` 必須全部通過。某一檔一直通不過 → 把那一檔還原成程式版（`git checkout -- <檔案>`），其他照常。
+7-1. **AI Judge**（`.claude/skills/judge/SKILL.md`）：還沒到 08:40 才做，否則跳過。`npm run judge-input -- <今天>` → **另開一個 subagent** 依 SKILL.md 檢查所有檢查包、輸出到 `.cache/judge/out-<今天>.json` → `npm run judge-save -- .cache/judge/out-<今天>.json`。Judge **只記錄、不擋發布**：不通過也不要修改報告。
 8. `npm run build` 成功後 commit（`report: <今天> AI 完整版（雲端排程）`），**推到分支、不要推 main**：`git push origin HEAD:claude/ai-report-<今天>`。
    - `.github/workflows/ai-report-pr.yml` 會把分支接到最新的 main 之後，檢查「只改了報告、快照與 `data/briefs/`」、`npm run check` 通過，且**現在是當天台北時間 09:00 以前**，就自動合併進 main 並部署，不需要使用者操作。
    - 任一項沒通過就不發布、刪除分支，網站維持程式版。開盤後才發布等於看了行情才公開，戰績就不誠實，所以 09:00 是硬性截止。
 9. 最後依 §6 回報格式列出每檔結論，以及失敗或略過的股票與原因。
 
-**限制**：只修改 `src/content/reports/`、`data/briefs/`（必要時加上 `data/snapshots/`）；不改程式、規則、設定檔；不碰 `data/govbanks/` 與 `data/results.json`。
+**限制**：只修改 `src/content/reports/`、`data/briefs/`、`data/judge/`（必要時加上 `data/snapshots/`）；不改程式、規則、設定檔；不碰 `data/govbanks/` 與 `data/results.json`。
 
 ### 7.6 工作流程 E：雲端 AI 盤後分析（Claude Code 雲端排程）
 
@@ -501,9 +505,10 @@ daily.yml 執行的工作：
    - `headline` 不超過 40 字；`points` 3～5 點、每點不超過 80 字，**每點都要有數字**（漲跌、買賣超、價位）；涵蓋大盤、法人、六檔中變動最大的、正2／反1 與期貨部位的異常
    - `watch` 1～3 點：下個交易日要觀察的**事件或價位**（例如「今晚美國 CPI」「台積電能否守住季線 2,416」），**不寫漲跌預測**
    - `news` 至少 2 則真實網址；遵守新聞可信度規則；數字只能來自 `recap-data` 或新聞，不可捏造
-4. `npm run check` 通過後 commit（`data: <今天> 盤後分析（雲端排程）`），推到分支：`git push origin HEAD:claude/recap-<今天>`。`ai-report-pr.yml` 檢查「只改了 `data/recaps/`」、check 通過、仍是當天，就自動發布。
+4. **AI Judge**：`npm run judge-input -- <今天>` → 另開一個 subagent 依 `.claude/skills/judge/SKILL.md` 檢查 `recap-<今天>` 的檢查包、輸出到 `.cache/judge/out-<今天>.json` → `npm run judge-save -- .cache/judge/out-<今天>.json`。只記錄、不擋發布。
+5. `npm run check` 通過後 commit（`data: <今天> 盤後分析（雲端排程）`），推到分支：`git push origin HEAD:claude/recap-<今天>`。`ai-report-pr.yml` 檢查「只改了 `data/recaps/`、`data/judge/`」、check 通過、仍是當天，就自動發布。
 
-**限制**：只新增 `data/recaps/<今天>.json`；不改其他任何檔案。
+**限制**：只新增 `data/recaps/<今天>.json` 與更新 `data/judge/<今天>.json`；不改其他任何檔案。
 
 ---
 
@@ -566,6 +571,7 @@ daily.yml 執行的工作：
 8. 禁止手動編輯程式版報告（`mode: auto`）的內容。要加入判斷，就依 §4 升級成 AI 完整版。
 9. 禁止為了讓 AI 完整版看起來比程式版準，而挑選只升級某些股票、或在開盤後才升級。
 10. 禁止在開盤（09:00）後發布雲端晨報；也禁止把沒發布的晨報改成其他形式補發布。
+11. 禁止因為 AI Judge 判不通過就回頭修改已發布的報告或盤後分析；Judge 只記錄。也禁止把 `data/results.json`（實際漲跌）放進 Judge 的檢查包。
 
 ---
 
@@ -630,3 +636,4 @@ daily.yml 執行的工作：
 | 2026-11-19 | 匯率因子（`fx`）改看「台股收盤後（14:00）到產生預測時」的新台幣變動（Yahoo 每小時報價，每次排程多 1 次 Yahoo 請求），門檻改為 0.2% 弱、0.5% 中；之後產生的快照生效，不追溯 | 使用者提出「當下台幣貶，開盤容易開低」；原本的整天日 K 變動有一部分已反映在台股收盤價。回測見 §8.7：前後兩段都略為變好 |
 | 2026-12-18 | 戰績頁精簡並新增戰績儀表板；網站顯示的信心度改為校準後的歷史命中率（`calibrated()`、`src/data/calibration.json`，由 `scripts/backtest/calibrate.mjs` 依三年回測計算）。frontmatter 的 `confidence` 改稱「因子一致度」，公式與結論不變。當時戰績：資料完整 138 筆，開盤 69.6%、收盤 52.9%；AI 完整版 53.6% vs 同批程式版 52.9% | 網站 26 天的資料顯示原始信心度平均高估約 20 個百分點，信心 80 以上只中 50%。三年回測滾動檢查（2025 年以前建表、2026 年測試）：收盤高估 24 → −2.8、開盤 11.8 → −3.3 個百分點 |
 | 2026-12-18 | 新增滾動前進驗證（`npm run backtest` 最後執行），結果顯示在「判斷規則」頁 | 檢驗 v2 是否因為看過全部三年資料才選定而高估：滾動前進收盤 47.9%、開盤 58.6%，與固定 v2 相同 |
+| 2026-12-18 | 新增 AI Judge（`.claude/skills/judge/SKILL.md`、`npm run judge-input`／`judge-save`）：另一個 AI 依固定是非題檢查 AI 寫的報告（J1～J5）、盤後分析（R1～R3）、晨報（B1、B2），只看當時資料、不看實際漲跌，只記錄、不擋發布；報告頁、首頁盤後分析、戰況預測頁晨報顯示檢查結果，戰績頁顯示各題不通過次數。回補 12 月 109 份；盤後數據是寫完後才重抓的日子，R1 改記「不確定」。`recap-data.mjs` 改為可查任何舊日期 | 讓「AI 寫的理由有沒有亂講」也能被數字檢驗。回補發現：12/02 報告股名變成 undefined、融資理由寫「小於 3%」但實際超過 3%、費半 −0.52% 寫成「大跌」、把參考因子當成主要理由 |
