@@ -1,0 +1,281 @@
+{
+  "method": "每季只用之前的資料選計分因子（方向正確率 > 50%）、門檻與校準表，再預測該季",
+  "quarters": [
+    {
+      "q": "2024Q2",
+      "n": 366,
+      "close": {
+        "wf": 49.2,
+        "v2": 45.9,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      },
+      "open": {
+        "wf": 57.7,
+        "v2": 59.3,
+        "keys": [
+          "volume",
+          "margin",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2024Q3",
+      "n": 378,
+      "close": {
+        "wf": 47.1,
+        "v2": 48.4,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      },
+      "open": {
+        "wf": 63.2,
+        "v2": 60.1,
+        "keys": [
+          "margin",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      }
+    },
+    {
+      "q": "2024Q4",
+      "n": 372,
+      "close": {
+        "wf": 46,
+        "v2": 46.8,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      },
+      "open": {
+        "wf": 55.6,
+        "v2": 56.5,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2025Q1",
+      "n": 330,
+      "close": {
+        "wf": 51.8,
+        "v2": 51.2,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      },
+      "open": {
+        "wf": 54.5,
+        "v2": 57,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2025Q2",
+      "n": 366,
+      "close": {
+        "wf": 45.9,
+        "v2": 42.9,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.08
+      },
+      "open": {
+        "wf": 50,
+        "v2": 50,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.08
+      }
+    },
+    {
+      "q": "2025Q3",
+      "n": 389,
+      "close": {
+        "wf": 39.3,
+        "v2": 41.6,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.08
+      },
+      "open": {
+        "wf": 50.4,
+        "v2": 49.1,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2025Q4",
+      "n": 372,
+      "close": {
+        "wf": 44.9,
+        "v2": 44.9,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.08
+      },
+      "open": {
+        "wf": 61.8,
+        "v2": 59.1,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2026Q1",
+      "n": 330,
+      "close": {
+        "wf": 53.9,
+        "v2": 55.8,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      },
+      "open": {
+        "wf": 65.5,
+        "v2": 67.9,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2026Q2",
+      "n": 366,
+      "close": {
+        "wf": 53.6,
+        "v2": 53,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.08
+      },
+      "open": {
+        "wf": 68,
+        "v2": 67.5,
+        "keys": [
+          "txf",
+          "us_market"
+        ],
+        "th": 0.2
+      }
+    },
+    {
+      "q": "2026Q3",
+      "n": 378,
+      "close": {
+        "wf": 46.3,
+        "v2": 46.3,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.12
+      },
+      "open": {
+        "wf": 59,
+        "v2": 59,
+        "keys": [
+          "volume",
+          "txf",
+          "us_market",
+          "revenue"
+        ],
+        "th": 0.12
+      }
+    },
+    {
+      "q": "2026Q4",
+      "n": 168,
+      "close": {
+        "wf": 54.8,
+        "v2": 56,
+        "keys": [
+          "dealer",
+          "txf",
+          "us_market"
+        ],
+        "th": 0.08
+      },
+      "open": {
+        "wf": 61.3,
+        "v2": 62.5,
+        "keys": [
+          "volume",
+          "txf",
+          "us_market",
+          "asia",
+          "revenue"
+        ],
+        "th": 0.12
+      }
+    }
+  ],
+  "close": {
+    "wf": 47.9,
+    "v2": 47.9,
+    "n": 3815,
+    "overRaw": 27.2,
+    "overCal": 0.6
+  },
+  "open": {
+    "wf": 58.6,
+    "v2": 58.6,
+    "n": 3815,
+    "overRaw": 17.2,
+    "overCal": -0.4
+  },
+  "period": "2024Q2～2026Q4",
+  "generatedAt": "2026-12-18"
+}

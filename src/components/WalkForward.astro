@@ -1,0 +1,84 @@
+---
+// 滾動前進驗證結果（src/data/walkforward.json，由 scripts/backtest/walkforward.mjs 產生）
+// 每季一根長條：只用那一季以前的資料選公式，再預測那一季的命中率。
+import wf from '../data/walkforward.json';
+
+const kinds = [
+  { k: 'close', label: '收盤' },
+  { k: 'open', label: '開盤' },
+] as const;
+const qLabel = (q: string) => `${q.slice(2, 4)}${q.slice(4)}`; // 2024Q2 → 24Q2
+---
+<section class="panel section wfp">
+  <div class="head">
+    <span class="panel-title">回測可信嗎？滾動前進驗證</span>
+    <button type="button" class="info-dot" aria-label="說明" aria-expanded="false">ⓘ</button>
+  </div>
+  <p class="note small muted" hidden>{wf.method}。如果現行公式是「看了答案才挑的」，滾動前進的命中率會明顯比較低。{wf.period}，共 {wf.close.n} 筆。</p>
+
+  <div class="sum">
+    {kinds.map(({ k, label }) => (
+      <div class="sum-item">
+        <span class="small muted">{label}</span>
+        <span class="num big">{wf[k].wf}%</span>
+        <span class="small dim">現行公式 {wf[k].v2}%</span>
+      </div>
+    ))}
+    <div class="sum-item">
+      <span class="small muted">信心度高估</span>
+      <span class="num big"><s class="dim">{wf.close.overRaw}</s> → {wf.close.overCal}</span>
+      <span class="small dim">個百分點（收盤，校正前 → 後）</span>
+    </div>
+  </div>
+
+  {kinds.map(({ k, label }) => (
+    <div class="chart">
+      <div class="small muted">{label}・每季</div>
+      <div class="bars" style={`--avg:${wf[k].wf}`}>
+        <span class="avg" title={`平均 ${wf[k].wf}%`}></span>
+        {wf.quarters.map((q: any) => (
+          <div class="col" title={`${q.q}：滾動前進 ${q[k].wf}%、現行公式 ${q[k].v2}%（${q.n} 筆）`}>
+            <span class="v num">{Math.round(q[k].wf)}</span>
+            <span class="b" style={`height:${q[k].wf}%`}></span>
+            <span class="q dim">{qLabel(q.q)}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  ))}
+</section>
+
+<script>
+  document.querySelectorAll('.wfp .info-dot').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const note = btn.closest('.panel')?.querySelector('.note') as HTMLElement | null;
+      if (!note) return;
+      note.hidden = !note.hidden;
+      btn.setAttribute('aria-expanded', String(!note.hidden));
+    });
+  });
+</script>
+
+<style>
+  .head { display: flex; justify-content: space-between; align-items: center; }
+  .info-dot { cursor: pointer; background: none; padding: 0; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 50%; width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
+  .note { margin: 8px 0 0; padding: 8px 10px; background: var(--panel-2); border-radius: var(--radius-sm); line-height: 1.6; }
+  .sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); margin: 12px 0 16px; }
+  .sum-item { display: flex; flex-direction: column; gap: 2px; }
+  .big { font-size: 24px; font-weight: 700; color: var(--accent); }
+  .big s { font-size: 18px; font-weight: 400; }
+  .chart { margin-top: 12px; }
+  .bars { position: relative; box-sizing: content-box; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; height: 140px; margin-top: 6px; padding-bottom: 18px; }
+  .avg { position: absolute; left: 0; right: 0; bottom: calc(18px + 140px * var(--avg) / 100); border-top: 1px dashed var(--muted); z-index: 1; pointer-events: none; }
+  .col { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+  .b { width: 100%; max-width: 34px; background: var(--info); border-radius: 3px 3px 0 0; }
+  .v { font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+  .q { position: absolute; bottom: -18px; font-size: 10px; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .sum { grid-template-columns: 1fr 1fr; }
+    .sum-item:last-child { grid-column: 1 / -1; }
+    .bars { gap: 3px; }
+    .v { font-size: 10px; }
+    .q { font-size: 9px; transform: rotate(-35deg); transform-origin: top center; }
+  }
+</style>

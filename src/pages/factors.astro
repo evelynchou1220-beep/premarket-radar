@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import { categories, factorDefs, scoringConfig as S } from '../lib/site.mjs';
 import factorConfig from '../data/factors.json';
 import calibration from '../data/calibration.json';
+import WalkForward from '../components/WalkForward.astro';
 const wf = calibration.walkForward;
 const fb = factorConfig.scoring.flatBand;
 const NP = factorConfig.newsPolicy;
@@ -37,6 +38,8 @@ const all = Object.values(factorDefs) as any[];
     </table>
     <p class="dim small" style="margin:8px 0 0">{calibration.source}。滾動檢查（{wf.train}建表、{wf.test}測試）：收盤平均高估 {wf.close.overRaw} → {wf.close.overCal} 個百分點，開盤 {wf.open.overRaw} → {wf.open.overCal}。只改顯示的數字，不改結論。</p>
   </section>
+
+  <WalkForward />
 
   <section class="panel section">
     <div class="panel-title">新聞採用規則（AI 完整版）</div>
