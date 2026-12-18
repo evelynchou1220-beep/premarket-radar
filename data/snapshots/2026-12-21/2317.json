@@ -1,13 +1,53 @@
 {
  "news": {
-  "fetchedAt": "2026-12-18T09:33:27.471Z",
+  "fetchedAt": "2026-12-18T14:55:06.210Z",
   "since": "2026-12-18T13:30+08:00",
   "stock": [
+   {
+    "title": "近百顆英偉達晶片不翼而飛？鴻海爆晶片失竊案 近百顆英偉達晶片疑流向中國",
+    "source": "DW.com",
+    "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPNE1MeG5WZ1pVZ1pSUkNEdUI3cTZnTUUxTmc4d1doNEp3blcwTkZWZFRfaHg3eTlTTExEWmhYUmNCOGZYRk9uQmVENEJ2S0hseXJoem5PcUVJQlp4Slg2WEstTmV3QUw3ZU1uMXR3Tm5GQVlPWFBOcUlmMnRSeTJTNzV4ZEE1aDEtX3BRU1ZyN2ZaaE1ic3JjYmx4ME0wWkphWFFic2YydUFldm0tT1hOemtab19MV2hSQWtVNEVIWmJFU09EOFpRdWVrLW51VlF3aTcyM2xXSUF4dnZicWU0VV9lSkdDcXNLaVpEZTdmVmQ1ck9PcHZVN29RZnhNdGYtTUpNdmZXRXZuNHRKOGRFVUJFSE1ncUpPVTFzam01Ykg4UjRxWGdBTFlQb0RNZ3paSHJpVHR0ZWxoZmp2WnBlejBhRzZ1WlpMUVFGTGdLQVlQWXdPUXJRaDd4aHRaR0YtWWUzNHVhT2xLcXQ4aHBDUdIB8AJBVV95cUxQX1NlRVQ0STczVlJTWkItY0tJVzdsVXZocmJjSHlKbVpDV0JxVGtIS0ZTT1dwSi1qY3lGWS1Kb2NMWndTTXdhRkpSUEV5dWJwcm90bjBUVFVkVzl2ZzNCVEZZU3ZqQklXYkdwNVhtM014cFR1dTNYb09Sa2NnWEJxZXFnM3ZUVnNJZHlxcE5DU19mWklMSUoxMEppRndKSVhxOElNblNFeVBOYy1uUmxlQ1NWb1hDVUJCaERIekNCdU4tWTJ5TkNQQ08zbXVOWll6ZWkxTW03eU1DdFNhYl9vbDRpc2U0OFdkamtrTEFoV3YwaFI0dDBBM1ZqRHJMZ2VRVnJyRmRoTk1oNXc3Wm8weWFLVXhfb0RlWnlzNjZYYnpicmxUY2tickY1Z3ozT19SZzNibDl3eVZmUllLVlhsRTZpUlBJUFpXbXRMTXJOTms0SmZBZXl2NmRndHFYUE81SU5xQm9NRmJPRy1lMEQ2Mg?oc=5",
+    "time": "2026-12-18T14:04:40.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海攜手樂天醫藥 鎖定AI癌症精準醫療市場",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxVU5HNVdOeUhINmpqZ0pDS1NJc3IxQWJpZnM5ZHhGY3RGclFrSjNiSEZsZXNpcDRrYklIUFlPWXpIal9Sd3ZIQWRaSkdfYXQyZUdoZnF1OWxpN3ZNV3BF?oc=5",
+    "time": "2026-12-18T10:47:50.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "2317 鴻海 - 輝達若直接委製出租機櫃大摩估鴻海、緯創有望接單- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFQVZqbGxyU01Ta1VyWU93WmNaVkZwZDNyb2NHcHpaWHIxd0VNRWtLUXdFNjNwV2UyN1dwU3pYLWowMm5FelptTGZKenJMNEdkcmhpSFVpUTQ?oc=5",
+    "time": "2026-12-18T10:13:43.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海科技集團與樂天醫藥共同開發用於頭頸癌光免疫療法的AI驅動3D治療規劃軟體 以數位分身技術支援光免疫療法治療規劃 目標取得醫療器材軟體核准",
+    "source": "Rakuten Medical",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCU0dFSktLVm9QaFEtQTEwek1FYldFSXdnbEpnU05IaHA1SVJyeDJvQWpzVnEyMlZ0LUdsNm42V2pYbzVENGpkYWszUmJlVkQ5a01jNkQ4N2RxcFVuMElwNktLWVlpZUYxMmk4S1dncGg?oc=5",
+    "time": "2026-12-18T09:44:24.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "鴻海攜樂天醫藥 開發頭頸癌光免疫療法治療規劃軟體",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOT0lmcnM5NGpxd2RGdzQzSnU1Z3NHdnBPNkxHU0FZcUpiZ1pFWGZrMHRMX1laQl9MbTNHQ2FseVVvM0lIcUZLMVBESTJwSHR5ckNMdlJKY0o3VEpUWmhMTi04dzNjbTFsNS1jdnF2VXZLa2luOEhPT1pqSzl4dmRDNXJTY0FmdUw3ZE53V25QbmoyalFIeE5hZEJ5QlRtS05OVjlncmplYUNIZjFSMUxCWlNVUWhrRU9TRnd2aURweFdTamZQcmJkX1RRVF9xMGpnelBJcU91S1FaZmpPeUNpYjZSdm5SMi02VjIyUDZMdEtSTWVEU3N6Skd2OVRhNFh1eEkwVVRheXl1ZEloZ1l1ZlYwRGxDTDFsVmhkYlVkLXd4dkVQU2FGbTZWbjk5bmtBV0hjZ2lmM01udTczU2lDZG5EdjdJWlpoNjhtSF91OFJyZUNzNjVlLTZRMnQ5MnRhS19HOF9PQzJmdGtUMmVUbg?oc=5",
     "time": "2026-12-18T09:11:15.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海攜手樂天醫療開發3D治療規劃軟體 攻頭頸癌光免疫療法",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNeTktejJoNDQ0b0Z1X21jR3FTeWZTLVdQT3BiNU5vZzBLbHJfbm9RRTNhNHprdWJXRHpUVnd1N0N6TEl6ZDNRM2MzMGl4NlhIekRBekFlM0x4OFdrREpuMW9kX1dMNWpTYkpnbFVUY1pZZDgwWW1WOWpWZ0h0TUlNc2dHRFBfdXFvd20ydGYwR2I0cDhRc2VaY2s2SzlmY1VuWWlqMmMtc1NIVUdJOXhNSjNHZzEzaHUyLWFNbkhiRF9JNlF5a0hwVWYwSnkxN0FjVWxWU2draWdhZFZlTC11YXJodVNZcUJQRndUYjZQSEp3UjNQeVlDRnZ5akRuZ3J3SlZwRlhrb2R0Mk1NYTdWa3dYMEJDQlRfTUhjcEFYRHJyQ2NTV1JVaGx1eVp1YmdiLUZzcXpBdXBqYzdwTWFNRU1qNTNBUmc3TzhZOUVKSDBORGpWdV9aR05ISFhEa2VYcTZDRllIVTltdG5Xbzd3UjJjLTNtcUszWVpqYUhQeE1nRy16d1cxOTFaZw?oc=5",
+    "time": "2026-12-18T08:57:00.000Z",
     "tags": [],
     "trusted": false
    },
@@ -36,30 +76,42 @@
     "trusted": false
    },
    {
-    "title": "權值股穩盤台股18日收漲170點 鴻海漲幅3%居四大權值股之首",
-    "source": "理財周刊",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rbWl6a2p0UDVVQWc2a3E3emdIRjJ1RC1pT2U0M3ZDWXFVVnFfaEw5aUYwOWtUU3lxLW9heURhSlEtdHRuMkpqTndna1Nyd0d3V05SX2lGcjFzMmNjcF9nR2ZQVm1vdWowRnpZYjlPMA?oc=5",
-    "time": "2026-12-18T06:57:31.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
     "title": "鴻海也搶食醫療大餅！宣布攜手樂天醫藥 共同開發3D治療AI軟體",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOLU5GOEU0WWg1ZmxiRS1FcEFZOF9JRUZKZkFiX2xoT2c5RDZNR3JGNXBoNDdmMlRQTVdialhvalphd09nMk5TUVJycGtZUk1TOTd2YXl6MkxpWWhaZFZENl9ZTnIyMW1vbzhaLXRhSW5fekRRVzRHa2FBcjBJZGV2b1VUbVRMYkE3Q1ZtVzJHZVJaSV9rTUdzMFJXVV9wRVlDWEhEZVpKVDd4TG1kNmpBX1hwTVdJVERxWlVzMVVWeDRQZ0lBWTBtbFppeUFBXzlEUm1EZjF4ZUlPVGFFSWd1cHdPb2hUcVlGek1FLUlhZjhGUjdiVzI1am9nclhEMWdXakxuQWRpbm9nRFlhQjRlU00zZHU5WFpEcWlyc0NPWUxXV3pSSnN5dEhBeHM5YlhqSG1EN0pUY1ZKZVJPMEUtVkNobmc4WFhRa1BuLWl2dEc0ck9RWjdqT0JQODJOVE9WMmlobXZNQ1RTbjhkLXU1bVlwTUFSSnZkWklCLU5mMUl1TVhuTFBTcHB4STkyMmdQYXlvemNrMTkzdw?oc=5",
-    "time": "2026-12-18T06:21:12.000Z",
+    "time": "2026-12-18T06:24:38.000Z",
     "tags": [],
     "trusted": false
    }
   ],
   "market": [
    {
-    "title": "台股開高走低漲170點！券商看好國安基金添銀彈是利多 曝自營佈局",
-    "source": "品觀點",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sWDI0dWgybGcyR3hEckNVMEJZX0hqOGp3R1poT2FFVnlhZFZHbDZ2TEg0eEZIdElzR0VCWHNlc3BtakZqaEJrcVYyZkwydjkxTk9MYw?oc=5",
-    "time": "2026-12-18T08:49:59.000Z",
+    "title": "費半波動大是機會？00830經理人：非科技泡沫去年關稅戰後年漲101％非偶然| 存股族愛ETF | 股市",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQlV5TFhXOEYzcEd2R3FNOWpfZ2k3c01IOUh1WWltVW9pbXB6QzRxZjdFd2ZIeXRsaUhOeEpZc2NZeVhvcWN4V0hfU0FiLTVpOFdJ?oc=5",
+    "time": "2026-12-18T13:36:21.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "國安基金銀彈不足，怎麼守得住攻擊？謝金河：台股市值成長逾15倍 5000億難發揮護盤作用",
+    "source": "財訊",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRzhTVU8yR3BGYTU1ekxMZHZSc1hxUmJCbGotWkRLRG1lcEtTUHR5bEN5THM1WkFMZWlBa1AyakJQTXgxNERKLVVIYXdEVm9vNzRpNXIwb2dDeFRKeng5anh3QmhFVmtJZmU5OVN5eGpHekRid2UxcE4xSQ?oc=5",
+    "time": "2026-12-18T10:25:41.000Z",
     "tags": [
      "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "聯準會升息空間將盡？機構研判黃金明年下半年上看5000美元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQU2VXVE5KM2dsZjFieUJsN1BFUHQ5cEFUczFMNjBvMFJ4SGxzRV9NNG1sWmh2Vk1laUN5MTktWmFzVEpzMzFvcUNPWmFrNGxNNVBHeVBxd1drOHk5Y2QyWDR4a3FXbzg0R2lHeExFOEZ2VVVid3pLWlE1WHdZRVBrOThWZExsdEhuSlphaVlEY3BxVnFPWEJTcV8wX1l3NjJ0OUd0RERQLXdhOHFYMWlKU1ppdHU5bXJ2bldNNUlkT3lLN1R3enk5cW1YT1RIS1FUanZIcng3Wk5IOWlDTlBod3FsVmZpQ0U1OG1NMEVvbUwyVmNBNWZuRlJXdTlLLTJ1MV9JdzNzelRtV3N0VjFaZ01kVGJXQzVPanRyZTN4Mm1wZWVpV3VmYzhtMDlXVjlhRy0xX3NKMzQtVVVLM29mQnQ1Zm5vMXdydHZTS0RoVUlZd3Q2QTV4NFZSNFpYUnhnX2kwTlFQcHNnX3B4RndHRUswM3Y4OFZ2cFdBckpuc2pZdw?oc=5",
+    "time": "2026-12-18T09:10:04.000Z",
+    "tags": [
+     "利率"
     ],
     "trusted": false
    }
@@ -75,15 +127,13 @@
    "2026-12-20"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-18T09:33:27.471Z",
+  "fetchedAt": "2026-12-18T14:55:06.211Z",
   "newsSince": "2026-12-18T13:30+08:00",
   "timingOk": false,
   "stale": [
    "美股（2026-12-17）早於台股最後收盤日 2026-12-18"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-18 借券賣出餘額",
-   "證交所尚未公布 2026-12-18 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-17）早於台股最後收盤日 2026-12-18。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4871,8 +4921,21 @@
    "dealerHedge": 242
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-18",
+  "marginPrev": 44204,
+  "marginToday": 42876,
+  "shortPrev": 518,
+  "shortToday": 628
+ },
+ "lending": {
+  "date": "2026-12-18",
+  "prev": 86871,
+  "today": 83525,
+  "change": -3345,
+  "sold": 451,
+  "returned": 3796
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 1260797140,
@@ -4888,11 +4951,11 @@
   "institutional": {
    "date": "2026-12-18",
    "foreign": 207.7,
-   "trust": -20.5,
+   "trust": -10.8,
    "dealer": 17.8,
    "dealerSelf": 29.4,
    "dealerHedge": -11.6,
-   "total": 205
+   "total": 214.7
   },
   "txf": {
    "date": "2026-12-18",
@@ -4907,9 +4970,9 @@
    "night": {
     "session": "2026-12-18",
     "contract": "臺指期017",
-    "close": 39077,
+    "close": 39164,
     "ref": 38729,
-    "changePct": 0.9
+    "changePct": 1.12
    }
   },
   "foreignFuturesOI": {
@@ -4935,9 +4998,9 @@
       "dealerSelf": -499,
       "dealerHedge": 106934
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -20483,
+     "marginBalance": 374115,
+     "lendingChange": 24254
     },
     {
      "code": "00632R",
@@ -4955,9 +5018,9 @@
       "dealerSelf": 1401,
       "dealerHedge": -115271
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 25501,
+     "marginBalance": 218068,
+     "lendingChange": 0
     }
    ]
   },
@@ -5077,7 +5140,7 @@
    {
     "date": "2026-12-18",
     "foreign": 207.7,
-    "usdtwd": 33.122
+    "usdtwd": 33.09
    }
   ]
  },
@@ -5141,16 +5204,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-18",
-   "close": 33.12,
+   "close": 33.09,
    "prevClose": 33.07,
-   "changePct": 0.17,
+   "changePct": 0.07,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.146,
-    "to": 33.122,
+    "to": 33.09,
     "fromTime": "2026-12-18 14:00",
-    "toTime": "2026-12-18 17:33",
-    "changePct": -0.07
+    "toTime": "2026-12-18 22:53",
+    "changePct": -0.17
    }
   },
   "taiex": {
@@ -5207,15 +5270,15 @@
    "source": "證交所 T86，2026-12-18"
   },
   "margin": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "證交所尚未公布 2026-12-18 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "signal": "偏多",
+   "strength": "弱",
+   "data": "融資餘額 42,876 張（-3%），融券餘額 628 張",
+   "source": "證交所 MI_MARGN，2026-12-18"
   },
   "txf": {
    "signal": "偏多",
-   "strength": "中",
-   "data": "臺指期017夜盤 39077（+0.9%，相對日盤收盤 38729）",
+   "strength": "強",
+   "data": "臺指期017夜盤 39164（+1.12%，相對日盤收盤 38729）",
    "source": "期交所即時行情，夜盤 2026-12-18"
   },
   "futures_oi": {
@@ -5245,8 +5308,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.07%（美元兌台幣 33.146 → 33.122）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-18 14:00～2026-12-18 17:33"
+   "data": "台股收盤後新台幣升值 0.17%（美元兌台幣 33.146 → 33.09）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-18 14:00～2026-12-18 22:53"
   }
  }
 }

@@ -1,8 +1,63 @@
 {
  "news": {
-  "fetchedAt": "2026-12-18T09:33:23.182Z",
+  "fetchedAt": "2026-12-18T14:55:01.489Z",
   "since": "2026-12-18T13:30+08:00",
   "stock": [
+   {
+    "title": "2454 聯發科 - 前十大IC設計營收年增81%，輝達獨吞「65%」 - 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PUVBtU1dEREU0bVZfRU12enVxSktCbzVLWllzRU01R3hWcXNfSDZ4Rm5KODFNSEszNDhqYmhqbUlOcndqTVRqU0JwRk50QkRqamhaOUtPYU0?oc=5",
+    "time": "2026-12-18T12:14:58.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "聯發科衝 AI 又有新動作 投資美國新創 TYLsemi 攜手布局新一代 AI 基礎設施",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XdFVkSl9weGJodEV6VF9wRFB2VUk5eklsSkd3VGhHcy1PMndlZ3VueWhMT0xaWUc1VkI2N0N1SFRmbURVNmh5SUJoTDlCNVJBbndoQ0VCMTYtQUJJ0gFiQVVfeXFMTklxYi1Hd0d3WVdhM3RpMzFUdkV1cXF0U3lsUkdrRFpiOWNrcUo5aHF2VzJEUGVDMHVFMUl5ZDFFMFZDSkpsaDdoTm4wSWZjUDlkSUNOOG9kc0txcU53NWlzZkE?oc=5",
+    "time": "2026-12-18T10:04:11.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "聯發科衝AI又有新動作？投資美國新創TYLsemi 攜手布局新一代AI基礎設施| 全球財經| 全球",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sX2Rwai1pTWU3aU1wR1huQmZxYTJuUFpuRnA1Z0tXNHdxZ1VvVUFoUENJeE9VZ0lDZjVnOWd4YmdVYm9SZm9CSUR6RG1wOEVMQnRmdjF0cGxieEV4ZjNfWXlEUnBLcWxybllqZ1dycVpwbjFZVTZIcXFzcw?oc=5",
+    "time": "2026-12-18T10:04:10.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "不只聯發科！三台廠擠進 IC 設計營收十強，榜首輝達佔比六成五",
+    "source": "鏈新聞 ABMedia",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aSXExZXRWWG9JVlBMckJwSGlhUmREN2NlSDJqc3BvMXdFVllHa2NuUFZoQTlUeUdPdWF3Ul9qT2pjeFZqeHFzc3Zqay1kZEx0bDNjTnNB?oc=5",
+    "time": "2026-12-18T09:43:24.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【1218台股盤後】輝達暫時過關激勵台美股齊揚，挑戰月線差一步！央行升息半碼外資回頭買超208億元，營收亮眼法人買鎖定【長華*】【聯發科】【天鈺】｜豐雲學堂2026 年 12 月",
+    "source": "永豐金證券",
+    "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxPVDBDb0NSWWI2RGpVMFJ4akFDS3RaZUt1a2tyMC1IY0VMZTRSR0NHRVRBNDJjMlFnbmhDNE5ybEdwTHJ1Rk5feF9yOW1vUjFzakM1M1A0SmZSQnBGWjhOaDFhSWs2MV9DNXFKWlRPazJTUElTeXZ6a05Rc0N0WGhXQkdXWXhKZnJ6cUQ2bFhrY3VtaG5YeHI1ODdkb05YYnZQVVd3Z2J6RjlFd01ZTGh6X3p4bDJtSjZVYzJMbnVYd3Y1SDRRWG9GMHN3RDJlWG9WOHNkS0NkSS1Rek0yRFJ6Q1lSR1pQZDlQMWRyX0p5am9IZjlXVnduZUtocDdKbHEzNF92MlhwQmZDTDlIWGRpYjBwNWUxM1c2TmcwRFFPZmw5aWZmRVFpV1NTakpmOU5ZdlJkeDY0d3g5UlpSeWxaTHNXb2ttZVE5UTN2a2E2ZTBET1VjT2h4eFc2WGJQb2N3cmRldmZ2c013TXpYdng0MkJDU0E5aFVJX1JKdmFGdVE5ZmdTT2hXZ25BamJmQS1tZy1aQ2VQQWx2LTQtTkNNMzNTVHp4ZmVBMmdEWEJseVJJUzBIVHUteTU3bFZjbXlZSWxUelVIdkwtWGx3bnJhbk5vS3N1WXFsWEhHMExlSUNkem9Sc28ycTZUNVNmMVBUcHNBTzlUOGY2QzA1TkhxVVBkejZ0bjR0QnJlUTUyVGl5LXBSUWpKamViQnZYMzNfTlFDYUdWLWYzNTRZZDA4cXJCOTlDT3k1Ymlsd1pWemNVZnJjc05va1V4Z0NnbEtVZHdQTDNDbWhhdnVGeFRaeEVkSEFZQW1IdW14QVNWbXhlNGk2RHdsUDNtNzJvSk85aHMydVktOUZBRjZoaC1CZ19oOUdfOTVlamZzNTR0QXBTNGwtT0h1b2hKMTAtdjg4OWZaWVpHaUxfeG0zcm5lUmM4WTNQTWVZM1BxVTBfSGVqaFpWVm1pSEctRWFKYUFTb2pETFlpQ1VWMjl4cnRVNncxanMxOFNvZzRoMXJiekVYSW9PWnp0OVF5cHc2anEwS3lMTE9XSjdtYndE?oc=5",
+    "time": "2026-12-18T09:34:52.000Z",
+    "tags": [
+     "利率",
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "2454 聯發科 - 美國吵架王- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zUHpsaEpzbFV2SFBjSFRVYlQ0bUdQUzBDa1VVVnowTTF1ZzF2Umt4bnlFY1lwZ25YdW1KS195TV9wVWRPRzUwcmlMdVhmcWw2dXl4NWxSczY?oc=5",
+    "time": "2026-12-18T09:29:09.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "杜金龍認了「現在買台積電比他還低」！曝聯發科「零股5等分」淘金法：賣錯也沒關係",
     "source": "Yahoo股市",
@@ -30,12 +85,32 @@
   ],
   "market": [
    {
-    "title": "台股開高走低漲170點！券商看好國安基金添銀彈是利多 曝自營佈局",
-    "source": "品觀點",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sWDI0dWgybGcyR3hEckNVMEJZX0hqOGp3R1poT2FFVnlhZFZHbDZ2TEg0eEZIdElzR0VCWHNlc3BtakZqaEJrcVYyZkwydjkxTk9MYw?oc=5",
-    "time": "2026-12-18T08:49:59.000Z",
+    "title": "費半波動大是機會？00830經理人：非科技泡沫去年關稅戰後年漲101％非偶然| 存股族愛ETF | 股市",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQlV5TFhXOEYzcEd2R3FNOWpfZ2k3c01IOUh1WWltVW9pbXB6QzRxZjdFd2ZIeXRsaUhOeEpZc2NZeVhvcWN4V0hfU0FiLTVpOFdJ?oc=5",
+    "time": "2026-12-18T13:36:21.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "國安基金銀彈不足，怎麼守得住攻擊？謝金河：台股市值成長逾15倍 5000億難發揮護盤作用",
+    "source": "財訊",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRzhTVU8yR3BGYTU1ekxMZHZSc1hxUmJCbGotWkRLRG1lcEtTUHR5bEN5THM1WkFMZWlBa1AyakJQTXgxNERKLVVIYXdEVm9vNzRpNXIwb2dDeFRKeng5anh3QmhFVmtJZmU5OVN5eGpHekRid2UxcE4xSQ?oc=5",
+    "time": "2026-12-18T10:25:41.000Z",
     "tags": [
      "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "聯準會升息空間將盡？機構研判黃金明年下半年上看5000美元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQU2VXVE5KM2dsZjFieUJsN1BFUHQ5cEFUczFMNjBvMFJ4SGxzRV9NNG1sWmh2Vk1laUN5MTktWmFzVEpzMzFvcUNPWmFrNGxNNVBHeVBxd1drOHk5Y2QyWDR4a3FXbzg0R2lHeExFOEZ2VVVid3pLWlE1WHdZRVBrOThWZExsdEhuSlphaVlEY3BxVnFPWEJTcV8wX1l3NjJ0OUd0RERQLXdhOHFYMWlKU1ppdHU5bXJ2bldNNUlkT3lLN1R3enk5cW1YT1RIS1FUanZIcng3Wk5IOWlDTlBod3FsVmZpQ0U1OG1NMEVvbUwyVmNBNWZuRlJXdTlLLTJ1MV9JdzNzelRtV3N0VjFaZ01kVGJXQzVPanRyZTN4Mm1wZWVpV3VmYzhtMDlXVjlhRy0xX3NKMzQtVVVLM29mQnQ1Zm5vMXdydHZTS0RoVUlZd3Q2QTV4NFZSNFpYUnhnX2kwTlFQcHNnX3B4RndHRUswM3Y4OFZ2cFdBckpuc2pZdw?oc=5",
+    "time": "2026-12-18T09:10:04.000Z",
+    "tags": [
+     "利率"
     ],
     "trusted": false
    }
@@ -51,15 +126,13 @@
    "2026-12-20"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-18T09:33:23.182Z",
+  "fetchedAt": "2026-12-18T14:55:01.489Z",
   "newsSince": "2026-12-18T13:30+08:00",
   "timingOk": false,
   "stale": [
    "美股（2026-12-17）早於台股最後收盤日 2026-12-18"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-18 借券賣出餘額",
-   "證交所尚未公布 2026-12-18 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-17）早於台股最後收盤日 2026-12-18。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4855,8 +4928,21 @@
    "dealerHedge": -10
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-18",
+  "marginPrev": 11110,
+  "marginToday": 10873,
+  "shortPrev": 23,
+  "shortToday": 27
+ },
+ "lending": {
+  "date": "2026-12-18",
+  "prev": 8872,
+  "today": 8998,
+  "change": 126,
+  "sold": 129,
+  "returned": 3
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 71505078,
@@ -4872,11 +4958,11 @@
   "institutional": {
    "date": "2026-12-18",
    "foreign": 207.7,
-   "trust": -20.5,
+   "trust": -10.8,
    "dealer": 17.8,
    "dealerSelf": 29.4,
    "dealerHedge": -11.6,
-   "total": 205
+   "total": 214.7
   },
   "txf": {
    "date": "2026-12-18",
@@ -4891,9 +4977,9 @@
    "night": {
     "session": "2026-12-18",
     "contract": "臺指期017",
-    "close": 39077,
+    "close": 39164,
     "ref": 38729,
-    "changePct": 0.9
+    "changePct": 1.12
    }
   },
   "foreignFuturesOI": {
@@ -4919,9 +5005,9 @@
       "dealerSelf": -499,
       "dealerHedge": 106934
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -20483,
+     "marginBalance": 374115,
+     "lendingChange": 24254
     },
     {
      "code": "00632R",
@@ -4939,9 +5025,9 @@
       "dealerSelf": 1401,
       "dealerHedge": -115271
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 25501,
+     "marginBalance": 218068,
+     "lendingChange": 0
     }
    ]
   },
@@ -5061,7 +5147,7 @@
    {
     "date": "2026-12-18",
     "foreign": 207.7,
-    "usdtwd": 33.122
+    "usdtwd": 33.09
    }
   ]
  },
@@ -5125,16 +5211,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-18",
-   "close": 33.12,
+   "close": 33.09,
    "prevClose": 33.07,
-   "changePct": 0.17,
+   "changePct": 0.07,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.146,
-    "to": 33.122,
+    "to": 33.09,
     "fromTime": "2026-12-18 14:00",
-    "toTime": "2026-12-18 17:33",
-    "changePct": -0.07
+    "toTime": "2026-12-18 22:53",
+    "changePct": -0.17
    }
   },
   "taiex": {
@@ -5191,15 +5277,15 @@
    "source": "證交所 T86，2026-12-18"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-18 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 10,873 張（-2.13%），融券餘額 27 張",
+   "source": "證交所 MI_MARGN，2026-12-18"
   },
   "txf": {
    "signal": "偏多",
-   "strength": "中",
-   "data": "臺指期017夜盤 39077（+0.9%，相對日盤收盤 38729）",
+   "strength": "強",
+   "data": "臺指期017夜盤 39164（+1.12%，相對日盤收盤 38729）",
    "source": "期交所即時行情，夜盤 2026-12-18"
   },
   "futures_oi": {
@@ -5229,8 +5315,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.07%（美元兌台幣 33.146 → 33.122）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-18 14:00～2026-12-18 17:33"
+   "data": "台股收盤後新台幣升值 0.17%（美元兌台幣 33.146 → 33.09）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-18 14:00～2026-12-18 22:53"
   }
  }
 }

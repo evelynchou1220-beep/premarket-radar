@@ -1,8 +1,16 @@
 {
  "news": {
-  "fetchedAt": "2026-12-18T09:33:31.667Z",
+  "fetchedAt": "2026-12-18T14:55:10.799Z",
   "since": "2026-12-18T13:30+08:00",
   "stock": [
+   {
+    "title": "【即時新聞】台達電周漲9.95%稱霸權值股，強勢站穩千元關卡！",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMlV4SmhoM0pvYXVlQUhCSUJkVGd4cGFQT0JFWmxKSE1ucXd2Q0ktbkI2SzNQSk1laDFuMXNwUjlPMmJ0NWxmRll6cFRpZ0JaNEdvbUJxNzdyOHJwSXRsZ2pwZEdHV0VRakN3XzJXVndOaUFBeGVuVjdEaGE0V2gwZ2Z1WjJ5R2VLb3NOSFBNWEY?oc=5",
+    "time": "2026-12-18T10:56:20.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數",
     "source": "UDN",
@@ -32,12 +40,32 @@
   ],
   "market": [
    {
-    "title": "台股開高走低漲170點！券商看好國安基金添銀彈是利多 曝自營佈局",
-    "source": "品觀點",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sWDI0dWgybGcyR3hEckNVMEJZX0hqOGp3R1poT2FFVnlhZFZHbDZ2TEg0eEZIdElzR0VCWHNlc3BtakZqaEJrcVYyZkwydjkxTk9MYw?oc=5",
-    "time": "2026-12-18T08:49:59.000Z",
+    "title": "費半波動大是機會？00830經理人：非科技泡沫去年關稅戰後年漲101％非偶然| 存股族愛ETF | 股市",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQlV5TFhXOEYzcEd2R3FNOWpfZ2k3c01IOUh1WWltVW9pbXB6QzRxZjdFd2ZIeXRsaUhOeEpZc2NZeVhvcWN4V0hfU0FiLTVpOFdJ?oc=5",
+    "time": "2026-12-18T13:36:21.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "國安基金銀彈不足，怎麼守得住攻擊？謝金河：台股市值成長逾15倍 5000億難發揮護盤作用",
+    "source": "財訊",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRzhTVU8yR3BGYTU1ekxMZHZSc1hxUmJCbGotWkRLRG1lcEtTUHR5bEN5THM1WkFMZWlBa1AyakJQTXgxNERKLVVIYXdEVm9vNzRpNXIwb2dDeFRKeng5anh3QmhFVmtJZmU5OVN5eGpHekRid2UxcE4xSQ?oc=5",
+    "time": "2026-12-18T10:25:41.000Z",
     "tags": [
      "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "聯準會升息空間將盡？機構研判黃金明年下半年上看5000美元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQU2VXVE5KM2dsZjFieUJsN1BFUHQ5cEFUczFMNjBvMFJ4SGxzRV9NNG1sWmh2Vk1laUN5MTktWmFzVEpzMzFvcUNPWmFrNGxNNVBHeVBxd1drOHk5Y2QyWDR4a3FXbzg0R2lHeExFOEZ2VVVid3pLWlE1WHdZRVBrOThWZExsdEhuSlphaVlEY3BxVnFPWEJTcV8wX1l3NjJ0OUd0RERQLXdhOHFYMWlKU1ppdHU5bXJ2bldNNUlkT3lLN1R3enk5cW1YT1RIS1FUanZIcng3Wk5IOWlDTlBod3FsVmZpQ0U1OG1NMEVvbUwyVmNBNWZuRlJXdTlLLTJ1MV9JdzNzelRtV3N0VjFaZ01kVGJXQzVPanRyZTN4Mm1wZWVpV3VmYzhtMDlXVjlhRy0xX3NKMzQtVVVLM29mQnQ1Zm5vMXdydHZTS0RoVUlZd3Q2QTV4NFZSNFpYUnhnX2kwTlFQcHNnX3B4RndHRUswM3Y4OFZ2cFdBckpuc2pZdw?oc=5",
+    "time": "2026-12-18T09:10:04.000Z",
+    "tags": [
+     "利率"
     ],
     "trusted": false
    }
@@ -53,15 +81,13 @@
    "2026-12-20"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-18T09:33:31.667Z",
+  "fetchedAt": "2026-12-18T14:55:10.799Z",
   "newsSince": "2026-12-18T13:30+08:00",
   "timingOk": false,
   "stale": [
    "美股（2026-12-17）早於台股最後收盤日 2026-12-18"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-18 借券賣出餘額",
-   "證交所尚未公布 2026-12-18 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-17）早於台股最後收盤日 2026-12-18。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4857,8 +4883,21 @@
    "dealerHedge": -77
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-18",
+  "marginPrev": 9336,
+  "marginToday": 9008,
+  "shortPrev": 43,
+  "shortToday": 127
+ },
+ "lending": {
+  "date": "2026-12-18",
+  "prev": 10790,
+  "today": 10653,
+  "change": -137,
+  "sold": 85,
+  "returned": 222
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 71958955,
@@ -4874,11 +4913,11 @@
   "institutional": {
    "date": "2026-12-18",
    "foreign": 207.7,
-   "trust": -20.5,
+   "trust": -10.8,
    "dealer": 17.8,
    "dealerSelf": 29.4,
    "dealerHedge": -11.6,
-   "total": 205
+   "total": 214.7
   },
   "txf": {
    "date": "2026-12-18",
@@ -4893,9 +4932,9 @@
    "night": {
     "session": "2026-12-18",
     "contract": "臺指期017",
-    "close": 39077,
+    "close": 39164,
     "ref": 38729,
-    "changePct": 0.9
+    "changePct": 1.12
    }
   },
   "foreignFuturesOI": {
@@ -4921,9 +4960,9 @@
       "dealerSelf": -499,
       "dealerHedge": 106934
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -20483,
+     "marginBalance": 374115,
+     "lendingChange": 24254
     },
     {
      "code": "00632R",
@@ -4941,9 +4980,9 @@
       "dealerSelf": 1401,
       "dealerHedge": -115271
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 25501,
+     "marginBalance": 218068,
+     "lendingChange": 0
     }
    ]
   },
@@ -5063,7 +5102,7 @@
    {
     "date": "2026-12-18",
     "foreign": 207.7,
-    "usdtwd": 33.122
+    "usdtwd": 33.09
    }
   ]
  },
@@ -5127,16 +5166,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-18",
-   "close": 33.12,
+   "close": 33.09,
    "prevClose": 33.07,
-   "changePct": 0.17,
+   "changePct": 0.07,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.146,
-    "to": 33.122,
+    "to": 33.09,
     "fromTime": "2026-12-18 14:00",
-    "toTime": "2026-12-18 17:33",
-    "changePct": -0.07
+    "toTime": "2026-12-18 22:53",
+    "changePct": -0.17
    }
   },
   "taiex": {
@@ -5193,15 +5232,15 @@
    "source": "證交所 T86，2026-12-18"
   },
   "margin": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "證交所尚未公布 2026-12-18 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "signal": "偏多",
+   "strength": "弱",
+   "data": "融資餘額 9,008 張（-3.51%），融券餘額 127 張",
+   "source": "證交所 MI_MARGN，2026-12-18"
   },
   "txf": {
    "signal": "偏多",
-   "strength": "中",
-   "data": "臺指期017夜盤 39077（+0.9%，相對日盤收盤 38729）",
+   "strength": "強",
+   "data": "臺指期017夜盤 39164（+1.12%，相對日盤收盤 38729）",
    "source": "期交所即時行情，夜盤 2026-12-18"
   },
   "futures_oi": {
@@ -5231,8 +5270,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.07%（美元兌台幣 33.146 → 33.122）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-18 14:00～2026-12-18 17:33"
+   "data": "台股收盤後新台幣升值 0.17%（美元兌台幣 33.146 → 33.09）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-18 14:00～2026-12-18 22:53"
   }
  }
 }
