@@ -21,7 +21,6 @@ const bars = [
   { label: 'AI 完整版', sub: '程式因子＋讀新聞', rate: ai.rate, hits: ai.hits, n: ai.verified, cls: 'ai' },
   { label: '程式版', sub: '同一批，不讀新聞', rate: prog.rate, hits: prog.hits, n: prog.verified, cls: 'prog' },
   { label: `永遠猜「${modeActual}」`, sub: '事後看最常見的結果', rate: baseline, hits: modeN, n: aiDone.length, cls: 'base' },
-  { label: '亂猜', sub: '三選一', rate: 33.3, hits: null, n: null, cls: 'base' },
 ];
 const gain = ai.rate != null && prog.rate != null ? r1(ai.rate - prog.rate) : null;
 
@@ -91,8 +90,6 @@ const vt = (v: string) => (v === '偏多' ? 'up' : v === '偏空' ? 'down' : 'fl
       ))}
       {[50, 60, 70, 80, 90].map((c) => <text x={xs(c)} y={H - 8} text-anchor="middle" class="ax">{c}</text>)}
       <line x1={xs(50)} y1={ys(50)} x2={xs(90)} y2={ys(90)} class="ideal" />
-      <line x1={xs(50)} x2={xs(90)} y1={ys(33.3)} y2={ys(33.3)} class="guess" />
-      <text x={xs(90)} y={ys(33.3) - 4} text-anchor="end" class="ax">亂猜</text>
       <polyline points={linePts} class="real" />
       {buckets.map((b) => (
         <g>
@@ -170,7 +167,6 @@ const vt = (v: string) => (v === '偏多' ? 'up' : v === '偏空' ? 'down' : 'fl
   .calib .grid { stroke: var(--line); stroke-width: 1; }
   .calib .ax { fill: var(--dim); font-size: 10px; }
   .calib .ideal { stroke: var(--muted); stroke-dasharray: 4 4; stroke-width: 1.5; }
-  .calib .guess { stroke: var(--line-strong); stroke-dasharray: 2 3; }
   .calib .real { fill: none; stroke: var(--info); stroke-width: 2; }
   .calib .dot.ok { fill: var(--info); fill-opacity: .85; }
   .calib .dot.over { fill: var(--accent); fill-opacity: .9; }

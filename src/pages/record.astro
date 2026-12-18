@@ -33,25 +33,20 @@ const days = [...new Set(all.map((r) => r.data.target))].map((date) => {
       <div class="how-body small muted">
         <p>每份預測在預測日收盤後，以證交所官方收盤價對答案。每檔股票依近 20 日波動算出「盤整範圍」（近 20 日每日漲跌幅中位數的一半，最低 ±0.5%），收盤漲跌超過範圍為偏多或偏空，在範圍內為盤整；和預測相同就算命中。開盤預測只用隔夜資訊，平盤範圍依近 20 日開盤跳空幅度計算。臨時休市的預測作廢。</p>
         <p>⏰ 資料不完整的預測不計入（產生預測時還沒有前一晚的美股、ADR 或夜盤）：{pProg.verified} 筆，收盤 {rateText(pProg)}、開盤 {rateText(pOpen)}。</p>
-        <p>共 {all.length} 份預測：待驗證 {prog.pending + pProg.pending}、作廢 {voided}。三年回測為 6 檔共 4,361 筆（2023/11～2026/11，公式 v2）。</p>
+        <p>共 {all.length} 份預測：待驗證 {prog.pending + pProg.pending}、作廢 {voided}。</p>
       </div>
     </details>
   </div>
 
   <section class="grid grid-2 section">
     {[
-      { label: '開盤預測', st: open, bt: 56.3 },
-      { label: '收盤預測', st: prog, bt: 47.3 },
+      { label: '開盤預測', st: open },
+      { label: '收盤預測', st: prog },
     ].map((k) => (
       <div class="panel kpi">
         <div class="small muted">{k.label}</div>
         <div class="num big accent">{rateText(k.st)}</div>
-        <div class="mini">
-          <span class="seg" style={`width:${k.st.rate ?? 0}%`}></span>
-          <span class="mark bt-mark" style={`left:${k.bt}%`} title={`三年回測 ${k.bt}%`}></span>
-          <span class="mark guess-mark" style="left:33.3%" title="亂猜 33%"></span>
-        </div>
-        <div class="small dim num">{k.st.hits}/{k.st.verified} 筆｜回測 {k.bt}%｜亂猜 33%</div>
+        <div class="small dim num">{k.st.hits}/{k.st.verified} 筆命中</div>
       </div>
     ))}
   </section>
@@ -126,11 +121,6 @@ const days = [...new Set(all.map((r) => r.data.target))].map((date) => {
   .how summary { cursor: pointer; list-style: none; }
   .how summary::-webkit-details-marker { display: none; }
   .how-body { background: var(--panel-2); border-radius: var(--radius-sm); padding: 4px 12px; margin-top: 6px; max-width: 640px; line-height: 1.7; }
-  .mini { position: relative; height: 8px; background: var(--panel-2); border-radius: 4px; margin: 10px 0 6px; }
-  .mini .seg { position: absolute; inset: 0 auto 0 0; background: var(--accent); border-radius: 4px; }
-  .mini .mark { position: absolute; top: -3px; width: 2px; height: 14px; }
-  .bt-mark { background: var(--text); }
-  .guess-mark { background: var(--dim); }
   .partial { color: var(--accent); }
   .day { border-top: 1px solid var(--line); }
   .day:first-of-type { border-top: 0; }
