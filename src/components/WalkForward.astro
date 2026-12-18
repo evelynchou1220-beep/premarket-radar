@@ -7,7 +7,8 @@ const kinds = [
   { k: 'close', label: '收盤' },
   { k: 'open', label: '開盤' },
 ] as const;
-const qLabel = (q: string) => `${q.slice(2, 4)}${q.slice(4)}`; // 2024Q2 → 24Q2
+// 範圍條的刻度：30%～75%
+const pos = (v: number) => Math.max(0, Math.min(100, ((v - 30) / 45) * 100));
 ---
 <section class="panel section wfp">
   <div class="head">
@@ -31,21 +32,25 @@ const qLabel = (q: string) => `${q.slice(2, 4)}${q.slice(4)}`; // 2024Q2 → 24Q
     </div>
   </div>
 
-  {kinds.map(({ k, label }) => (
-    <div class="chart">
-      <div class="small muted">{label}・每季</div>
-      <div class="bars" style={`--avg:${wf[k].wf}`}>
-        <span class="avg" title={`平均 ${wf[k].wf}%`}></span>
-        {wf.quarters.map((q: any) => (
-          <div class="col" title={`${q.q}：滾動前進 ${q[k].wf}%、現行公式 ${q[k].v2}%（${q.n} 筆）`}>
-            <span class="v num">{Math.round(q[k].wf)}</span>
-            <span class="b" style={`height:${q[k].wf}%`}></span>
-            <span class="q dim">{qLabel(q.q)}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  ))}
+  <div class="small muted rg-cap">每季命中率（點）與平均（橘線）</div>
+  <div class="ranges">
+    {kinds.map(({ k, label }) => {
+      const vals = wf.quarters.map((q: any) => q[k].wf);
+      const lo = Math.min(...vals), hi = Math.max(...vals), avg = wf[k].wf;
+      return (
+        <div class="rg" title={wf.quarters.map((q: any) => `${q.q} ${q[k].wf}%`).join('\n')}>
+          <span class="rg-l small muted">{label}</span>
+          <span class="rg-t">
+            <span class="rg-span" style={`left:${pos(lo)}%;width:${pos(hi) - pos(lo)}%`}></span>
+            {vals.map((v: number) => <span class="rg-q" style={`left:${pos(v)}%`}></span>)}
+            <span class="rg-avg" style={`left:${pos(avg)}%`}></span>
+          </span>
+          <span class="rg-n num small" title="每季最低～最高">{Math.round(lo)}–{Math.round(hi)}%</span>
+        </div>
+      );
+    })}
+    <div class="rg axis"><span></span><span class="rg-t ax">{[30, 40, 50, 60, 70].map((t) => <span class="tick dim" style={`left:${pos(t)}%`}>{t}</span>)}</span><span></span></div>
+  </div>
 </section>
 
 <script>
@@ -67,18 +72,19 @@ const qLabel = (q: string) => `${q.slice(2, 4)}${q.slice(4)}`; // 2024Q2 → 24Q
   .sum-item { display: flex; flex-direction: column; gap: 2px; }
   .big { font-size: 24px; font-weight: 700; color: var(--accent); }
   .big s { font-size: 18px; font-weight: 400; }
-  .chart { margin-top: 12px; }
-  .bars { position: relative; box-sizing: content-box; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; height: 140px; margin-top: 6px; padding-bottom: 18px; }
-  .avg { position: absolute; left: 0; right: 0; bottom: calc(18px + 140px * var(--avg) / 100); border-top: 1px dashed var(--muted); z-index: 1; pointer-events: none; }
-  .col { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
-  .b { width: 100%; max-width: 34px; background: var(--info); border-radius: 3px 3px 0 0; }
-  .v { font-size: 11px; color: var(--muted); margin-bottom: 2px; }
-  .q { position: absolute; bottom: -18px; font-size: 10px; white-space: nowrap; }
+  .rg-cap { margin-bottom: 10px; }
+  .ranges { display: grid; gap: 14px; }
+  .rg { display: grid; grid-template-columns: 40px 1fr 64px; align-items: center; gap: 12px; }
+  .rg-t { position: relative; height: 10px; background: var(--panel-2); border-radius: 5px; }
+  .rg-span { position: absolute; top: 0; bottom: 0; background: var(--info); opacity: .25; border-radius: 5px; }
+  .rg-q { position: absolute; top: 2px; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--info); opacity: .7; }
+  .rg-avg { position: absolute; top: -4px; width: 3px; height: 18px; margin-left: -1.5px; background: var(--accent); border-radius: 2px; }
+  .rg-n { text-align: right; color: var(--muted); }
+  .axis .ax { background: none; height: 12px; }
+  .tick { position: absolute; transform: translateX(-50%); font-size: 10px; }
   @media (max-width: 640px) {
     .sum { grid-template-columns: 1fr 1fr; }
     .sum-item:last-child { grid-column: 1 / -1; }
-    .bars { gap: 3px; }
-    .v { font-size: 10px; }
-    .q { font-size: 9px; transform: rotate(-35deg); transform-origin: top center; }
+    .rg { grid-template-columns: 34px 1fr 56px; gap: 8px; }
   }
 </style>

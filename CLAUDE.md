@@ -133,7 +133,7 @@ HW9/
 | 個股頁 | `src/pages/stocks/[code].astro` | 日 K 走勢圖＋該股所有歷史預測 |
 | 報告頁 | `src/pages/reports/[id].astro` | 單份報告：開盤／收盤預測、關鍵價位、走勢圖（見 3.3） |
 | 戰績 | `src/pages/record.astro` | 盤前開盤、盤前收盤命中率（只算資料完整的預測，§7.2；判定方式、資料不完整與作廢筆數收在「ⓘ 怎麼算」）＋戰績儀表板（`AiScoreboard.astro`：AI 完整版 vs 同批程式版 vs 永遠猜最常見結果、信心度校正前後對照、AI 推翻程式的每一筆）＋全部紀錄（依預測日收合，最新一天預設展開；手機一檔一行） |
-| 判斷規則（不在導覽列，頁尾連結） | `src/pages/factors.astro` | 由 `factors.json` 自動產生；另有信心度校準表與滾動前進驗證（`WalkForward.astro`，每季命中率長條） |
+| 判斷規則（不在導覽列，頁尾連結） | `src/pages/factors.astro` | 由 `factors.json` 自動產生；另有信心度校準表與滾動前進驗證（`WalkForward.astro`，每季命中率範圍條） |
 | 資料登錄（不在導覽列，頁尾連結） | `src/pages/input.astro` | 使用者貼上八大官股表格文字，解析後存到 GitHub（§7.4） |
 
 ### 3.3 版面原則：一眼抓到重點
