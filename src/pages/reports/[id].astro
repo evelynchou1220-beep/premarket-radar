@@ -83,7 +83,7 @@ const stockAlertCount = (s.news?.stock ?? []).filter((x: any) => x.tags.length).
 const marketAlertCount = alertCount - stockAlertCount;
 
 const icon = (v: string) => ({ 偏多: '▲', 偏空: '▼', 盤整: '◆' })[v];
-const confBar = (c: number) => `${Math.round(((c - 50) / 35) * 100)}%`;
+const confBar = (c: number) => `${c}%`; // 信心度＝歷史命中率（0～100%）
 ---
 <Base title={`${d.code} ${d.name} ${md(d.target)} 盤前預測`} description={d.summary} active="predict">
   <nav class="crumb small muted hide-sm">
@@ -115,8 +115,8 @@ const confBar = (c: number) => `${Math.round(((c - 50) / 35) * 100)}%`;
       <div class="pick-label">開盤預測</div>
       {d.timingNote?.startsWith('初版') && !report.result
         ? <div class="pick-main"><span class="big">05:45 更新</span></div>
-        : <div class="pick-main"><span class="big">{icon(op.verdict)} {op.label}</span><span class="num conf">{op.confidence}%</span></div>}
-      <div class="meter"><i style={`width:${confBar(op.confidence)}`}></i></div>
+        : <div class="pick-main"><span class="big">{icon(op.verdict)} {op.label}</span><span class="num conf" title={`因子一致度 ${op.confidence}%；三年回測中同類開盤預測命中 ${op.cal}%`}>{op.cal}%</span></div>}
+      <div class="meter"><i style={`width:${confBar(op.cal)}`}></i></div>
       <div class="chips">
         {openFactors.map((f) => <span class:list={['chip', signalTone(f.signal)]} title={f.data}>{openShort[f.key]} {signalIcon(f.signal)}</span>)}
       </div>
@@ -130,8 +130,8 @@ const confBar = (c: number) => `${Math.round(((c - 50) / 35) * 100)}%`;
 
     <article class:list={['pick', verdictTone(d.verdict)]}>
       <div class="pick-label">收盤預測</div>
-      <div class="pick-main"><span class="big">{icon(d.verdict)} {d.verdict}</span><span class="num conf">{d.confidence}%</span></div>
-      <div class="meter"><i style={`width:${confBar(d.confidence)}`}></i></div>
+      <div class="pick-main"><span class="big">{icon(d.verdict)} {d.verdict}</span><span class="num conf" title={`因子一致度 ${d.confidence}%；三年回測中同類收盤預測命中 ${report.cal}%`}>{report.cal}%</span></div>
+      <div class="meter"><i style={`width:${confBar(report.cal)}`}></i></div>
       <div class="small muted hide-sm">多 {sc.bull}・空 {sc.bear}・中性 {sc.neutral}{sc.missing ? `・缺漏 ${sc.missing}` : ''}</div>
       <div class="small dim">盤整 ±{report.band}%</div>
       {res && (
@@ -213,7 +213,7 @@ const confBar = (c: number) => `${Math.round(((c - 50) / 35) * 100)}%`;
         ))}
       </ol>
     ) : <p class="muted">沒有偏多或偏空的因子，多空資訊不足。</p>}
-    {!isAuto && <p class="small dim note hide-sm">對照：只用程式因子的判定為 {prog.verdict} {prog.confidence}%{prog.verdict === d.verdict ? '，與 AI 完整版相同。' : '，加入新聞因子後結論改變。'}{res && (res.programHit ? '程式版命中。' : '程式版未中。')}</p>}
+    {!isAuto && <p class="small dim note hide-sm">對照：只用程式因子的判定為 {prog.verdict} {prog.cal}%{prog.verdict === d.verdict ? '，與 AI 完整版相同。' : '，加入新聞因子後結論改變。'}{res && (res.programHit ? '程式版命中。' : '程式版未中。')}</p>}
     {isAuto && <p class="small dim note hide-sm">程式版：排程自動產生，未納入新聞。開盤前對 AI 說「分析今天的 {d.code}」可升級為 AI 完整版。</p>}
   </section>
 

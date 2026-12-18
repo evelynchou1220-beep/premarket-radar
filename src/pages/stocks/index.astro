@@ -20,7 +20,7 @@ const rows = codes.map((code) => {
       <a class="card" href={url(`stocks/${x.code}`)}>
         <div class="row">
           <div><span class="num code">{x.code}</span> <strong>{x.name}</strong></div>
-          <VerdictBadge verdict={x.latest.data.verdict} confidence={x.latest.data.confidence} />
+          <VerdictBadge verdict={x.latest.data.verdict} confidence={x.latest.cal} />
         </div>
         <div class="small muted">最新：{md(x.latest.data.target)}｜共 {x.st.total} 份報告</div>
         <div class="small muted">命中率：{x.st.rate == null ? '尚無驗證' : `${x.st.rate}%（${x.st.hits}/${x.st.verified}）`}</div>

@@ -1,6 +1,7 @@
 // 評分公式：網站與 scripts/check.mjs 共用，確保「信心度」是算出來的，不是憑感覺給的。
 // 規則說明見 CLAUDE.md §5。修改公式時必須同步更新 CLAUDE.md 與「判斷規則」頁。
 import config from '../data/factors.json' with { type: 'json' };
+import calibration from '../data/calibration.json' with { type: 'json' };
 
 const S = config.scoring;
 const AUTO = new Set(config.factors.filter((f) => f.auto).map((f) => f.key));
@@ -98,6 +99,22 @@ export function openScore(factors) {
  */
 export function programScore(hints, target) {
   return closeScore(Object.entries(hints ?? {}).map(([key, h]) => ({ key, ...h })), target);
+}
+
+/**
+ * 信心度校準：computeScore 的 confidence 是「因子一致度」（因子方向越一致越高），不是機率。
+ * 網站與報告顯示的「信心度」改用這個函式：回傳三年回測中「同一組預測」的實際命中率（%）。
+ * 分組與數字見 src/data/calibration.json（npm run backtest 時由 scripts/backtest/calibrate.mjs 重算）。
+ * 只改顯示的數字，不改結論；報告 frontmatter 的 confidence 仍是一致度，validate 照舊比對公式。
+ * @param {'偏多'|'偏空'|'盤整'} verdict
+ * @param {number} agreement computeScore 的 confidence（一致度）
+ * @param {'close'|'open'} [kind]
+ * @returns {number} 例如 57 代表歷史上這類預測約 57% 命中
+ */
+export function calibrated(verdict, agreement, kind = 'close') {
+  const id = verdict === '盤整' ? 'flat' : agreement >= 80 ? 'dir-high' : agreement >= 75 ? 'dir-mid' : 'dir-low';
+  const g = calibration[kind].find((x) => x.id === id);
+  return Math.round(g?.rate ?? agreement);
 }
 
 /**

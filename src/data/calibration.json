@@ -1,0 +1,82 @@
+{
+  "source": "三年回測 2023-11-13～2026-11-12，6 檔共 4361 筆（npm run backtest）",
+  "generatedAt": "2026-12-18",
+  "close": [
+    {
+      "id": "flat",
+      "label": "盤整",
+      "n": 952,
+      "hits": 328,
+      "rate": 34.5
+    },
+    {
+      "id": "dir-low",
+      "label": "偏多／偏空・一致度 < 75",
+      "n": 786,
+      "hits": 276,
+      "rate": 35.1
+    },
+    {
+      "id": "dir-mid",
+      "label": "偏多／偏空・一致度 75–79",
+      "n": 455,
+      "hits": 210,
+      "rate": 46.2
+    },
+    {
+      "id": "dir-high",
+      "label": "偏多／偏空・一致度 ≥ 80",
+      "n": 2168,
+      "hits": 1242,
+      "rate": 57.3
+    }
+  ],
+  "open": [
+    {
+      "id": "flat",
+      "label": "盤整",
+      "n": 952,
+      "hits": 387,
+      "rate": 40.7
+    },
+    {
+      "id": "dir-low",
+      "label": "偏多／偏空・一致度 < 75",
+      "n": 786,
+      "hits": 297,
+      "rate": 37.8
+    },
+    {
+      "id": "dir-mid",
+      "label": "偏多／偏空・一致度 75–79",
+      "n": 455,
+      "hits": 224,
+      "rate": 49.2
+    },
+    {
+      "id": "dir-high",
+      "label": "偏多／偏空・一致度 ≥ 80",
+      "n": 2168,
+      "hits": 1592,
+      "rate": 73.4
+    }
+  ],
+  "walkForward": {
+    "train": "2025 年以前",
+    "test": "2026 年",
+    "close": {
+      "n": 1242,
+      "brierRaw": 0.294,
+      "brierCal": 0.237,
+      "overRaw": 24,
+      "overCal": -2.8
+    },
+    "open": {
+      "n": 1242,
+      "brierRaw": 0.223,
+      "brierCal": 0.205,
+      "overRaw": 11.8,
+      "overCal": -3.3
+    }
+  }
+}

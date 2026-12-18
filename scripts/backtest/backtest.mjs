@@ -101,7 +101,7 @@ for (const code of Object.keys(STOCKS)) {
       code, t, b, band, oband, closePct: +closePct.toFixed(3), openPct: +openPct.toFixed(3),
       prevPct: s.indicators.changePct,
       verdict: prog.verdict, ratio: prog.ratio, conf: prog.confidence, close: judge(prog.verdict, closePct, band),
-      openVerdict: op.verdict, openRatio: op.ratio, open: judge(op.verdict, openPct, oband),
+      openVerdict: op.verdict, openRatio: op.ratio, openConf: op.confidence, open: judge(op.verdict, openPct, oband),
       sig: Object.fromEntries(factors.map((f) => [f.key, f.signal === '偏多' ? 1 : f.signal === '偏空' ? -1 : f.signal === '缺漏' ? null : 0])),
       str: Object.fromEntries(factors.map((f) => [f.key, f.strength])),
       raw: { sox: g.sox?.changePct, soxDate: g.sox?.date, adr: adr?.changePct, night: txfObj?.night.changePct, oi: oi[b] ?? null, fx: g.usdtwd ? -g.usdtwd.changePct : null },

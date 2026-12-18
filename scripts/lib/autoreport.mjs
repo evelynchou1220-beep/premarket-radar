@@ -1,7 +1,7 @@
 // 程式版報告產生器（mode: auto）。只使用快照中的程式判定因子，不讀新聞。
 // 由 scripts/daily.mjs 在每個開盤日早上自動呼叫；AI 之後可依 CLAUDE.md §4 升級成 AI 完整版（mode: ai）。
 import { stringify } from 'yaml';
-import { closeScore, isScored } from '../../src/lib/scoring.mjs';
+import { closeScore, isScored, calibrated } from '../../src/lib/scoring.mjs';
 import { factorDef } from '../../src/lib/validate.mjs';
 
 // 每個因子在各種判定下的「影響機制」說明。內容需符合 CLAUDE.md §5.2（具體因果、不用空泛用語）。
@@ -142,7 +142,7 @@ export function buildAutoReport(s) {
     `這是**程式版**預測：只使用 ${factors.length} 個由程式依固定規則判定的技術、籌碼與國際因子，尚未納入關稅、聯準會、地緣政治、國安基金等新聞因子。` +
       (bull ? `多方最強的是${label(bull)}（${bull.data}）` : '沒有偏多因子') + '；' +
       (bear ? `空方最強的是${label(bear)}（${bear.data}）。` : '沒有偏空因子。') +
-      `總分 ${sc.score > 0 ? '+' : ''}${sc.score}／${sc.max}（比例 ${sc.ratio}），依公式判定為**${sc.verdict}**，信心度 ${sc.confidence}%。` +
+      `總分 ${sc.score > 0 ? '+' : ''}${sc.score}／${sc.max}（比例 ${sc.ratio}），依公式判定為**${sc.verdict}**（因子一致度 ${sc.confidence}%）；三年回測中同類預測的命中率約 ${calibrated(sc.verdict, sc.confidence)}%。` +
       (m.closedDays?.length ? `${md(m.basedOn)} 收盤後休市 ${m.closedDays.length} 天，期間的新聞需由 AI 完整版補上。` : ''),
     '',
     '## 開盤觀察重點',

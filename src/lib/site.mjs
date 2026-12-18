@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import factorConfig from '../data/factors.json' with { type: 'json' };
 import results from '../../data/results.json' with { type: 'json' };
-import { closeScore, programScore, flatBand, openScore } from './scoring.mjs';
+import { closeScore, programScore, flatBand, openScore, calibrated } from './scoring.mjs';
 export { isScored } from './scoring.mjs';
 import { validateGovBank, validateRecap, validateBrief } from './validate.mjs';
 
@@ -75,14 +75,18 @@ export async function getReports() {
       const snapshot = snapshots[r.id];
       const result = results[r.id] ?? null;
       const band = result?.band ?? flatBand(snapshot?.daily);
+      const program = programScore(snapshot?.hints, r.data.target);
+      const open = openScore(r.data.factors);
       return {
         ...r,
         snapshot,
         result,
         score: closeScore(r.data.factors, r.data.target),
-        program: programScore(snapshot?.hints, r.data.target), // 只用程式因子重算的判定，AI 完整版用來對照
+        program: { ...program, cal: calibrated(program.verdict, program.confidence) }, // 只用程式因子重算的判定，AI 完整版用來對照
         band, // 盤整範圍（%）
-        open: openScore(r.data.factors), // 開盤預測（開高／開低／平盤）
+        open: { ...open, cal: calibrated(open.verdict, open.confidence, 'open') }, // 開盤預測（開高／開低／平盤）
+        // 顯示用信心度：三年回測中同一組預測的實際命中率（data.confidence 是因子一致度，見 scoring.mjs calibrated）
+        cal: calibrated(r.data.verdict, r.data.confidence),
         openBand: result?.openBand ?? flatBand(snapshot?.daily, 'open'),
         void: Boolean(result?.void), // 預測日臨時休市，作廢
         // 資料完整：產生預測時已有前一晚的美股、ADR、夜盤（快照時序檢查通過）。在預測當下就決定，與結果無關（CLAUDE.md §7.2）

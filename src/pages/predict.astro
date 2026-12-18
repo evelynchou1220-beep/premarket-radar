@@ -75,9 +75,9 @@ const mark = (hit?: boolean) => (hit == null ? '' : hit ? '✔' : '✘');
                 </span>
                 {pendingDraft(r)
                   ? <span class="call flat pending" data-k="開盤">05:45 更新</span>
-                  : <span class:list={['call', verdictTone(r.open.verdict)]} data-k="開盤">{icon(r.open.verdict)} {r.open.label}<em class="num">{r.open.confidence}%</em></span>}
+                  : <span class:list={['call', verdictTone(r.open.verdict)]} data-k="開盤">{icon(r.open.verdict)} {r.open.label}<em class="num">{r.open.cal}%</em></span>}
                 <span class:list={['call', verdictTone(r.data.verdict)]} data-k="收盤">
-                  {icon(r.data.verdict)} {r.data.verdict}<em class="num">{r.data.confidence}%</em>
+                  {icon(r.data.verdict)} {r.data.verdict}<em class="num">{r.cal}%</em>
                 </span>
                 <span class="why small">
                   {f ? <><span class={signalTone(f.signal)}>{signalIcon(f.signal)}</span> {factorDefs[f.key].label}<span class="muted hide-sm">：{f.data}</span></> : <span class="muted">多空資訊不足</span>}

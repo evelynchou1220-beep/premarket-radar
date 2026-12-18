@@ -10,7 +10,7 @@ basedOn: 2026-11-11          # 最後收盤日 = 快照 meta.basedOn
 createdAt: 2026-11-12T07:40+08:00
 mode: ai                     # AI 寫的一律是 ai（AI 完整版）；auto 是排程產生的程式版，不要手寫
 verdict: 偏多                 # 偏多｜偏空｜盤整 —— 必須等於 npm run check 算出的結果
-confidence: 68               # 50～85 —— 必須等於 npm run check 算出的結果
+confidence: 68               # 因子一致度 50～85 —— 必須等於 npm run check 算出的結果（網站顯示的信心度另由校準表換算）
 summary: 一句話結論，30～60 字，要包含最關鍵的 1～2 個理由與數字
 # timingNote: 只有快照 timingOk 為 false 時才填，說明哪些資料不是最新的
 

@@ -24,18 +24,30 @@ const bars = [
 ];
 const gain = ai.rate != null && prog.rate != null ? r1(ai.rate - prog.rate) : null;
 
-// ② 信心度校準：報告上寫的信心度 vs 實際命中率
-const buckets = [[50, 60], [60, 70], [70, 80], [80, 101]].map(([lo, hi]) => {
-  const g = done.filter((r) => r.data.confidence >= lo && r.data.confidence < hi);
-  const hits = g.filter((r) => r.result.hit).length;
-  return { lo, hi, mid: (lo + Math.min(hi, 90)) / 2, n: g.length, hits, rate: g.length ? (hits / g.length) * 100 : null };
-}).filter((b) => b.n > 0);
-const maxN = Math.max(1, ...buckets.map((b) => b.n));
-// SVG 座標：x 軸信心度 50~90，y 軸命中率 0~100
-const W = 320, H = 200, L = 34, R = 10, T = 12, B = 28;
-const xs = (c: number) => L + ((c - 50) / 40) * (W - L - R);
+// ② 信心度校準：同一組預測，「原始一致度」與「校正後信心度」各自對上實際命中率
+const GROUPS = [
+  { id: 'flat', test: (v: string) => v === '盤整' },
+  { id: 'dir-low', test: (v: string, c: number) => v !== '盤整' && c < 75 },
+  { id: 'dir-mid', test: (v: string, c: number) => v !== '盤整' && c >= 75 && c < 80 },
+  { id: 'dir-high', test: (v: string, c: number) => v !== '盤整' && c >= 80 },
+];
+const groups = GROUPS.map((g) => {
+  const m = done.filter((r) => g.test(r.data.verdict, r.data.confidence));
+  if (!m.length) return null;
+  const hits = m.filter((r) => r.result.hit).length;
+  return {
+    n: m.length, hits, rate: (hits / m.length) * 100,
+    raw: m.reduce((a, r) => a + r.data.confidence, 0) / m.length,
+    cal: m.reduce((a, r) => a + r.cal, 0) / m.length,
+  };
+}).filter(Boolean) as { n: number; hits: number; rate: number; raw: number; cal: number }[];
+const maxN = Math.max(1, ...groups.map((b) => b.n));
+const meanGap = (k: 'raw' | 'cal') => Math.round(groups.reduce((a, g) => a + (g[k] - g.rate) * g.n, 0) / Math.max(1, done.length));
+// SVG 座標：x 軸寫的信心度 30~90，y 軸實際命中率 0~100
+const W = 320, H = 200, L = 34, R = 10, T = 12, B = 28, X0 = 30, X1 = 90;
+const xs = (c: number) => L + ((c - X0) / (X1 - X0)) * (W - L - R);
 const ys = (p: number) => T + (1 - p / 100) * (H - T - B);
-const linePts = buckets.map((b) => `${xs(b.mid).toFixed(1)},${ys(b.rate!).toFixed(1)}`).join(' ');
+const rad = (n: number) => 4 + 6 * Math.sqrt(n / maxN);
 
 // ③ AI 推翻程式結論的每一筆：誰對？
 const overrides = aiDone
@@ -80,27 +92,30 @@ const vt = (v: string) => (v === '偏多' ? 'up' : v === '偏空' ? 'down' : 'fl
       <span class="panel-title">信心度可信嗎？</span>
       <button type="button" class="info-dot" aria-label="說明" aria-expanded="false">ⓘ</button>
     </div>
-    <p class="note small muted" hidden>{"橫軸是報告寫的信心度，縱軸是那一組實際的命中率。虛線是理想情況：說 70% 就該中 70%。點越大代表筆數越多。點在虛線下方＝太有自信。"}</p>
-    <svg viewBox={`0 0 ${W} ${H}`} class="calib" role="img" aria-label="信心度與實際命中率對照">
+    <p class="note small muted" hidden>{"同一組預測畫兩個點：橙色是原本公式的一致度，藍色是依三年回測校正後顯示的信心度；縱軸都是這組在網站上的實際命中率。虛線是理想情況：說 60% 就該中 60%。點在虛線下方＝太有自信，點越大筆數越多。校準表見「判斷規則」頁。"}</p>
+    <div class="verdict-line">
+      <span class="num gapnum raw-c">高估 {meanGap('raw')}</span><span class="dim small">→</span>
+      <span class:list={['num gapnum', Math.abs(meanGap('cal')) <= 5 ? 'cal-c' : 'raw-c']}>{meanGap('cal') > 0 ? '高估 ' : '低估 '}{Math.abs(meanGap('cal'))}</span>
+      <span class="muted small">個百分點（校正前 → 後）</span>
+    </div>
+    <svg viewBox={`0 0 ${W} ${H}`} class="calib" role="img" aria-label="校正前後的信心度與實際命中率對照">
       {[0, 25, 50, 75, 100].map((p) => (
         <g>
           <line x1={L} x2={W - R} y1={ys(p)} y2={ys(p)} class="grid" />
           <text x={L - 6} y={ys(p) + 4} text-anchor="end" class="ax">{p}</text>
         </g>
       ))}
-      {[50, 60, 70, 80, 90].map((c) => <text x={xs(c)} y={H - 8} text-anchor="middle" class="ax">{c}</text>)}
-      <line x1={xs(50)} y1={ys(50)} x2={xs(90)} y2={ys(90)} class="ideal" />
-      <polyline points={linePts} class="real" />
-      {buckets.map((b) => (
+      {[30, 45, 60, 75, 90].map((c) => <text x={xs(c)} y={H - 8} text-anchor="middle" class="ax">{c}</text>)}
+      <line x1={xs(X0)} y1={ys(X0)} x2={xs(X1)} y2={ys(X1)} class="ideal" />
+      {groups.map((g) => (
         <g>
-          <circle cx={xs(b.mid)} cy={ys(b.rate!)} r={5 + 7 * Math.sqrt(b.n / maxN)} class:list={['dot', b.rate! < b.mid - 5 ? 'over' : 'ok']}>
-            <title>{`信心 ${b.lo}–${Math.min(b.hi, 100) - 1}%：${b.hits}/${b.n} 命中（${Math.round(b.rate!)}%）`}</title>
-          </circle>
-          <text x={xs(b.mid)} y={ys(b.rate!) - 14} text-anchor="middle" class="lbl num">{Math.round(b.rate!)}%</text>
+          <line x1={xs(g.raw)} x2={xs(g.cal)} y1={ys(g.rate)} y2={ys(g.rate)} class="shift" />
+          <circle cx={xs(g.raw)} cy={ys(g.rate)} r={rad(g.n)} class="dot-raw"><title>{`原始一致度約 ${Math.round(g.raw)}%：實際 ${g.hits}/${g.n} 命中（${Math.round(g.rate)}%）`}</title></circle>
+          <circle cx={xs(g.cal)} cy={ys(g.rate)} r={rad(g.n)} class="dot-cal"><title>{`校正後信心度約 ${Math.round(g.cal)}%：實際 ${g.hits}/${g.n} 命中（${Math.round(g.rate)}%）`}</title></circle>
         </g>
       ))}
     </svg>
-    <div class="legend small dim"><span class="lg ideal-lg"></span>理想<span class="lg real-lg"></span>實際<span class="dotlg over"></span>太有自信</div>
+    <div class="legend small dim"><span class="lg ideal-lg"></span>理想<span class="dotlg raw-bg"></span>原始一致度<span class="dotlg cal-bg"></span>校正後</div>
   </div>
 
   <div class="panel wide">
@@ -167,16 +182,18 @@ const vt = (v: string) => (v === '偏多' ? 'up' : v === '偏空' ? 'down' : 'fl
   .calib .grid { stroke: var(--line); stroke-width: 1; }
   .calib .ax { fill: var(--dim); font-size: 10px; }
   .calib .ideal { stroke: var(--muted); stroke-dasharray: 4 4; stroke-width: 1.5; }
-  .calib .real { fill: none; stroke: var(--info); stroke-width: 2; }
-  .calib .dot.ok { fill: var(--info); fill-opacity: .85; }
-  .calib .dot.over { fill: var(--accent); fill-opacity: .9; }
-  .calib .lbl { fill: var(--text); font-size: 11px; font-weight: 600; }
+  .calib .shift { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 3 3; }
+  .calib .dot-raw { fill: var(--accent); fill-opacity: .85; }
+  .calib .dot-cal { fill: var(--info); fill-opacity: .9; }
+  .gapnum { font-size: 20px; font-weight: 700; }
+  .raw-c { color: var(--accent); }
+  .cal-c { color: var(--info); }
   .legend { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
   .lg { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-left: 8px; }
   .ideal-lg { border-color: var(--muted); border-top-style: dashed; margin-left: 0; }
-  .real-lg { border-color: var(--info); }
   .dotlg { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 8px; }
-  .dotlg.over { background: var(--accent); }
+  .raw-bg { background: var(--accent); }
+  .cal-bg { background: var(--info); }
   .score { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0 12px; }
   .chip { padding: 3px 10px; border-radius: 999px; font-size: 13px; border: 1px solid var(--line-strong); }
   .chip.ai { color: var(--info); border-color: var(--info); }
