@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-27",
+  "version": "v1",
+  "judgedAt": "2026-12-18T17:21:03.251Z",
+  "items": {
+    "2026-11-27-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台指期夜盤漲跌幅小於 0.2%",
+          "reason": "快照台指期為 null（取得失敗），無夜盤漲跌幅可言，數字對不上"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "台股收盤後新台幣貶值，南亞外銷占比高",
+          "reason": "資料為新台幣升值 0.2%，reason 寫貶值；升值對外銷不利，方向寫反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-27-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台達電融資餘額變動小於 3%",
+          "reason": "快照融資 +3.18% 已超過 3%；另台指期資料取得失敗卻寫夜盤小於 0.2%"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "台股收盤後新台幣貶值，台達電外銷占比高",
+          "reason": "資料為新台幣升值 0.2%，reason 寫貶值；升值對外銷不利，方向寫反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-27-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台指期夜盤漲跌幅小於 0.2%",
+          "reason": "快照台指期為 null（取得失敗），無夜盤漲跌幅可言，數字對不上"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "台股收盤後新台幣貶值，鴻海外銷占比高",
+          "reason": "資料為新台幣升值 0.2%，reason 寫貶值；升值對外銷不利，方向寫反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-27-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台指期夜盤漲跌幅小於 0.2%",
+          "reason": "快照台指期為 null（取得失敗），無夜盤漲跌幅可言，數字對不上"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "台股收盤後新台幣貶值，台積電外銷占比高",
+          "reason": "資料為新台幣升值 0.2%，reason 寫貶值；升值對外銷不利，方向寫反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-27-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台指期夜盤漲跌幅小於 0.2%",
+          "reason": "快照台指期為 null（取得失敗），無夜盤漲跌幅可言，數字對不上"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "台股收盤後新台幣貶值，聯發科外銷占比高",
+          "reason": "資料為新台幣升值 0.2%，reason 寫貶值；升值對外銷不利，方向寫反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-27-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "日月光投控融資餘額變動小於 3%",
+          "reason": "快照融資 +4.38% 已超過 3%；另台指期資料取得失敗卻寫夜盤小於 0.2%"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "台股收盤後新台幣貶值，日月光投控外銷占比高",
+          "reason": "資料為新台幣升值 0.2%，reason 寫貶值；升值對外銷不利，方向寫反"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-11-27": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": false,
+          "quote": "法人研判最壞情況已過",
+          "reason": "第 4 則標題是法人觀點；第 3 則「AI 股暴跌拉高升息門檻」也是評論"
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：第 2 則 point 稱稅率高於 15% 才是新利空"
+        }
+      }
+    }
+  }
+}

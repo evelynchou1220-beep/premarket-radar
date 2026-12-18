@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-26",
+  "version": "v1",
+  "judgedAt": "2026-12-18T17:21:03.251Z",
+  "items": {
+    "2026-11-26-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 -11.39%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：關稅依據為華爾街日報報導的政策動向，屬事件報導非分析師看法"
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-26-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 -18.5%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：關稅依據為華爾街日報報導的政策動向，屬事件報導非分析師看法"
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-26-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：關稅稅率等新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-26-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台積電：融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 -6.33%，超過 3%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-26-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "聯發科：融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 -7.41%，超過 3%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-26-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "日月光投控：融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 -5.92%，超過 3%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-11-26": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：第 2 則 point 稱稅率與現行相同，偏空依據較弱"
+        }
+      }
+    },
+    "recap-2026-11-26": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 11/27 07:22 重抓的版本，晚於撰寫時間，原判不通過（盤後數據投信 212.1 億、合計 −151 億，文字寫 230.5、132.7）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-19",
+  "version": "v1",
+  "judgedAt": "2026-12-18T17:21:03.247Z",
+  "items": {
+    "2026-11-19-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（FOMC 日期 10/28 vs 10/29）"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-19-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：RSI 29.5 寫「沒有超賣訊號」，依規則門檻而定"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-19-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "外資連 3 日賣超 7,150 張，隔夜與籌碼同向偏空",
+          "reason": "外資為參考不計分因子，卻列為偏空結論的主要理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "12/8～9 聯準會會議前，任何官員的升息談話",
+          "reason": "三點各檔逐字相同，無本檔價位或個股事件，屬套話"
+        }
+      }
+    },
+    "2026-11-19-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "投信買超 3,383 張與營收年增 59.7% 抵銷，判盤整",
+          "reason": "投信、營收為參考不計分因子，卻當成判盤整的主要理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "12/8～9 聯準會會議前，任何官員的升息談話",
+          "reason": "三點各檔逐字相同，無本檔價位或個股事件，屬套話"
+        }
+      }
+    },
+    "2026-11-19-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "聯發科收盤在月線之下",
+          "reason": "快照收盤 3940 高於 MA20 3887.75，應在月線之上"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "外資賣超與夜盤走弱壓抑開盤",
+          "reason": "外資為參考不計分因子，卻列為綜合判斷的主要理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "12/8～9 聯準會會議前，任何官員的升息談話",
+          "reason": "三點各檔逐字相同，無本檔價位或個股事件，屬套話"
+        }
+      }
+    },
+    "2026-11-19-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額 +3.85%，超過 3%"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "12/8～9 聯準會會議前，任何官員的升息談話",
+          "reason": "三點各檔逐字相同，無本檔價位或個股事件，屬套話"
+        }
+      }
+    },
+    "brief-2026-11-19": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：第 2 則標題「國安糖漿失靈？」為設問，但主體為已發生事實"
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "recap-2026-11-19": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 11/20 05:47 重抓的版本，晚於撰寫時間，原判不通過（盤後數據投信買超 43.9 億、三大法人合計 −432.3 億，文字寫 15.1）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

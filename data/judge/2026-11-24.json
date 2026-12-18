@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-24",
+  "version": "v1",
+  "judgedAt": "2026-12-18T17:21:03.250Z",
+  "items": {
+    "2026-11-24-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額 +15.08%，與「小於 3%」矛盾；另南亞無 ADR 資料，內文卻稱 ADR 大漲"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-24-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額 +21.54%，與「小於 3%」矛盾；另台達電無 ADR 資料，內文卻稱 ADR 大漲"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-24-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台指期夜盤與美股、ADR 全面大漲",
+          "reason": "鴻海快照沒有 ADR 資料（計分因子也無 ADR），內文卻寫 ADR 大漲"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-24-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額 +4.05%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-24-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 +12.43%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-24-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%",
+          "reason": "快照融資餘額變動 +5.35%，與「小於 3%」矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-11-24": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "recap-2026-11-24": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 11/25 05:47 重抓的版本，晚於撰寫時間，原判不通過（盤後數據投信買超 97.6 億、匯率 32.953，文字寫 84 億、32.93）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：台達電 +9.6% 依升降單位應為漲停價 1,085"
+        }
+      }
+    }
+  }
+}

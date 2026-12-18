@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-30",
+  "version": "v1",
+  "judgedAt": "2026-12-18T17:21:03.251Z",
+  "items": {
+    "2026-11-30-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（5,000 億、2 月 15%）"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "外資期貨淨空單 107,503 口，若開盤後外資現貨續賣",
+          "reason": "三點為六檔共用的大盤風險，無針對本檔的價位或事件"
+        }
+      }
+    },
+    "2026-11-30-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（5,000 億、2 月 15%）"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：綜合判斷首句提及參考因子長下影線，但結論依計分因子"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "外資期貨淨空單 107,503 口，若開盤後外資現貨續賣",
+          "reason": "三點為六檔共用的大盤風險，無針對本檔的價位或事件"
+        }
+      }
+    },
+    "2026-11-30-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（5,000 億、2 月 15%）"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "外資期貨淨空單 107,503 口，若開盤後外資現貨續賣",
+          "reason": "三點為六檔共用的大盤風險，無針對本檔的價位或事件"
+        }
+      }
+    },
+    "2026-11-30-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（5,000 億、2 月 15%）"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：summary 稱參考因子外資賣超為主要壓力，僅作反方提及"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "外資期貨淨空單 107,503 口，若開盤後外資現貨續賣",
+          "reason": "三點為六檔共用的大盤風險，無針對本檔的價位或事件"
+        }
+      }
+    },
+    "2026-11-30-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%，籌碼結構沒有明顯變化",
+          "reason": "快照融資 11,560→11,186 張為 -3.24%，超過 3%"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "外資期貨淨空單 107,503 口，若開盤後外資現貨續賣",
+          "reason": "三點為六檔共用的大盤風險，無針對本檔的價位或事件"
+        }
+      }
+    },
+    "2026-11-30-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對（5,000 億、2 月 15%）"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：外資賣超僅占成交量 1% 卻寫「比重高」"
+        },
+        "J5": {
+          "pass": false,
+          "quote": "外資期貨淨空單 107,503 口，若開盤後外資現貨續賣",
+          "reason": "三點為六檔共用的大盤風險，無針對本檔的價位或事件"
+        }
+      }
+    },
+    "brief-2026-11-30": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：第 3 則為傳聞計畫，屬中性"
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "recap-2026-11-30": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 12/01 05:49 重抓的版本，晚於撰寫時間，原判不通過（盤後數據投信 124.4 億、合計 536.8 億，文字寫 116 億、528.）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

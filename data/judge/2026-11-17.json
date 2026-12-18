@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-17",
+  "version": "v1",
+  "judgedAt": "2026-12-18T17:21:03.247Z",
+  "items": {
+    "2026-11-17-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "費半 -5.28% 與外資賣超 2.3 萬張偏空",
+          "reason": "summary 把參考因子外資賣超並列為主要偏空理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：南亞非記憶體廠，稱含記憶體題材略牽強"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-17-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "費半 -5.28%、外資賣超 3,244 張偏空",
+          "reason": "summary 把參考因子外資賣超並列為主要偏空理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-17-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「六檔中賣壓最集中」需跨檔資料，無法核對"
+        },
+        "J2": {
+          "pass": false,
+          "quote": "費半 -5.28% 拖累，外資賣超 2.9 萬張",
+          "reason": "summary 把參考因子外資賣超並列為主要理由"
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-17-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「外資調節的首要標的」需跨檔資料，無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-11-17-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：「力道比台積電、鴻海小」他檔數字不在檢查包"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點各檔共用，但含當日 -6% 與輝達事件"
+        }
+      }
+    },
+    "2026-11-17-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "近 5 日累計 11,304 張，占成交量 19.8%",
+          "reason": "19.8% 是 11/16 單日賣超 4,372 張的占比，不是 5 日累計"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：反方論點各檔共用，但含當日 -6% 與輝達事件"
+        }
+      }
+    },
+    "brief-2026-11-17": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": false,
+          "quote": "輝達衝擊續燒，台股恐再測 38K",
+          "reason": "「恐再測 38K」是對後市的預測，不是已發生的事實"
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：第 2 則標題為大跌，偏多僅靠 point 的護盤說法"
+        }
+      }
+    },
+    "recap-2026-11-17": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：檢查用的盤後數據是 11/18 05:46 重抓的版本，晚於撰寫時間，原判不通過（盤後數據投信 −38.2 億、合計 −576.1 億，文字寫 −9.3、−547）不採計"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}
