@@ -3,6 +3,7 @@
 // 兩種命中率：程式版（每份報告都能由快照重算，樣本最多）與 AI 完整版（有讀新聞的報告）。
 import Base from '../layouts/Base.astro';
 import VerdictBadge from '../components/VerdictBadge.astro';
+import AiScoreboard from '../components/AiScoreboard.astro';
 import { getReports, stats, rateText, url, md, weekday, pct, tone, verdictTone, MODE_LABEL } from '../lib/site.mjs';
 
 const all = await getReports();
@@ -36,6 +37,7 @@ const days = [...new Set(all.map((r) => r.data.target))].map((date) => {
 ---
 <Base title="預測戰績" active="record">
   <h1>預測戰績</h1>
+  <AiScoreboard reports={reports} />
   <p class="muted">每份預測在預測日收盤後，以證交所官方收盤價對答案。判定方式：每檔股票依近 20 日波動算出「盤整範圍」（近 20 日每日漲跌幅中位數的一半，最低 ±0.5%），收盤漲跌超過範圍為「偏多」或「偏空」，在範圍內為「盤整」；和預測相同就算命中。預測日若臨時休市（例如颱風），該預測作廢、不列入統計。</p>
 
   <section class="grid grid-3 section">

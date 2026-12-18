@@ -1,0 +1,198 @@
+---
+// 戰績儀表板：檢驗「AI 讀新聞」有沒有讓預測更準、信心度可不可信。
+// 全部由 data/results.json 在建置時計算，不呼叫 AI；每天對答案後自動更新。
+import { stats, url, md } from '../lib/site.mjs';
+
+interface Props { reports: any[] }
+const { reports } = Astro.props;
+
+const done = reports.filter((r) => r.result && !r.void);
+const aiDone = done.filter((r) => r.data.mode === 'ai');
+
+// ① AI 有沒有加分：同一批 AI 報告，比較 AI 結論、只用程式因子的結論、兩條基準線
+const ai = stats(aiDone);
+const prog = stats(aiDone, 'program');
+const actualCount: Record<string, number> = {};
+aiDone.forEach((r) => (actualCount[r.result.actual] = (actualCount[r.result.actual] ?? 0) + 1));
+const [modeActual, modeN] = Object.entries(actualCount).sort((a, b) => b[1] - a[1])[0] ?? ['—', 0];
+const r1 = (n: number) => Math.round(n * 10) / 10;
+const baseline = aiDone.length ? r1((modeN / aiDone.length) * 100) : null;
+const bars = [
+  { label: 'AI 完整版', sub: '程式因子＋讀新聞', rate: ai.rate, hits: ai.hits, n: ai.verified, cls: 'ai' },
+  { label: '程式版', sub: '同一批，不讀新聞', rate: prog.rate, hits: prog.hits, n: prog.verified, cls: 'prog' },
+  { label: `永遠猜「${modeActual}」`, sub: '事後看最常見的結果', rate: baseline, hits: modeN, n: aiDone.length, cls: 'base' },
+  { label: '亂猜', sub: '三選一', rate: 33.3, hits: null, n: null, cls: 'base' },
+];
+const gain = ai.rate != null && prog.rate != null ? r1(ai.rate - prog.rate) : null;
+
+// ② 信心度校準：報告上寫的信心度 vs 實際命中率
+const buckets = [[50, 60], [60, 70], [70, 80], [80, 101]].map(([lo, hi]) => {
+  const g = done.filter((r) => r.data.confidence >= lo && r.data.confidence < hi);
+  const hits = g.filter((r) => r.result.hit).length;
+  return { lo, hi, mid: (lo + Math.min(hi, 90)) / 2, n: g.length, hits, rate: g.length ? (hits / g.length) * 100 : null };
+}).filter((b) => b.n > 0);
+const maxN = Math.max(1, ...buckets.map((b) => b.n));
+// SVG 座標：x 軸信心度 50~90，y 軸命中率 0~100
+const W = 320, H = 200, L = 34, R = 10, T = 12, B = 28;
+const xs = (c: number) => L + ((c - 50) / 40) * (W - L - R);
+const ys = (p: number) => T + (1 - p / 100) * (H - T - B);
+const linePts = buckets.map((b) => `${xs(b.mid).toFixed(1)},${ys(b.rate!).toFixed(1)}`).join(' ');
+
+// ③ AI 推翻程式結論的每一筆：誰對？
+const overrides = aiDone
+  .filter((r) => r.data.verdict !== r.program.verdict)
+  .sort((a, b) => b.data.target.localeCompare(a.data.target));
+const aiWin = overrides.filter((r) => r.result.hit && !r.result.programHit).length;
+const progWin = overrides.filter((r) => !r.result.hit && r.result.programHit).length;
+const bothMiss = overrides.filter((r) => !r.result.hit && !r.result.programHit).length;
+const icon = (v: string) => ({ 偏多: '▲', 偏空: '▼', 盤整: '◆' })[v] ?? '';
+const vt = (v: string) => (v === '偏多' ? 'up' : v === '偏空' ? 'down' : 'flat');
+---
+<section class="board section">
+  <div class="panel">
+    <div class="head">
+      <span class="panel-title">AI 讀新聞，有比較準嗎？</span>
+      <button type="button" class="info-dot" aria-label="說明" aria-expanded="false">ⓘ</button>
+    </div>
+    <p class="note small muted" hidden>只比較有 AI 完整版的 {ai.verified} 筆預測。程式版是同一份報告「只用程式因子」重算的結論，所以兩者看的是同一天、同一檔。「永遠猜」是事後才知道的最常見結果，只當參考線。</p>
+    <div class="verdict-line">
+      {gain != null && (
+        <span class:list={['delta', gain > 2 ? 'good' : gain < -2 ? 'bad' : 'even']}>
+          {gain > 0 ? '+' : ''}{gain} 個百分點
+        </span>
+      )}
+      <span class="muted small">AI 相對程式版</span>
+    </div>
+    <div class="bars">
+      {bars.map((b) => (
+        <div class="bar-row">
+          <div class="bar-label"><b>{b.label}</b><span class="dim small">{b.sub}</span></div>
+          <div class="track">
+            <div class:list={['fill', b.cls]} style={`width:${b.rate ?? 0}%`}></div>
+            <span class="num val">{b.rate ?? '—'}%{b.n != null && <span class="dim small"> {b.hits}/{b.n}</span>}</span>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="head">
+      <span class="panel-title">信心度可信嗎？</span>
+      <button type="button" class="info-dot" aria-label="說明" aria-expanded="false">ⓘ</button>
+    </div>
+    <p class="note small muted" hidden>{"橫軸是報告寫的信心度，縱軸是那一組實際的命中率。虛線是理想情況：說 70% 就該中 70%。點越大代表筆數越多。點在虛線下方＝太有自信。"}</p>
+    <svg viewBox={`0 0 ${W} ${H}`} class="calib" role="img" aria-label="信心度與實際命中率對照">
+      {[0, 25, 50, 75, 100].map((p) => (
+        <g>
+          <line x1={L} x2={W - R} y1={ys(p)} y2={ys(p)} class="grid" />
+          <text x={L - 6} y={ys(p) + 4} text-anchor="end" class="ax">{p}</text>
+        </g>
+      ))}
+      {[50, 60, 70, 80, 90].map((c) => <text x={xs(c)} y={H - 8} text-anchor="middle" class="ax">{c}</text>)}
+      <line x1={xs(50)} y1={ys(50)} x2={xs(90)} y2={ys(90)} class="ideal" />
+      <line x1={xs(50)} x2={xs(90)} y1={ys(33.3)} y2={ys(33.3)} class="guess" />
+      <text x={xs(90)} y={ys(33.3) - 4} text-anchor="end" class="ax">亂猜</text>
+      <polyline points={linePts} class="real" />
+      {buckets.map((b) => (
+        <g>
+          <circle cx={xs(b.mid)} cy={ys(b.rate!)} r={5 + 7 * Math.sqrt(b.n / maxN)} class:list={['dot', b.rate! < b.mid - 5 ? 'over' : 'ok']}>
+            <title>{`信心 ${b.lo}–${Math.min(b.hi, 100) - 1}%：${b.hits}/${b.n} 命中（${Math.round(b.rate!)}%）`}</title>
+          </circle>
+          <text x={xs(b.mid)} y={ys(b.rate!) - 14} text-anchor="middle" class="lbl num">{Math.round(b.rate!)}%</text>
+        </g>
+      ))}
+    </svg>
+    <div class="legend small dim"><span class="lg ideal-lg"></span>理想<span class="lg real-lg"></span>實際<span class="dotlg over"></span>太有自信</div>
+  </div>
+
+  <div class="panel wide">
+    <div class="head">
+      <span class="panel-title">AI 推翻程式的 {overrides.length} 次</span>
+      <button type="button" class="info-dot" aria-label="說明" aria-expanded="false">ⓘ</button>
+    </div>
+    <p class="note small muted" hidden>{"AI 讀了新聞後，結論和程式版不同的報告。點卡片看當天的報告與新聞。"}</p>
+    <div class="score">
+      <span class="chip ai">AI 對 <b class="num">{aiWin}</b></span>
+      <span class="chip prog">程式對 <b class="num">{progWin}</b></span>
+      <span class="chip miss">都錯 <b class="num">{bothMiss}</b></span>
+      <span class="dim small">／共 {aiDone.length} 份 AI 報告</span>
+    </div>
+    <div class="cards">
+      {overrides.map((r) => {
+        const win = r.result.hit && !r.result.programHit ? 'ai' : !r.result.hit && r.result.programHit ? 'prog' : 'miss';
+        return (
+          <a class:list={['ocard', win]} href={url(`reports/${r.id}`)}>
+            <div class="o-top"><b>{r.data.name}</b><span class="dim small num">{md(r.data.target)}</span></div>
+            <div class="o-row"><span class="who">AI</span><span class:list={['v', vt(r.data.verdict)]}>{icon(r.data.verdict)}{r.data.verdict}</span>{r.result.hit ? '✔' : '✘'}</div>
+            <div class="o-row"><span class="who">程式</span><span class:list={['v', vt(r.program.verdict)]}>{icon(r.program.verdict)}{r.program.verdict}</span>{r.result.programHit ? '✔' : '✘'}</div>
+            <div class="o-row dim small"><span class="who">實際</span><span class:list={['v', vt(r.result.actual)]}>{icon(r.result.actual)}{r.result.actual}</span></div>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.board .info-dot').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const note = btn.closest('.panel')?.querySelector('.note');
+      if (!note) return;
+      note.hidden = !note.hidden;
+      btn.setAttribute('aria-expanded', String(!note.hidden));
+    });
+  });
+</script>
+
+<style>
+  .board { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
+  .board .wide { grid-column: 1 / -1; }
+  @media (max-width: 760px) { .board { grid-template-columns: 1fr; } }
+  .head { display: flex; justify-content: space-between; align-items: center; }
+  .note { margin: 8px 0 0; padding: 8px 10px; background: var(--panel-2); border-radius: var(--radius-sm); line-height: 1.6; }
+  .info-dot { cursor: pointer; background: none; padding: 0; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 50%; width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
+  .verdict-line { display: flex; align-items: baseline; gap: 8px; margin: 6px 0 12px; }
+  .delta { font-size: 26px; font-weight: 700; font-family: var(--mono); }
+  .delta.even { color: var(--flat); }
+  .delta.good { color: var(--info); }
+  .delta.bad { color: var(--accent); }
+  .bars { display: grid; gap: 10px; }
+  .bar-row { display: grid; grid-template-columns: 130px 1fr; gap: 10px; align-items: center; }
+  .bar-label { display: flex; flex-direction: column; line-height: 1.25; font-size: 14px; }
+  .track { position: relative; height: 26px; background: var(--panel-2); border-radius: var(--radius-sm); overflow: hidden; }
+  .fill { height: 100%; border-radius: var(--radius-sm); }
+  .fill.ai { background: var(--info); }
+  .fill.prog { background: var(--flat); }
+  .fill.base { background: var(--line-strong); }
+  .val { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font-size: 14px; font-weight: 600; }
+  .calib { width: 100%; height: auto; display: block; margin-top: 6px; }
+  .calib .grid { stroke: var(--line); stroke-width: 1; }
+  .calib .ax { fill: var(--dim); font-size: 10px; }
+  .calib .ideal { stroke: var(--muted); stroke-dasharray: 4 4; stroke-width: 1.5; }
+  .calib .guess { stroke: var(--line-strong); stroke-dasharray: 2 3; }
+  .calib .real { fill: none; stroke: var(--info); stroke-width: 2; }
+  .calib .dot.ok { fill: var(--info); fill-opacity: .85; }
+  .calib .dot.over { fill: var(--accent); fill-opacity: .9; }
+  .calib .lbl { fill: var(--text); font-size: 11px; font-weight: 600; }
+  .legend { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+  .lg { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-left: 8px; }
+  .ideal-lg { border-color: var(--muted); border-top-style: dashed; margin-left: 0; }
+  .real-lg { border-color: var(--info); }
+  .dotlg { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 8px; }
+  .dotlg.over { background: var(--accent); }
+  .score { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0 12px; }
+  .chip { padding: 3px 10px; border-radius: 999px; font-size: 13px; border: 1px solid var(--line-strong); }
+  .chip.ai { color: var(--info); border-color: var(--info); }
+  .chip.prog { color: var(--flat); }
+  .chip.miss { color: var(--dim); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .ocard { display: block; background: var(--panel-2); border: 1px solid var(--line); border-left: 3px solid var(--line-strong); border-radius: 0; padding: 8px 10px; color: var(--text); }
+  .ocard:hover { text-decoration: none; border-color: var(--line-strong); }
+  .ocard.ai { border-left-color: var(--info); }
+  .ocard.prog { border-left-color: var(--flat); }
+  .o-top { display: flex; justify-content: space-between; margin-bottom: 4px; }
+  .o-row { display: grid; grid-template-columns: 34px 1fr auto; font-size: 13px; align-items: center; }
+  .who { color: var(--muted); font-size: 12px; }
+  .v { font-weight: 700; }
+</style>
