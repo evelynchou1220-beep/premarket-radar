@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "version": "v1",
-  "judgedAt": "2026-12-20T23:23:27.287Z",
+  "judgedAt": "2026-12-21T09:35:35.870Z",
   "items": {
     "2026-12-21-1303": {
       "kind": "report",
@@ -39,7 +39,7 @@
         "J1": {
           "pass": true,
           "quote": "",
-          "reason": ""
+          "reason": "不確定：「處置股觀察名單」無法由標題「選逾90天」核對"
         },
         "J2": {
           "pass": true,
@@ -159,7 +159,7 @@
         "J1": {
           "pass": false,
           "quote": "融資餘額變動小於 3%",
-          "reason": "資料融資餘額 -3.46%，絕對值超過 3%，與理由矛盾"
+          "reason": "資料融資餘額 -3.46%，超過 3%，與文字矛盾"
         },
         "J2": {
           "pass": true,
@@ -192,6 +192,26 @@
           "reason": ""
         },
         "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "recap-2026-12-21": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": false,
+          "quote": "成交值約 7,250 億元",
+          "reason": "盤後數據與附的新聞標題中都找不到成交值"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
           "pass": true,
           "quote": "",
           "reason": ""
