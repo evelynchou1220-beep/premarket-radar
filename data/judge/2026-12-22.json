@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-22",
+  "version": "v1",
+  "judgedAt": "2026-12-21T23:22:53.128Z",
+  "items": {
+    "2026-12-22-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "融資餘額變動小於 3%，籌碼結構沒有明顯變化",
+          "reason": "融資餘額 +3.12%，大於 3%，與 reason 矛盾"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司事件：法說會、月營收公布、除權息前後",
+          "reason": "三點都是任何股票通用的套話，沒有針對這檔的價位、數字或事件"
+        }
+      }
+    },
+    "2026-12-22-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "外資買超占成交量比重高，代表國際資金加碼",
+          "reason": "外資買超僅占成交量 1.5%，不能說比重高，因果說不通"
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司事件：法說會、月營收公布、除權息前後",
+          "reason": "三點都是任何股票通用的套話，沒有針對這檔的價位、數字或事件"
+        }
+      }
+    },
+    "2026-12-22-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司事件：法說會、月營收公布、除權息前後",
+          "reason": "三點都是任何股票通用的套話，沒有針對這檔的價位、數字或事件"
+        }
+      }
+    },
+    "2026-12-22-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司事件：法說會、月營收公布、除權息前後",
+          "reason": "三點都是任何股票通用的套話，沒有針對這檔的價位、數字或事件"
+        }
+      }
+    },
+    "2026-12-22-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司事件：法說會、月營收公布、除權息前後",
+          "reason": "三點都是任何股票通用的套話，沒有針對這檔的價位、數字或事件"
+        }
+      }
+    },
+    "2026-12-22-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": false,
+          "quote": "公司事件：法說會、月營收公布、除權息前後",
+          "reason": "三點都是任何股票通用的套話，沒有針對這檔的價位、數字或事件"
+        }
+      }
+    },
+    "brief-2026-12-22": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}
