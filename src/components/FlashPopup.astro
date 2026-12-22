@@ -37,8 +37,8 @@ const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|
         </ul>
         {call && <div class:list={['flash-call', callTone]}><span>開盤預測</span><strong>{call}</strong></div>}
         <div class="flash-foot">
-          <a class="flash-go" href={url('predict')} data-close>看今天的預測 →</a>
-          <button class="flash-skip" type="button" data-hide>今天不再顯示</button>
+          <a class="flash-go" href={url('predict')} data-go>看今天的預測 →</a>
+          <label class="flash-skip"><input type="checkbox" id="flash-hide" /> 今天不再顯示</label>
         </div>
       </article>
     </div>
@@ -56,12 +56,18 @@ const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|
     const set = (s: Storage | undefined, k: string, v: string) => { try { s?.setItem(k, v); } catch {} };
     const ls = (() => { try { return localStorage; } catch { return undefined; } })();
     const ss = (() => { try { return sessionStorage; } catch { return undefined; } })();
-    if (date === today && beforeOpen && get(ls, 'flash-hide') !== date && get(ss, 'flash-closed') !== date) {
-      const close = () => { box.hidden = true; set(ss, 'flash-closed', date!); document.removeEventListener('keydown', onKey); };
+    // 每次打開網站都跳出；只有勾「今天不再顯示」再關掉，當天才不再跳。
+    // 例外：按「看今天的預測」進到預測頁的那一次不跳（剛看完快報）。
+    const fromGo = get(ss, 'flash-go') === date;
+    try { ss?.removeItem('flash-go'); } catch {}
+    if (date === today && beforeOpen && get(ls, 'flash-hide') !== date && !fromGo) {
+      const hide = box.querySelector('#flash-hide') as HTMLInputElement | null;
+      const remember = () => { if (hide?.checked) set(ls, 'flash-hide', date!); };
+      const close = () => { remember(); box.hidden = true; document.removeEventListener('keydown', onKey); };
       const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') close(); };
       box.hidden = false;
       box.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', close));
-      box.querySelector('[data-hide]')?.addEventListener('click', () => { set(ls, 'flash-hide', date!); close(); });
+      box.querySelector('[data-go]')?.addEventListener('click', () => { remember(); set(ss, 'flash-go', date!); });
       box.addEventListener('click', (e) => { if (e.target === box) close(); });
       document.addEventListener('keydown', onKey);
       (box.querySelector('.flash-go') as HTMLElement | null)?.focus();
@@ -97,6 +103,7 @@ const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|
   .flash-foot { padding: 16px 18px 18px; }
   .flash-go { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 12px; font-size: 17px; font-weight: 700; background: var(--accent); color: var(--bg); text-decoration: none; }
   .flash-go:hover { filter: brightness(1.08); text-decoration: none; }
-  .flash-skip { display: block; margin: 8px auto 0; min-height: 36px; border: 0; background: none; color: var(--dim); font: inherit; font-size: 14px; cursor: pointer; }
-  .flash-skip:hover { color: var(--muted); }
+  .flash-skip { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; min-height: 36px; color: var(--muted); font-size: 14px; cursor: pointer; user-select: none; }
+  .flash-skip input { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; }
+  .flash-skip:hover { color: var(--text); }
 </style>
