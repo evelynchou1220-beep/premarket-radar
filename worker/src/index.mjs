@@ -40,9 +40,12 @@ async function overLimit(req, env) {
 }
 
 async function ask(env, model, messages) {
-  const out = await env.AI.run(model, { messages, max_tokens: 700, temperature: 0.2 });
+  // 這些開源模型預設會先「思考」，會把字數額度用光：關閉思考模式，並留足夠長度
+  const out = await env.AI.run(model, { messages, max_tokens: 1500, temperature: 0.2, chat_template_kwargs: { enable_thinking: false } });
   const text = out?.response ?? out?.choices?.[0]?.message?.content ?? '';
-  return String(text).replace(/<think>[\s\S]*?<\/think>/g, '').trim();
+  const clean = String(text).replace(/<think>[\s\S]*?<\/think>/g, '').trim();
+  if (!clean) throw new Error(`空白回應（${out?.choices?.[0]?.finish_reason ?? '?'}）`);
+  return clean;
 }
 
 export default {
@@ -67,14 +70,16 @@ export default {
     const context = hits.map((c, i) => `【資料 ${i + 1}】${c.title}\n${c.text}`).join('\n\n');
     const messages = [
       { role: 'system', content: SYSTEM },
-      { role: 'user', content: `資料：\n${context}\n\n問題：${q}\n/no_think` },
+      { role: 'user', content: `網站最新的預測日是 ${prep.latest}（${Number(prep.latest.slice(5, 7))}/${Number(prep.latest.slice(8))}）；使用者說「今天」就是指這一天，「昨天」指前一個交易日。\n\n資料：\n${context}\n\n問題：${q}` },
     ];
+    const errors = [];
     for (const model of [env.MODEL, env.FALLBACK_MODEL]) {
       try {
         const answer = await ask(env, model, messages);
         if (answer) return json({ answer, sources, model }, 200, cors);
-      } catch (e) { console.log(`${model} 失敗：${e.message}`); }
+        errors.push(`${model}：空白回應`);
+      } catch (e) { errors.push(`${model}：${String(e.message).slice(0, 200)}`); }
     }
-    return json({ answer: null, sources }, 200, cors); // 額度用完或模型失敗：只回相關段落
+    return json({ answer: null, sources, errors }, 200, cors); // 額度用完或模型失敗：只回相關段落
   },
 };
