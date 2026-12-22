@@ -1,8 +1,16 @@
 {
  "news": {
-  "fetchedAt": "2026-12-22T15:47:55.010Z",
+  "fetchedAt": "2026-12-22T21:47:21.156Z",
   "since": "2026-12-22T13:30+08:00",
   "stock": [
+   {
+    "title": "深夜11點半看見華邦電、南亞科止跌訊號！記憶體還能買？杜金龍操作策略：套牢別亂賣，1招降成本",
+    "source": "今周刊",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNkdvYzA1NGZpN0FRWURCamJUeVZ3UVdzQWFBd0FjYWYxX2dfTmtmTnlDMjdvdEpQb2dVMmp1MGRJaVlJemZIMmpGS2xPMmhMR3h3THJHQ3I3NGFlY2V6YmQxUzE2dE9DaURNQVpfZnk2SXNCaktHWEg5bFlWSGxwcA?oc=5",
+    "time": "2026-12-22T16:31:44.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "目標價250元！南亞上AI高速運算商機獲力挺「這檔金融」遭0056換股剔除仍獲外資狂掃38萬張奪冠",
     "source": "Yahoo股市",
@@ -16,6 +24,14 @@
     "source": "優分析 UAnalyze",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBOTN2V3hNZnA4Q2EzdmxtTTNEUkFuRHBtOG1lN0NBSjl0c3ZHMG1zMDJ2OTZVdmFSSzJ1T3N1SEVCLXROOW1nd3dQVkdfVTFqVmtSSUxn?oc=5",
     "time": "2026-12-22T09:55:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "南亞、台塑化、台塑、台化…台塑四寶股價回檔選誰？一票外資選它「目標價曝光」，連外資都連3天買超",
+    "source": "今周刊",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWhDT0dUbl9hUWNhTjVWZjBWTkpMdnZGNk5qek9GdmI3ZWxxSFZueV9TVnVpZ1RLT1czSzc3TVNwTjNFbFNuSHg5M084WUtnb21jNUgxSEswTzhUT1lPbWktU0pTSXlXZ1lhQVE4TGlicUNfQXptYVBGVTE1WEFUNg?oc=5",
+    "time": "2026-12-22T09:45:00.000Z",
     "tags": [],
     "trusted": false
    },
@@ -58,6 +74,16 @@
     "trusted": true
    },
    {
+    "title": "中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNQzN1emxVcXdndnB2enJZRm85NWhqLTFVem02NU9xcDM1enZqU1pZX29XajVkT2NNcVZSYVBKWG40ZDZHeWN0Y3RVenlWRURHeVBtNWt2cEJnWGYwamRjTURGVXEzVlNrTjJKYkxJdGZ2WGkzNXF5X1RfaHA0NWZKa3FHOHFKR0tvaGd3VWlCTXZOTUhnYUxlMVVxVEhlRjhGTzNlZVdabFBkdy14TXhqcEJ4cGZvWXFHeEdrRjR0ZlQtOHF2eHhxcWt6T2xiUlBtSE5YT2gyckgybVA4V3FKM2o0SzJWQWtBWC1sQ3ZZQ2tLdjE5ZURPNGtEbGgyUXhIUk93czVGOUx4ZmNuYlVnbEQ0R1oxQ3N4TW4wV1RKbXR5NENQM1dWYmlzc3Vkc0hVcTE1X1VsTnowZVN5Qi1fSDdxWTYzSVpEVy1oUXgzUmVNb09OVWc0QnQ1RkQ0WGtVQUpZSnRtQkRidUxKQ2hya1RUa2xGVUpPS3hDQllOenFyaTdGX0dfTWYxTmQ0VFVmNTBfVUpEbUpYNlBHQUdicTJ0VE5YOVA3Uks4TGsxVTlQQ2p0VUVzM3RpblhUWjREZWNaelRxNA?oc=5",
+    "time": "2026-12-22T14:50:02.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
     "title": "美國眾院通過晶片出口管制法案 美股三大指數開盤走低",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQSDFLdFBDb2pVbnJ4Y2h1Mk1iNGMxVVFXZjBPS1dabzhOV2pyX2lFcUFzbnZXUHB3VUxrZGlGZ1R2VnZiWVIzU00yMERPVHJTV1gxWG5oWnI0NWtEaXBZVnNfSWVGektkUlNRQmRNdjhWbFVVd2VBWW9UdWR4eWpXc0JOLTFqVGMtRUx5ZlE5YzAxUGhZR3JoNGFzd2V2Q1FqNUNxTmluMVJuN2Y0Uk1YOWFZQUpYdVdrXzBHQ3BPMkNTaFRZNWZib00zTTNkYTRqU0hrNFN5d1NpczJHQkNyd3VsZE5vOHhhc0RkX0UyYVVFRFpQSVhZaVhYbmxCMlFYeE1KSElYM2RBTHBSMHRXZmk3SDk5Z0hoX19oNUFHa0NCVDJTaGFTNHRfTmFXR0lBLVNPUjBNd3FtSE5jOEktVm9wbFhBSTRvUzF3djlLX2ctM0lZS1Faa2NDYXhVTm1TSzBoQ1hSdWsyM2ZsZGFEbXRnclVrRE1HZDBwdQ?oc=5",
@@ -68,12 +94,14 @@
     "trusted": false
    },
    {
-    "title": "台股挫咧等 晶片管制法案恐慌 那指期貨重挫 台指期狂瀉逾800點",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50b2wxSkQyQUZsNWFBZnJ1Z3ZaS21UOWVwVDREZkI3MWg0RklodFd4TXU0NWI3eUJWSE1kSkc2R3hoUDJscnJJeUZCNjhUbnB6d2xWSlpXeFJldnM5dnhV0gFkQVVfeXFMTnVyVW8xMFFVSmpHUnRhc251THdFX3c0WG5VTjVfRmpzSXc4TllCRGVXRVktSEN2ZFh0T2hpMi1XelBMelZ4OURKampfbzU3dm5OLTJTQy04RXN4UkJpdUx6d2N5Qg?oc=5",
-    "time": "2026-12-22T13:11:00.000Z",
-    "tags": [],
-    "trusted": true
+    "title": "美國晶片出口管制法案過關，台股重挫853點失守39000！外資賣超158億，新台幣貶至33.12元！",
+    "source": "JUKSY 街星",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nMVAza1VBS1A2U09zYTFGR2dQMGl5N3hIYS1OdGpaMFF6OTQxQUNBVExxbGppcXRrM1k2YUZWZnU2dlp1ZVd2UXZuN24?oc=5",
+    "time": "2026-12-22T14:09:12.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
    },
    {
     "title": "美晶片出口管制掀AI疑慮 台股崩853點、新台幣貶8.8分收33.12元",
@@ -106,6 +134,16 @@
     "trusted": true
    },
    {
+    "title": "聯準會明年若再升兩碼將不利於經濟林建甫：台股留意三大AI關聯隱憂| 經濟日報",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHlRSVZSV2dqZS1PdWtGazhuZFdmdjVZck5ZQlQwS0J4WmM5RDNxOXdYZ0lkalplSC1CS2MxN2xLVExyeF8xODhxaXlsWTQxNFlabUEzYTZsSXkwdG95NGdPYXdDOVBsaUdyYk9UYVozcTRWWVVBeklFYTkxUQ?oc=5",
+    "time": "2026-12-22T08:08:56.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
     "title": "凱基投顧估恐慌性殺盤近尾聲 台股有望迎來反彈重返多頭",
     "source": "中央社 CNA",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPaXFIVzl4ZktESVZVRm9FVVpoTXJHV1RxOXpKUm1HVU5pV05uejUxZzNJZHBBUkIyeXF4NUpjV19aNktDTlVPLVkwazFmTmRvRWlJRGlR?oc=5",
@@ -114,33 +152,21 @@
     "trusted": true
    },
    {
-    "title": "美國晶片出口管制懶人包》新法3大條款、10家台灣黑名單與台積電衝擊整理",
-    "source": "TVBS新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CcHEtNVFlamY3N1Z6WTR2SmsyYUFFYW5rUDNzSGpZbTFsbGpqZlY4OWk4X1lZekFYOEVkczVoWTA4VE81aWYxcHZfZmptUjQ?oc=5",
-    "time": "2026-12-22T07:26:00.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美國AI晶片出口管制法案衝擊！台股終場重挫853點失守39000點-財經焦點情報站",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFg1dzAyMmZDSGhOTUsyS0xSUmtkcGpNNmQzclBaeVRiRjBnVVVDTGJQUTJJd2FpalFrOWlBMHlySVdtUGpzbVJEQlJ1QUhaMWpUTENLMm9xUzE4eXExcnhQU3MwTHI4VDE0Q2NhS0tCcXBZSGxVajM2ZTVHNzZIUzJ3?oc=5",
-    "time": "2026-12-22T07:20:56.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
     "title": "進口無煙煤衝擊國安！川普宣布加徵100%關稅、台灣稅率有15%上限",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNWWQxU1dtT0gxZGpwbFNnWmYwVDhjRXRqYXJGY1lSZEZheHlQbER6dG04bFlIQXlwNm8wcVI3Vk9pRnRvYnJGZmw2LWllUjdrb2RWM2VmUDZXTmdXX2pRVnFzbEl0N2JwZHlpdDA5YklxSzU2S0xzRzdleVpSQWJWTU43WG96WTBRY3l3OG5mVjE2NXQ4Zl9kUVpsMlRTSjhmcEYzbWNQMkZvZFpLanV3eko5WGdmeEVJRU53U2pEV3BGNlI2cjVOZl9OSURrUENFeFdlTDRIUUI1TS1URnFZdFhpVTEtckJiWmR0TFlDNld5a0lRc3ZpVnBXYW94NHkzbHd6RHN1ZjROWmpJNUhLcVpkNW5WSnBIaEhTT2JVRXFnQ25LbDRya1Z1TW14STJFblUydkxNVXg5NFp3Q0Q5VlR0QmpvNHpXMXgtOWs1SDVmVXhmc3cyNzNZVjVqUnJESThmOVdkcWRWX3EtUzdwQko1ZzJZYlhsNWZQaHVJNXBaSTRacVFB?oc=5",
-    "time": "2026-12-22T07:18:00.000Z",
+    "time": "2026-12-22T07:26:20.000Z",
     "tags": [
      "關稅貿易"
     ],
+    "trusted": false
+   },
+   {
+    "title": "智通最高2,800萬美元投資大馬AIDC，獲威剛簽約承租-財經焦點情報站",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFg1dzAyMmZDSGhOTUsyS0xSUmtkcGpNNmQzclBaeVRiRjBnVVVDTGJQUTJJd2FpalFrOWlBMHlySVdtUGpzbVJEQlJ1QUhaMWpUTENLMm9xUzE4eXExcnhQU3MwTHI4VDE0Q2NhS0tCcXBZSGxVajM2ZTVHNzZIUzJ3?oc=5",
+    "time": "2026-12-22T07:20:56.000Z",
+    "tags": [],
     "trusted": false
    },
    {
@@ -148,16 +174,6 @@
     "source": "理財周刊",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsRTZnY0NYb0x2VXUzYVhJOWlkSDNVbHhiQVNEN1NIOVNtZUxjb0RJajJPcmJ1U2hMRzFOS0FQdTc1cTBvT010TFdWclREVWFxcFU4VEpGX3p0ZHczenlFOXVWcFhaemNTNFdrXzdIdw?oc=5",
     "time": "2026-12-22T06:57:26.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美國擬加強晶片出口管制 台廠將面臨客戶審查更嚴等挑戰",
-    "source": "公視新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lVlZqX3gwanZyTFhhRXhFNGRHT3NnY0Q4dHVpaFUwWEVETFZHZEtDdXZUZlV2MXo4b055bFRUcloxWHhncjZ1SXR4Z0hXQzA?oc=5",
-    "time": "2026-12-22T06:26:00.000Z",
     "tags": [
      "關稅貿易"
     ],
@@ -172,15 +188,11 @@
   "basedOn": "2026-12-22",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-22T15:47:55.010Z",
+  "fetchedAt": "2026-12-22T21:47:21.156Z",
   "newsSince": "2026-12-22T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-21）早於台股最後收盤日 2026-12-22"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-21）早於台股最後收盤日 2026-12-22。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4428,7 +4440,7 @@
    "high": 200,
    "low": 194.5,
    "close": 198.5,
-   "volume": 0
+   "volume": 5338492
   },
   {
    "time": "09:05",
@@ -5039,9 +5051,9 @@
    "night": {
     "session": "2026-12-22",
     "contract": "臺指期017",
-    "close": 38441,
+    "close": 38592,
     "ref": 38926,
-    "changePct": -1.25
+    "changePct": -0.86
    }
   },
   "foreignFuturesOI": {
@@ -5209,49 +5221,49 @@
    {
     "date": "2026-12-22",
     "foreign": -158.1,
-    "usdtwd": 33.099
+    "usdtwd": 33.101
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-21",
-   "close": 10125.62,
-   "prevClose": 10194.41,
-   "changePct": -0.67,
+   "date": "2026-12-22",
+   "close": 9662.63,
+   "prevClose": 10125.62,
+   "changePct": -4.57,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-21",
-   "close": 25017.28,
-   "prevClose": 24888.18,
-   "changePct": 0.52,
+   "date": "2026-12-22",
+   "close": 24745.98,
+   "prevClose": 25017.28,
+   "changePct": -1.08,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-21",
-   "close": 7349.16,
-   "prevClose": 7301.33,
-   "changePct": 0.66,
+   "date": "2026-12-22",
+   "close": 7318.07,
+   "prevClose": 7349.16,
+   "changePct": -0.42,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-21",
-   "close": 49799.83,
-   "prevClose": 49574.63,
-   "changePct": 0.45,
+   "date": "2026-12-22",
+   "close": 49781.23,
+   "prevClose": 49799.83,
+   "changePct": -0.04,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-21",
-   "close": 17,
-   "prevClose": 17.39,
-   "changePct": -2.24,
+   "date": "2026-12-22",
+   "close": 17.35,
+   "prevClose": 17,
+   "changePct": 2.06,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5279,9 +5291,9 @@
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.097,
-    "to": 33.099,
+    "to": 33.101,
     "fromTime": "2026-12-22 14:00",
-    "toTime": "2026-12-22 23:46",
+    "toTime": "2026-12-23 05:45",
     "changePct": 0.01
    }
   },
@@ -5346,8 +5358,8 @@
   },
   "txf": {
    "signal": "偏空",
-   "strength": "強",
-   "data": "臺指期017夜盤 38441（-1.25%，相對日盤收盤 38926）",
+   "strength": "中",
+   "data": "臺指期017夜盤 38592（-0.86%，相對日盤收盤 38926）",
    "source": "期交所即時行情，夜盤 2026-12-22"
   },
   "futures_oi": {
@@ -5357,9 +5369,9 @@
    "source": "期交所 OpenAPI，2026-12-21"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-22 晚間的美股收盤（最新為 2026-12-21，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "強",
+   "data": "費半 -4.57%、那指 -1.08%、標普 -0.42%（2026-12-22 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5377,8 +5389,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.01%（美元兌台幣 33.097 → 33.099）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-22 14:00～2026-12-22 23:46"
+   "data": "台股收盤後新台幣貶值 0.01%（美元兌台幣 33.097 → 33.101）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-22 14:00～2026-12-23 05:45"
   }
  }
 }

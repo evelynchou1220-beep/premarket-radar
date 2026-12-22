@@ -1,8 +1,24 @@
 {
  "news": {
-  "fetchedAt": "2026-12-22T15:47:46.009Z",
+  "fetchedAt": "2026-12-22T21:47:12.223Z",
   "since": "2026-12-22T13:30+08:00",
   "stock": [
+   {
+    "title": "討論牆 | 台達電品牌身價1年跳增37％ 首度跨過10億美元大關",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yRHhCbXV0U0RZVzVmYVdycXN2cG5FbmJORlYzbGk2S3o5U25GaFYyZWNMaHFnaW9LYnNydVBSUFdPcERlRDM1VDNmNDMxWEluZnMwTkZGTU52MkgzVmlCTEwtNGI?oc=5",
+    "time": "2026-12-22T17:31:06.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "台達電品牌價值飆增37%創新高！成長幅度居十大品牌之冠",
+    "source": "壹蘋新聞網",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVd6OVBiUmpuMUhEWXd5TTlKOEJaMkwzS0F0Q3JCNUlESDdQOTZGMzB2RFFLUGtQSjhiWmFSSlVNLXIyVEFQeTFaTEQ4Ukl2WXFxQktEa0FwMlZ3WGdEUlJnYU4wMHR5SE9lOEgyVVZSM2NoSE9XcExkeVNmZHEzRW9n?oc=5",
+    "time": "2026-12-22T16:27:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "台達電品牌價值首破10億美元 年增37%創新高",
     "source": "BigGo 財經",
@@ -13,17 +29,25 @@
    },
    {
     "title": "品牌價值飆37％衝10.61億美元 台達電奪台灣前10大品牌成長王",
-    "source": "中時新聞網",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IWVI3akJfakJ0RXlHcTVjZlRfMWR4UkhOamVQdTh2TkVQTHFpaGFDWHJoTGstSkFJZ2VDbmZTNUIwX3BJSkdCeWg0UHhiVGZPZVRySjlsbDJmZHZ3N0Q5RzBMV3kxZk04eFlwY0tB?oc=5",
-    "time": "2026-12-22T13:47:42.000Z",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQS2FGUXp0RGtZVC04UjB2TjFBcGd6ZXFMRmdKNk5QWXdHMXktS1pIdWVKZVo5U1FzS3ltdG1rZVpUdFRWbWpLVnM2RjRqTWRoZVpDYU9ObWVrZVZid1hkeV83d2dRTGFYVWRyUlZtNTlTMGhMWnEzUmx3RW9VSmk4NHJwblRwSnV6cU16T3NTdmpNTWk2LTVzWktXMElIVjJhNldnNlRZRW50YV9adHF6T19JWi0xTXc1NHZMNmJQYng4U1ZhTFczVjUzNHFGaE1DTDktSDJWWUpldi1zWW9RcS1TQVJheXVKYlVsd2g1U1AyRnFoakp3Tzh0OEhJZU5HRlNqSU9XMGlpSU4xUFpRNEtLWjNFVndiWFc2OEVCbS0ycVVmc0VYd1VURU1KcFFTdU5uMzMwNnpiUVdfWW9HODFXSTNSUzZWTW5vUGdpRFlZY3RtQXNLTmtYbWRrUmhYYTJaelJpOXRhQ21WeThEQ01n?oc=5",
+    "time": "2026-12-22T13:52:42.000Z",
     "tags": [],
-    "trusted": true
+    "trusted": false
+   },
+   {
+    "title": "討論牆 | 台達電品牌價值10.61億美元、成長幅度37% 雙創歷年最佳",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01NllybVc5S3RQc0UwUVNNcTcweUgxME1UM2Z5RXBRTERNcjh0aU5QNXVya1NhRGxWcURISDM3Q3JSaVBVcUxjVERUZzdUSDFvSzBoUnd6TXl1eEVBTk5XVTFYUHI?oc=5",
+    "time": "2026-12-22T13:41:38.000Z",
+    "tags": [],
+    "trusted": false
    },
    {
     "title": "台達電入選台灣最佳國際品牌，品牌價值逾10億美元",
     "source": "台視全球資訊網",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjhIVE9ubmpYVHFvY1dPcjBHOWJUUElVNElZQXpndEprU01ZNG42MlZkM1Y2OHo1bm5nblUzVWtQU0QyY2NCXzNXWGZ1T29xOEdqYU1lOWFSZHVpOWVuRGg1N3k4ZU5rYjN6dTlOREltQ2NEZjZ5ZUNzZTRraUFoT0pMNDB4b09sSXF5cFpjREFIUQ?oc=5",
-    "time": "2026-12-22T13:18:45.000Z",
+    "time": "2026-12-22T13:20:26.000Z",
     "tags": [],
     "trusted": false
    },
@@ -74,30 +98,6 @@
     "time": "2026-12-22T10:28:00.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "台達電 (2308) 本公司受邀參加法人說明會之相關資訊",
-    "source": "GeneOnline",
-    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNOTFGQUUycWROTjFoQU1jRWl0dDlqZjFwT2d4ZGd5UjNxVVM3ZzF4Yk4wT01IYUlRd2RRZFlYcDRQWlg2NFRpTDdVbGx2ODJCbVc5Tlh4LWVfQ2NSdGhnd2JjdTNLQmpmOVhJbVlLUkl2T040Y3lNWk5BdzFhcmJ1ZGtNOTNVbzRZN3N3dDNBZFVYTTVUdUVRR0R2QkhMckNfRTFZUnZPOW9kNDQ0RHlBVGc0WGR5OEROVnBsem1fN2lwVnJDSVFieDBRbHk5SW5iZkdGVGpQenZOaDJIbGlEaU9QS2h3ZHJ1bllOZXZ4MkJKOTAzbWdjLUpuZTZNcG9zZnd3YlFIUnIzbUFjMlRFOUN1VXJONDNuYWVMN3NhWUhFSVNMakJFZDBXalA5LWZ1N01tMDZJV0FtUQ?oc=5",
-    "time": "2026-12-22T09:58:28.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台股2027上半年修正恐比預期嚴重？台達電、欣興越攤越平？杜金龍2招降成本1090➝8字頭：台積電、南亞操作曝光",
-    "source": "今周刊",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlUtMzRPOWFxY0dVdHNpNTk2dl9ydU16TWswNHdkX3plcW1mX0JfSlB0di1qQy1QSy1ZZmtXMFpKSEx1Q1poc3RCbjRqV2FDcF9ROUVWcndPeTdZYmtvWnNMYVoyZ184T1BLVm5aZENsMGxHN1BfRXFLMEp3V2NnMQ?oc=5",
-    "time": "2026-12-22T09:54:19.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "AI伺服器沒電就是昂貴廢鐵！台達如何從電網一路做到晶片，搶攻供電商機？",
-    "source": "LINE TODAY",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URXE5bXU3d3FrMHlkNGVGbEVYYUNjZEhMV0x1NGUyOG9DcC1hYTJ5enBoSWcxQ3RCeHZrZWt5OWtFSFdCRjVqbm0zbXBQZVNxYkh1a2FpMXFEeXQ2LVdndmJIeEVrb1pXVVRUVlRLUzJfbXFy?oc=5",
-    "time": "2026-12-22T09:47:26.000Z",
-    "tags": [],
-    "trusted": false
    }
   ],
   "market": [
@@ -112,6 +112,16 @@
     "trusted": true
    },
    {
+    "title": "中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNQzN1emxVcXdndnB2enJZRm85NWhqLTFVem02NU9xcDM1enZqU1pZX29XajVkT2NNcVZSYVBKWG40ZDZHeWN0Y3RVenlWRURHeVBtNWt2cEJnWGYwamRjTURGVXEzVlNrTjJKYkxJdGZ2WGkzNXF5X1RfaHA0NWZKa3FHOHFKR0tvaGd3VWlCTXZOTUhnYUxlMVVxVEhlRjhGTzNlZVdabFBkdy14TXhqcEJ4cGZvWXFHeEdrRjR0ZlQtOHF2eHhxcWt6T2xiUlBtSE5YT2gyckgybVA4V3FKM2o0SzJWQWtBWC1sQ3ZZQ2tLdjE5ZURPNGtEbGgyUXhIUk93czVGOUx4ZmNuYlVnbEQ0R1oxQ3N4TW4wV1RKbXR5NENQM1dWYmlzc3Vkc0hVcTE1X1VsTnowZVN5Qi1fSDdxWTYzSVpEVy1oUXgzUmVNb09OVWc0QnQ1RkQ0WGtVQUpZSnRtQkRidUxKQ2hya1RUa2xGVUpPS3hDQllOenFyaTdGX0dfTWYxTmQ0VFVmNTBfVUpEbUpYNlBHQUdicTJ0VE5YOVA3Uks4TGsxVTlQQ2p0VUVzM3RpblhUWjREZWNaelRxNA?oc=5",
+    "time": "2026-12-22T14:50:02.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
     "title": "美國眾院通過晶片出口管制法案 美股三大指數開盤走低",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQSDFLdFBDb2pVbnJ4Y2h1Mk1iNGMxVVFXZjBPS1dabzhOV2pyX2lFcUFzbnZXUHB3VUxrZGlGZ1R2VnZiWVIzU00yMERPVHJTV1gxWG5oWnI0NWtEaXBZVnNfSWVGektkUlNRQmRNdjhWbFVVd2VBWW9UdWR4eWpXc0JOLTFqVGMtRUx5ZlE5YzAxUGhZR3JoNGFzd2V2Q1FqNUNxTmluMVJuN2Y0Uk1YOWFZQUpYdVdrXzBHQ3BPMkNTaFRZNWZib00zTTNkYTRqU0hrNFN5d1NpczJHQkNyd3VsZE5vOHhhc0RkX0UyYVVFRFpQSVhZaVhYbmxCMlFYeE1KSElYM2RBTHBSMHRXZmk3SDk5Z0hoX19oNUFHa0NCVDJTaGFTNHRfTmFXR0lBLVNPUjBNd3FtSE5jOEktVm9wbFhBSTRvUzF3djlLX2ctM0lZS1Faa2NDYXhVTm1TSzBoQ1hSdWsyM2ZsZGFEbXRnclVrRE1HZDBwdQ?oc=5",
@@ -122,12 +132,14 @@
     "trusted": false
    },
    {
-    "title": "台股挫咧等 晶片管制法案恐慌 那指期貨重挫 台指期狂瀉逾800點",
-    "source": "自由財經",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50b2wxSkQyQUZsNWFBZnJ1Z3ZaS21UOWVwVDREZkI3MWg0RklodFd4TXU0NWI3eUJWSE1kSkc2R3hoUDJscnJJeUZCNjhUbnB6d2xWSlpXeFJldnM5dnhV0gFkQVVfeXFMTnVyVW8xMFFVSmpHUnRhc251THdFX3c0WG5VTjVfRmpzSXc4TllCRGVXRVktSEN2ZFh0T2hpMi1XelBMelZ4OURKampfbzU3dm5OLTJTQy04RXN4UkJpdUx6d2N5Qg?oc=5",
-    "time": "2026-12-22T13:11:00.000Z",
-    "tags": [],
-    "trusted": true
+    "title": "美國晶片出口管制法案過關，台股重挫853點失守39000！外資賣超158億，新台幣貶至33.12元！",
+    "source": "JUKSY 街星",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nMVAza1VBS1A2U09zYTFGR2dQMGl5N3hIYS1OdGpaMFF6OTQxQUNBVExxbGppcXRrM1k2YUZWZnU2dlp1ZVd2UXZuN24?oc=5",
+    "time": "2026-12-22T14:09:12.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
    },
    {
     "title": "美晶片出口管制掀AI疑慮 台股崩853點、新台幣貶8.8分收33.12元",
@@ -160,6 +172,16 @@
     "trusted": true
    },
    {
+    "title": "聯準會明年若再升兩碼將不利於經濟林建甫：台股留意三大AI關聯隱憂| 經濟日報",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SMHlRSVZSV2dqZS1PdWtGazhuZFdmdjVZck5ZQlQwS0J4WmM5RDNxOXdYZ0lkalplSC1CS2MxN2xLVExyeF8xODhxaXlsWTQxNFlabUEzYTZsSXkwdG95NGdPYXdDOVBsaUdyYk9UYVozcTRWWVVBeklFYTkxUQ?oc=5",
+    "time": "2026-12-22T08:08:56.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
+   {
     "title": "凱基投顧估恐慌性殺盤近尾聲 台股有望迎來反彈重返多頭",
     "source": "中央社 CNA",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPaXFIVzl4ZktESVZVRm9FVVpoTXJHV1RxOXpKUm1HVU5pV05uejUxZzNJZHBBUkIyeXF4NUpjV19aNktDTlVPLVkwazFmTmRvRWlJRGlR?oc=5",
@@ -168,33 +190,21 @@
     "trusted": true
    },
    {
-    "title": "美國晶片出口管制懶人包》新法3大條款、10家台灣黑名單與台積電衝擊整理",
-    "source": "TVBS新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CcHEtNVFlamY3N1Z6WTR2SmsyYUFFYW5rUDNzSGpZbTFsbGpqZlY4OWk4X1lZekFYOEVkczVoWTA4VE81aWYxcHZfZmptUjQ?oc=5",
-    "time": "2026-12-22T07:26:00.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美國AI晶片出口管制法案衝擊！台股終場重挫853點失守39000點-財經焦點情報站",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFg1dzAyMmZDSGhOTUsyS0xSUmtkcGpNNmQzclBaeVRiRjBnVVVDTGJQUTJJd2FpalFrOWlBMHlySVdtUGpzbVJEQlJ1QUhaMWpUTENLMm9xUzE4eXExcnhQU3MwTHI4VDE0Q2NhS0tCcXBZSGxVajM2ZTVHNzZIUzJ3?oc=5",
-    "time": "2026-12-22T07:20:56.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
     "title": "進口無煙煤衝擊國安！川普宣布加徵100%關稅、台灣稅率有15%上限",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNWWQxU1dtT0gxZGpwbFNnWmYwVDhjRXRqYXJGY1lSZEZheHlQbER6dG04bFlIQXlwNm8wcVI3Vk9pRnRvYnJGZmw2LWllUjdrb2RWM2VmUDZXTmdXX2pRVnFzbEl0N2JwZHlpdDA5YklxSzU2S0xzRzdleVpSQWJWTU43WG96WTBRY3l3OG5mVjE2NXQ4Zl9kUVpsMlRTSjhmcEYzbWNQMkZvZFpLanV3eko5WGdmeEVJRU53U2pEV3BGNlI2cjVOZl9OSURrUENFeFdlTDRIUUI1TS1URnFZdFhpVTEtckJiWmR0TFlDNld5a0lRc3ZpVnBXYW94NHkzbHd6RHN1ZjROWmpJNUhLcVpkNW5WSnBIaEhTT2JVRXFnQ25LbDRya1Z1TW14STJFblUydkxNVXg5NFp3Q0Q5VlR0QmpvNHpXMXgtOWs1SDVmVXhmc3cyNzNZVjVqUnJESThmOVdkcWRWX3EtUzdwQko1ZzJZYlhsNWZQaHVJNXBaSTRacVFB?oc=5",
-    "time": "2026-12-22T07:18:00.000Z",
+    "time": "2026-12-22T07:26:20.000Z",
     "tags": [
      "關稅貿易"
     ],
+    "trusted": false
+   },
+   {
+    "title": "智通最高2,800萬美元投資大馬AIDC，獲威剛簽約承租-財經焦點情報站",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFg1dzAyMmZDSGhOTUsyS0xSUmtkcGpNNmQzclBaeVRiRjBnVVVDTGJQUTJJd2FpalFrOWlBMHlySVdtUGpzbVJEQlJ1QUhaMWpUTENLMm9xUzE4eXExcnhQU3MwTHI4VDE0Q2NhS0tCcXBZSGxVajM2ZTVHNzZIUzJ3?oc=5",
+    "time": "2026-12-22T07:20:56.000Z",
+    "tags": [],
     "trusted": false
    },
    {
@@ -202,16 +212,6 @@
     "source": "理財周刊",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsRTZnY0NYb0x2VXUzYVhJOWlkSDNVbHhiQVNEN1NIOVNtZUxjb0RJajJPcmJ1U2hMRzFOS0FQdTc1cTBvT010TFdWclREVWFxcFU4VEpGX3p0ZHczenlFOXVWcFhaemNTNFdrXzdIdw?oc=5",
     "time": "2026-12-22T06:57:26.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美國擬加強晶片出口管制 台廠將面臨客戶審查更嚴等挑戰",
-    "source": "公視新聞",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lVlZqX3gwanZyTFhhRXhFNGRHT3NnY0Q4dHVpaFUwWEVETFZHZEtDdXZUZlV2MXo4b055bFRUcloxWHhncjZ1SXR4Z0hXQzA?oc=5",
-    "time": "2026-12-22T06:26:00.000Z",
     "tags": [
      "關稅貿易"
     ],
@@ -226,15 +226,11 @@
   "basedOn": "2026-12-22",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-22T15:47:46.009Z",
+  "fetchedAt": "2026-12-22T21:47:12.223Z",
   "newsSince": "2026-12-22T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-21）早於台股最後收盤日 2026-12-22"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-21）早於台股最後收盤日 2026-12-22。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -4482,7 +4478,7 @@
    "high": 1105,
    "low": 1080,
    "close": 1085,
-   "volume": 0
+   "volume": 1001702
   },
   {
    "time": "09:05",
@@ -5093,9 +5089,9 @@
    "night": {
     "session": "2026-12-22",
     "contract": "臺指期017",
-    "close": 38441,
+    "close": 38592,
     "ref": 38926,
-    "changePct": -1.25
+    "changePct": -0.86
    }
   },
   "foreignFuturesOI": {
@@ -5263,49 +5259,49 @@
    {
     "date": "2026-12-22",
     "foreign": -158.1,
-    "usdtwd": 33.099
+    "usdtwd": 33.101
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-21",
-   "close": 10125.62,
-   "prevClose": 10194.41,
-   "changePct": -0.67,
+   "date": "2026-12-22",
+   "close": 9662.63,
+   "prevClose": 10125.62,
+   "changePct": -4.57,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-21",
-   "close": 25017.28,
-   "prevClose": 24888.18,
-   "changePct": 0.52,
+   "date": "2026-12-22",
+   "close": 24745.98,
+   "prevClose": 25017.28,
+   "changePct": -1.08,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-21",
-   "close": 7349.16,
-   "prevClose": 7301.33,
-   "changePct": 0.66,
+   "date": "2026-12-22",
+   "close": 7318.07,
+   "prevClose": 7349.16,
+   "changePct": -0.42,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-21",
-   "close": 49799.83,
-   "prevClose": 49574.63,
-   "changePct": 0.45,
+   "date": "2026-12-22",
+   "close": 49781.23,
+   "prevClose": 49799.83,
+   "changePct": -0.04,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-21",
-   "close": 17,
-   "prevClose": 17.39,
-   "changePct": -2.24,
+   "date": "2026-12-22",
+   "close": 17.35,
+   "prevClose": 17,
+   "changePct": 2.06,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5333,9 +5329,9 @@
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.097,
-    "to": 33.099,
+    "to": 33.101,
     "fromTime": "2026-12-22 14:00",
-    "toTime": "2026-12-22 23:46",
+    "toTime": "2026-12-23 05:45",
     "changePct": 0.01
    }
   },
@@ -5400,8 +5396,8 @@
   },
   "txf": {
    "signal": "偏空",
-   "strength": "強",
-   "data": "臺指期017夜盤 38441（-1.25%，相對日盤收盤 38926）",
+   "strength": "中",
+   "data": "臺指期017夜盤 38592（-0.86%，相對日盤收盤 38926）",
    "source": "期交所即時行情，夜盤 2026-12-22"
   },
   "futures_oi": {
@@ -5411,9 +5407,9 @@
    "source": "期交所 OpenAPI，2026-12-21"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-22 晚間的美股收盤（最新為 2026-12-21，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "強",
+   "data": "費半 -4.57%、那指 -1.08%、標普 -0.42%（2026-12-22 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5431,8 +5427,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.01%（美元兌台幣 33.097 → 33.099）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-22 14:00～2026-12-22 23:46"
+   "data": "台股收盤後新台幣貶值 0.01%（美元兌台幣 33.097 → 33.101）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-22 14:00～2026-12-23 05:45"
   }
  }
 }
