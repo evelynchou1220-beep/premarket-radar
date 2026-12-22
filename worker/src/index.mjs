@@ -1,4 +1,4 @@
-// AI 盤前助理（Cloudflare Worker）：POST /ask { q } → { answer, sources }
+// AI 助理（Cloudflare Worker）：POST /ask { q } → { answer, sources }
 // 1. 從網站的 /assistant-index.json 找最相關的 5 段（src/lib/rag.mjs，與網站共用）
 // 2. 交給 Workers AI 的開源模型，只能根據這些資料回答
 // 免費方案額度用完或模型失敗時回傳 answer: null，網頁改成只列出相關段落。
@@ -13,7 +13,7 @@ async function getIndex(env) {
   return cache.prep;
 }
 
-const SYSTEM = `你是「盤前雷達」網站的「AI 盤前助理」，用繁體中文（台灣用語）回答使用者對網站內容的問題。
+const SYSTEM = `你是「盤前雷達」網站的「AI 助理」，用繁體中文（台灣用語）回答使用者對網站內容的問題。
 規則：
 1. 只能根據下面「資料」回答，數字照抄，不可以自己推算或補充資料以外的數字、新聞。
 2. 資料裡沒有答案時，直接說「網站資料裡沒有這項資訊」，不要猜。

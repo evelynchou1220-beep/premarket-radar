@@ -1,5 +1,5 @@
 ---
-// AI 盤前助理（CLAUDE.md §3.3）：右下角圓形按鈕，點開是小對話框。
+// AI 助理（CLAUDE.md §3.3）：右下角圓形按鈕，點開是小對話框。
 // 問題送到 Cloudflare Worker（worker/），它從 /assistant-index.json 找相關段落，再交給 Workers AI 免費模型回答。
 // Worker 連不上、每日額度用完時，改在瀏覽器裡搜尋索引，只列出相關段落（src/lib/rag.mjs）。
 import { url } from '../lib/site.mjs';
@@ -9,12 +9,12 @@ const INDEX = url('assistant-index.json').replace(/\/$/, '');
 const SUGGEST = ['今天台積電為什麼預測開高？', '最近的戰績如何？', '昨天外資買賣超多少？', '融資增加代表什麼？'];
 ---
 <div class="ast" id="ast" data-api={API} data-index={INDEX}>
-  <button class="ast-fab" type="button" aria-label="開啟 AI 盤前助理" aria-expanded="false" aria-controls="ast-panel">
+  <button class="ast-fab" type="button" aria-label="開啟 AI 助理" aria-expanded="false" aria-controls="ast-panel">
     <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.4 1.2 4.6 3.1 6.1L4.4 21l3.9-2.1c1.2.4 2.4.6 3.7.6 5.5 0 10-3.8 10-8.5S17.5 3 12 3Zm-4 9.6a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Z"/></svg>
   </button>
-  <section class="ast-panel" id="ast-panel" role="dialog" aria-label="AI 盤前助理" hidden>
+  <section class="ast-panel" id="ast-panel" role="dialog" aria-label="AI 助理" hidden>
     <header>
-      <div><b>AI 盤前助理</b><small>根據本站資料回答・不提供買賣建議</small></div>
+      <div><b>AI 助理</b><small>根據本站資料回答・不提供買賣建議</small></div>
       <button type="button" class="ast-x" aria-label="關閉">✕</button>
     </header>
     <div class="ast-log" aria-live="polite">

@@ -1,4 +1,4 @@
-# AI 盤前助理的後端（Cloudflare Workers 免費方案，CLAUDE.md §3.3）
+# AI 助理的後端（Cloudflare Workers 免費方案，CLAUDE.md §3.3）
 # 部署：cd worker && npx wrangler deploy
 name = "premarket-assistant"
 main = "src/index.mjs"

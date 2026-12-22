@@ -1,4 +1,4 @@
-// AI 盤前助理的檢索索引（CLAUDE.md §3.3）：近 10 個預測日的報告、盤後分析、晨報，加上戰績與判斷規則。
+// AI 助理的檢索索引（CLAUDE.md §3.3）：近 10 個預測日的報告、盤後分析、晨報，加上戰績與判斷規則。
 // 網站建置時產生，瀏覽器與 Cloudflare Worker 都讀這個檔案。只放網站上已公開的內容。
 import { getReports, recaps, briefs, factorDefs, stats, md, isScored, url } from '../lib/site.mjs';
 

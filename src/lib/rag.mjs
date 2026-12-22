@@ -1,4 +1,4 @@
-// AI 盤前助理的檢索（CLAUDE.md §3.3）：網站與 Cloudflare Worker 共用。
+// AI 助理的檢索（CLAUDE.md §3.3）：網站與 Cloudflare Worker 共用。
 // 索引（/assistant-index.json）在網站建置時產生；這裡用中文二字詞＋英數詞的 BM25 找最相關的段落。
 // 不依賴任何套件，Worker 與瀏覽器都能直接執行。
 
