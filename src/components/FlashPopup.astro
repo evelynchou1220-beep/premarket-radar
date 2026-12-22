@@ -2,22 +2,17 @@
 // 盤前快報彈窗（CLAUDE.md §3.3、§7.5）：07:20 晨報寫的 brief.flash（標題＋2～3 個帶數字的重點）。
 // 只在「預測日當天、台北時間 09:00 前」由瀏覽器判斷後跳出；晨報沒有 flash 的日子不跳。
 // 開盤預測總結（幾檔開高／開低／平盤）由程式從報告計算，不是 AI 寫的。
-import { getReports, briefs, watchlist, url, md, weekday } from '../lib/site.mjs';
+// 預設顯示建置時畫好的圖片（/flash/<日期>.png，可長按存圖轉傳）；字型下載失敗沒有圖片時，改用下面的網頁版。
+import { url, md, weekday } from '../lib/site.mjs';
+import { latestFlash } from '../lib/flash.mjs';
 
-const brief: any = briefs[0];
-const flash = brief?.flash;
-let count: Record<string, number> = {};
-if (flash) {
-  const codes = new Set(watchlist.stocks.map((s: any) => s.code));
-  for (const r of await getReports()) {
-    if (r.data.target !== brief.date || !codes.has(r.data.code) || !r.open?.label) continue;
-    count[r.open.label] = (count[r.open.label] ?? 0) + 1;
-  }
-}
-const order = ['開高', '開低', '平盤'];
-const call = order.filter((k) => count[k]).map((k) => `${count[k]} 檔${k}`).join('・');
-const lead = order.reduce((a, k) => ((count[k] ?? 0) > (count[a] ?? 0) ? k : a), '平盤');
-const callTone = { 開高: 'up', 開低: 'down', 平盤: 'flat' }[lead];
+const f: any = await latestFlash();
+const flash = f?.flash;
+const brief = f && { date: f.date };
+const call = (f?.call ?? []).map((c: any) => `${c.n} 檔${c.label}`).join('・');
+const lead = (f?.call ?? []).reduce((a: any, c: any) => (c.n > a.n ? c : a), { label: '平盤', n: -1 }).label;
+const callTone = ({ 開高: 'up', 開低: 'down', 平盤: 'flat' } as Record<string, string>)[lead];
+const alt = flash ? [flash.headline, ...flash.points.map((p: any) => p.text), call && `開盤預測 ${call}`].filter(Boolean).join('；') : '';
 const tone = (v: string) => ({ 偏多: 'up', 偏空: 'down' } as Record<string, string>)[v] ?? 'flat';
 // 數字放大上色：先跳脫，再把數字（含 +−、千分位、% 億 兆 萬 點 張 元）包成 <b>
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -28,6 +23,9 @@ const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|
     <div class="flash-wrap">
       <article class="flash-card" role="dialog" aria-modal="true" aria-labelledby="flash-title">
         <button class="flash-x" type="button" data-close aria-label="關閉">✕</button>
+        {f.png ? (
+          <img class="flash-img" src={url(`flash/${f.date}.png`).replace(/\/$/, '')} width="440" alt={alt} id="flash-title" />
+        ) : (<>
         <div class:list={['flash-hero', tone(flash.tone)]}>
           <span class="flash-badge">盤前快報</span><span class="flash-date num">{md(brief.date)}（{weekday(brief.date)}）</span>
           <h2 id="flash-title" set:html={hl(flash.headline, tone(flash.tone))} />
@@ -36,6 +34,7 @@ const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|
           {flash.points.map((p: any) => <li set:html={hl(p.text, tone(p.impact))} />)}
         </ul>
         {call && <div class:list={['flash-call', callTone]}><span>開盤預測</span><strong>{call}</strong></div>}
+        </>)}
         <div class="flash-foot">
           <a class="flash-go" href={url('predict')} data-go>看今天的預測 →</a>
           <label class="flash-skip"><input type="checkbox" id="flash-hide" /> 今天不再顯示</label>
@@ -85,7 +84,9 @@ const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|
   .flash-hero.down { background: radial-gradient(120% 90% at 100% 0%, var(--down-bg), transparent 60%), linear-gradient(160deg, var(--accent-bg), var(--panel) 70%); }
   .flash-badge { display: inline-block; font-size: 14px; font-weight: 700; color: var(--bg); background: var(--accent); padding: 3px 10px; border-radius: 999px; }
   .flash-date { color: var(--muted); font-size: 14px; margin-left: 8px; }
-  .flash-x { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border: 0; background: none; color: var(--muted); font-size: 22px; cursor: pointer; border-radius: 8px; }
+  .flash-img { display: block; width: 100%; height: auto; }
+  .flash-card:has(.flash-img) .flash-foot { padding-top: 4px; }
+  .flash-x { z-index: 1; position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border: 0; background: none; color: var(--muted); font-size: 22px; cursor: pointer; border-radius: 8px; }
   .flash-x:hover { background: var(--panel-2); color: var(--text); }
   .flash-card h2 { margin: 14px 0 0; font-size: clamp(26px, 7.5vw, 34px); line-height: 1.2; font-weight: 700; color: var(--text); }
   .flash-card ul { list-style: none; margin: 0; padding: 14px 18px 4px; display: grid; gap: 10px; }
