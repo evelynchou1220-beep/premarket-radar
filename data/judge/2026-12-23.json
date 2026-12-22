@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-23",
+  "version": "v1",
+  "judgedAt": "2026-12-22T23:23:48.093Z",
+  "items": {
+    "2026-12-23-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-23-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-23-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-23-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": false,
+          "quote": "台積電現貨約占大盤六成權重",
+          "reason": "新聞標題顯示台積電占0050近6成、全台股約逾4成，大盤六成對不上"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-23-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-23-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：新聞內文數字無法核對"
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-12-23": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    }
+  }
+}

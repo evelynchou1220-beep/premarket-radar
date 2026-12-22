@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "createdAt": "2026-12-23T07:45+08:00",
+  "flash": {
+    "headline": "費半重挫 4.57%，晶片管制法案過關",
+    "tone": "偏空",
+    "points": [
+      {
+        "text": "台積電 ADR -3.06%",
+        "impact": "偏空"
+      },
+      {
+        "text": "台指期夜盤 -0.86%",
+        "impact": "偏空"
+      },
+      {
+        "text": "國安基金擴編 12/23 排審",
+        "impact": "偏多"
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "美國眾院通過晶片出口管制法案，費半重挫 4.57%",
+      "point": "AI 晶片銷售受限，台積電 ADR -3.06%、日月光 ADR -4.58%，台股半導體權值股開盤承壓",
+      "impact": "偏空",
+      "source": "中央社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XbWk5WVBhRW00ZjdtdmpjNmxIRDA2UWZydm5QNG9sTjRkQ0lwWWM2YmxjYTBWZzIzY1pHNmxHYlhTd284ZExXUGVyQm00b1NtVXRaWWVXTjlpOTRUNVE?oc=5"
+    },
+    {
+      "title": "晶片出口管制法案衝擊 AI 類股，美股開低",
+      "point": "法案尚待參院與總統簽署；那指 -1.08%，台指期夜盤 38,592（-0.86%）預告現貨開低",
+      "impact": "偏空",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOZXM1dTJjTV85Wm1XOTJrY0ZsRU9oMEY0MnZxbnlZancydlpkeHlRU1J2MGtFY0VscjBPekUzSzRhZmpNZVFpR1RMaFkzRVhnX2hXeGRvVGZXT2s0REh2bzJNdkJkRk9SVlBJUnJfd1lxU3Zjbno0b1Z30gFiQVVfeXFMTWRvZURlR3lucG9WdXdjR2ljb3k4emFtSFpsQ3M5YWZQdUo5R08wRzhMMF8tc3JLZHViQTdpUFlBSjZvLVRyUmxCZlFMWkJia093UFBWWVQyWUVoTGUtaWF0a0E?oc=5"
+    },
+    {
+      "title": "立委修法盼擴大國安基金規模，立院財委會 12/23 排審",
+      "point": "擴編至 1 兆元若有進展，下檔政策資金支撐增強；尚未三讀",
+      "impact": "偏多",
+      "source": "中央社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FRWZFdVJ0TkIyWHNsUkh1TkFHVlRNclB1R1FjbGFYbGdQV2RrbGZvdVZOSzhCZGcwcWFjWlFuY3Z6eUhxX3ZFLUYzWms0UXZVRXhQOXNoczlBcHl3UFJF?oc=5"
+    }
+  ]
+}
