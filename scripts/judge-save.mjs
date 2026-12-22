@@ -6,6 +6,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
 export const VERSION = 'v1';
 export const CHECKS = { report: ['J1', 'J2', 'J3', 'J4', 'J5'], recap: ['R1', 'R2', 'R3'], brief: ['B1', 'B2'] };
+const OPTIONAL = { brief: ['B3'] }; // B3 只有晨報有盤前快報（flash）時才有
 
 const files = process.argv.slice(2);
 if (!files.length) { console.error('用法：npm run judge-save -- <評審輸出.json>'); process.exit(1); }
@@ -17,7 +18,8 @@ for (const f of files) {
   try { list = JSON.parse((await readFile(f, 'utf8')).replace(/^```(json)?\s*|\s*```\s*$/g, '')); } catch (e) { errors.push(`${f}：不是合法 JSON（${e.message}）`); continue; }
   if (!Array.isArray(list)) { errors.push(`${f}：最外層必須是陣列`); continue; }
   for (const it of list) {
-    const need = CHECKS[it?.kind];
+    const base = CHECKS[it?.kind];
+    const need = base && [...base, ...(OPTIONAL[it.kind] ?? []).filter((k) => it.checks?.[k] != null)];
     if (!need) { errors.push(`${it?.id}：kind 必須是 report、recap 或 brief`); continue; }
     const date = String(it.id).match(/\d{4}-\d{2}-\d{2}/)?.[0];
     if (!date) { errors.push(`${it.id}：id 裡找不到日期`); continue; }

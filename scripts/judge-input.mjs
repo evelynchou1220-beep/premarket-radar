@@ -95,6 +95,7 @@ for (const file of (await readdir('data/briefs')).sort()) {
   await emit(`brief-${day}`, 'brief', lines([
     '## 要檢查的文字（每則分別檢查）',
     ...(b.items ?? []).map((x, i) => `${i + 1}. title：${x.title}\n   point：${x.point}\n   impact：${x.impact}（${x.source}）`),
+    ...(b.flash ? ['', '## 盤前快報（flash，檢查 B3）', `headline：${b.flash.headline}（tone：${b.flash.tone}）`, ...b.flash.points.map((p, i) => `${i + 1}. ${p.text}（${p.impact}）`)] : []),
   ]));
 }
 

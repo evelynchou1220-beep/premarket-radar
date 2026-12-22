@@ -201,7 +201,8 @@ export function validateRecap(x, file = '') {
 
 /**
  * 今早新聞重點（data/briefs/<交易日>.json，雲端晨報產生，CLAUDE.md §7.5）
- * { date, createdAt, items: [{ title, point, impact: 偏多|偏空|中性, source, url }] 3～5 則 }
+ * { date, createdAt, items: [{ title, point, impact: 偏多|偏空|中性, source, url }] 3～5 則,
+ *   flash?: { headline, tone: 偏多|偏空|中性, points: [{ text, impact }] 2～3 點 } }  ← 盤前快報彈窗（選填）
  */
 export function validateBrief(x, file = '') {
   const errors = [];
@@ -215,5 +216,29 @@ export function validateBrief(x, file = '') {
   });
   const v = vagueIn((x.items ?? []).map((n) => n.point));
   if (v) errors.push(`${tag}含空泛用語「${v}」`);
+  if (x.flash != null) errors.push(...validateFlash(x.flash, tag));
+  return errors;
+}
+
+/** 盤前快報彈窗（brief.flash）：一句標題＋2～3 個帶數字的重點，事實、不喊盤（CLAUDE.md §7.5） */
+export const FLASH_LIMIT = { headline: 20, point: 22 };
+const IMPACTS = ['偏多', '偏空', '中性'];
+function validateFlash(f, tag) {
+  const errors = [];
+  const t = `${tag}flash.`;
+  if (!lenOk(f.headline, FLASH_LIMIT.headline)) errors.push(`${t}headline 必須是 1～${FLASH_LIMIT.headline} 字`);
+  if (!/\d/.test(f.headline ?? '')) errors.push(`${t}headline 至少要有一個數字`);
+  if (!IMPACTS.includes(f.tone)) errors.push(`${t}tone 只能是偏多、偏空、中性`);
+  if (!Array.isArray(f.points) || f.points.length < 2 || f.points.length > 3) errors.push(`${t}points 必須 2～3 點`);
+  else f.points.forEach((p, i) => {
+    if (!lenOk(p?.text, FLASH_LIMIT.point)) errors.push(`${t}points[${i}].text 必須是 1～${FLASH_LIMIT.point} 字`);
+    if (!/\d/.test(p?.text ?? '')) errors.push(`${t}points[${i}].text 要有數字`);
+    if (!IMPACTS.includes(p?.impact)) errors.push(`${t}points[${i}].impact 只能是偏多、偏空、中性`);
+  });
+  const texts = [f.headline, ...(f.points ?? []).map((p) => p?.text)];
+  const hype = [...NEWS.hypeWords, '重磅', '快報', '震撼', '必看', '暴漲', '噴出'].find((w) => texts.some((s) => (s ?? '').includes(w)));
+  if (hype) errors.push(`${tag}flash 含喊盤用語「${hype}」`);
+  const vg = vagueIn(texts);
+  if (vg) errors.push(`${tag}flash 含空泛用語「${vg}」`);
   return errors;
 }

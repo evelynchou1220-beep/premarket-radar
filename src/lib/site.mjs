@@ -62,7 +62,7 @@ export const briefs = loadDaily(import.meta.glob('/data/briefs/*.json', { eager:
 // AI Judge 檢查結果（data/judge/<日期>.json，由 npm run judge-save 產生；規則見 .claude/skills/judge/SKILL.md）
 export const JUDGE_LABEL = {
   J1: '數字對得上', J2: '沒有說得太滿', J3: '新聞是事實', J4: '因果合理', J5: '反方具體',
-  R1: '數字對得上', R2: '沒有偷偷預測', R3: '標題不誇大', B1: '標題是事實', B2: '方向有根據',
+  R1: '數字對得上', R2: '沒有偷偷預測', R3: '標題不誇大', B1: '標題是事實', B2: '方向有根據', B3: '快報不誇大',
 };
 export const judgeItems = Object.fromEntries(
   Object.values(import.meta.glob('/data/judge/*.json', { eager: true, import: 'default' }))

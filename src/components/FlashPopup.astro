@@ -1,0 +1,102 @@
+---
+// 盤前快報彈窗（CLAUDE.md §3.3、§7.5）：07:20 晨報寫的 brief.flash（標題＋2～3 個帶數字的重點）。
+// 只在「預測日當天、台北時間 09:00 前」由瀏覽器判斷後跳出；晨報沒有 flash 的日子不跳。
+// 開盤預測總結（幾檔開高／開低／平盤）由程式從報告計算，不是 AI 寫的。
+import { getReports, briefs, watchlist, url, md, weekday } from '../lib/site.mjs';
+
+const brief: any = briefs[0];
+const flash = brief?.flash;
+let count: Record<string, number> = {};
+if (flash) {
+  const codes = new Set(watchlist.stocks.map((s: any) => s.code));
+  for (const r of await getReports()) {
+    if (r.data.target !== brief.date || !codes.has(r.data.code) || !r.open?.label) continue;
+    count[r.open.label] = (count[r.open.label] ?? 0) + 1;
+  }
+}
+const order = ['開高', '開低', '平盤'];
+const call = order.filter((k) => count[k]).map((k) => `${count[k]} 檔${k}`).join('・');
+const lead = order.reduce((a, k) => ((count[k] ?? 0) > (count[a] ?? 0) ? k : a), '平盤');
+const callTone = { 開高: 'up', 開低: 'down', 平盤: 'flat' }[lead];
+const tone = (v: string) => ({ 偏多: 'up', 偏空: 'down' } as Record<string, string>)[v] ?? 'flat';
+// 數字放大上色：先跳脫，再把數字（含 +−、千分位、% 億 兆 萬 點 張 元）包成 <b>
+const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const hl = (s: string, t: string) => esc(s).replace(/[+−-]?\d[\d,.]*\s*(%|億|兆|萬|點|張|元)?/g, (m) => `<b class="num ${t}">${m}</b>`);
+---
+{flash && (
+  <div class="flash-mask" id="flash" data-date={brief.date} hidden>
+    <div class="flash-wrap">
+      <article class="flash-card" role="dialog" aria-modal="true" aria-labelledby="flash-title">
+        <button class="flash-x" type="button" data-close aria-label="關閉">✕</button>
+        <div class:list={['flash-hero', tone(flash.tone)]}>
+          <span class="flash-badge">盤前快報</span><span class="flash-date num">{md(brief.date)}（{weekday(brief.date)}）</span>
+          <h2 id="flash-title" set:html={hl(flash.headline, tone(flash.tone))} />
+        </div>
+        <ul>
+          {flash.points.map((p: any) => <li set:html={hl(p.text, tone(p.impact))} />)}
+        </ul>
+        {call && <div class:list={['flash-call', callTone]}><span>開盤預測</span><strong>{call}</strong></div>}
+        <div class="flash-foot">
+          <a class="flash-go" href={url('predict')} data-close>看今天的預測 →</a>
+          <button class="flash-skip" type="button" data-hide>今天不再顯示</button>
+        </div>
+      </article>
+    </div>
+  </div>
+)}
+
+<script>
+  const box = document.getElementById('flash');
+  if (box) {
+    const date = box.dataset.date;
+    const now = new Date(Date.now() + 8 * 3600e3); // 台北時間
+    const today = now.toISOString().slice(0, 10);
+    const beforeOpen = now.getUTCHours() * 60 + now.getUTCMinutes() < 540;
+    const get = (s: Storage | undefined, k: string) => { try { return s?.getItem(k); } catch { return null; } };
+    const set = (s: Storage | undefined, k: string, v: string) => { try { s?.setItem(k, v); } catch {} };
+    const ls = (() => { try { return localStorage; } catch { return undefined; } })();
+    const ss = (() => { try { return sessionStorage; } catch { return undefined; } })();
+    if (date === today && beforeOpen && get(ls, 'flash-hide') !== date && get(ss, 'flash-closed') !== date) {
+      const close = () => { box.hidden = true; set(ss, 'flash-closed', date!); document.removeEventListener('keydown', onKey); };
+      const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') close(); };
+      box.hidden = false;
+      box.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', close));
+      box.querySelector('[data-hide]')?.addEventListener('click', () => { set(ls, 'flash-hide', date!); close(); });
+      box.addEventListener('click', (e) => { if (e.target === box) close(); });
+      document.addEventListener('keydown', onKey);
+      (box.querySelector('.flash-go') as HTMLElement | null)?.focus();
+    }
+  }
+</script>
+
+<style>
+  .flash-mask { position: fixed; inset: 0; z-index: 50; background: rgba(4, 6, 10, 0.72); display: grid; place-items: center; padding: 24px 16px; overflow: auto; }
+  .flash-mask[hidden] { display: none; }
+  .flash-wrap { width: min(440px, 100%); }
+  .flash-card { position: relative; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); }
+  .flash-hero { padding: 20px 20px 18px; background: linear-gradient(160deg, var(--accent-bg), var(--panel) 70%); }
+  .flash-hero.up { background: radial-gradient(120% 90% at 100% 0%, var(--up-bg), transparent 60%), linear-gradient(160deg, var(--accent-bg), var(--panel) 70%); }
+  .flash-hero.down { background: radial-gradient(120% 90% at 100% 0%, var(--down-bg), transparent 60%), linear-gradient(160deg, var(--accent-bg), var(--panel) 70%); }
+  .flash-badge { display: inline-block; font-size: 14px; font-weight: 700; color: var(--bg); background: var(--accent); padding: 3px 10px; border-radius: 999px; }
+  .flash-date { color: var(--muted); font-size: 14px; margin-left: 8px; }
+  .flash-x { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border: 0; background: none; color: var(--muted); font-size: 22px; cursor: pointer; border-radius: 8px; }
+  .flash-x:hover { background: var(--panel-2); color: var(--text); }
+  .flash-card h2 { margin: 14px 0 0; font-size: clamp(26px, 7.5vw, 34px); line-height: 1.2; font-weight: 700; color: var(--text); }
+  .flash-card ul { list-style: none; margin: 0; padding: 14px 18px 4px; display: grid; gap: 10px; }
+  .flash-card li { position: relative; padding-left: 30px; font-size: 17px; font-weight: 500; line-height: 1.45; }
+  .flash-card li::before { content: '✔'; position: absolute; left: 4px; color: var(--accent); font-weight: 700; }
+  .flash-card :global(b.num) { font-size: 1.1em; }
+  .flash-card :global(b.up) { color: var(--up); }
+  .flash-card :global(b.down) { color: var(--down); }
+  .flash-card :global(b.flat) { color: var(--text); }
+  .flash-call { margin: 12px 18px 0; padding: 12px 14px; border-radius: 12px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; background: var(--flat-bg); }
+  .flash-call span { color: var(--muted); font-size: 14px; }
+  .flash-call strong { font-size: 21px; }
+  .flash-call.up { background: var(--up-bg); } .flash-call.up strong { color: var(--up); }
+  .flash-call.down { background: var(--down-bg); } .flash-call.down strong { color: var(--down); }
+  .flash-foot { padding: 16px 18px 18px; }
+  .flash-go { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 12px; font-size: 17px; font-weight: 700; background: var(--accent); color: var(--bg); text-decoration: none; }
+  .flash-go:hover { filter: brightness(1.08); text-decoration: none; }
+  .flash-skip { display: block; margin: 8px auto 0; min-height: 36px; border: 0; background: none; color: var(--dim); font: inherit; font-size: 14px; cursor: pointer; }
+  .flash-skip:hover { color: var(--muted); }
+</style>

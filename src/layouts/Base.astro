@@ -2,6 +2,7 @@
 // 全站共用版型：每個頁面都必須包在 <Base> 裡（CLAUDE.md §3）。
 import '../styles/global.css';
 import { SITE_NAME, SITE_TAGLINE, url } from '../lib/site.mjs';
+import FlashPopup from '../components/FlashPopup.astro';
 
 interface Props { title?: string; description?: string; active?: string }
 const { title, description = SITE_TAGLINE, active = '' } = Astro.props;
@@ -43,6 +44,8 @@ const nav = [
     <main class="wrap">
       <slot />
     </main>
+
+    <FlashPopup />
 
     <footer class="site-footer">
       <div class="wrap">
