@@ -3,6 +3,7 @@
 import '../styles/global.css';
 import { SITE_NAME, SITE_TAGLINE, url } from '../lib/site.mjs';
 import FlashPopup from '../components/FlashPopup.astro';
+import Assistant from '../components/Assistant.astro';
 
 interface Props { title?: string; description?: string; active?: string }
 const { title, description = SITE_TAGLINE, active = '' } = Astro.props;
@@ -46,6 +47,7 @@ const nav = [
     </main>
 
     <FlashPopup />
+    <Assistant />
 
     <footer class="site-footer">
       <div class="wrap">
@@ -107,7 +109,7 @@ const nav = [
   .clock { margin-left: auto; font-size: 12px; color: var(--muted); white-space: nowrap; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; }
   .clock[data-state='pre'] { color: var(--accent); border-color: rgba(245, 165, 36, 0.4); }
   main { padding-top: 24px; padding-bottom: 48px; min-height: 70vh; }
-  .site-footer { border-top: 1px solid var(--line); padding: 24px 0 32px; color: var(--muted); font-size: 13px; }
+  .site-footer { border-top: 1px solid var(--line); padding: 24px 0 88px; color: var(--muted); font-size: 13px; }
   @media (max-width: 760px) {
     .bar { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 6px; gap: 6px 12px; }
     nav { order: 3; width: 100%; }

@@ -1,0 +1,159 @@
+---
+// AI 盤前助理（CLAUDE.md §3.3）：右下角圓形按鈕，點開是小對話框。
+// 問題送到 Cloudflare Worker（worker/），它從 /assistant-index.json 找相關段落，再交給 Workers AI 免費模型回答。
+// Worker 連不上、每日額度用完時，改在瀏覽器裡搜尋索引，只列出相關段落（src/lib/rag.mjs）。
+import { url } from '../lib/site.mjs';
+
+const API = import.meta.env.PUBLIC_ASSISTANT_URL || 'https://premarket-assistant.premarket-radar.workers.dev';
+const INDEX = url('assistant-index.json').replace(/\/$/, '');
+const SUGGEST = ['今天台積電為什麼預測開高？', '最近的戰績如何？', '昨天外資買賣超多少？', '融資增加代表什麼？'];
+---
+<div class="ast" id="ast" data-api={API} data-index={INDEX}>
+  <button class="ast-fab" type="button" aria-label="開啟 AI 盤前助理" aria-expanded="false" aria-controls="ast-panel">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.4 1.2 4.6 3.1 6.1L4.4 21l3.9-2.1c1.2.4 2.4.6 3.7.6 5.5 0 10-3.8 10-8.5S17.5 3 12 3Zm-4 9.6a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Z"/></svg>
+  </button>
+  <section class="ast-panel" id="ast-panel" role="dialog" aria-label="AI 盤前助理" hidden>
+    <header>
+      <div><b>AI 盤前助理</b><small>根據本站資料回答・不提供買賣建議</small></div>
+      <button type="button" class="ast-x" aria-label="關閉">✕</button>
+    </header>
+    <div class="ast-log" aria-live="polite">
+      <div class="ast-msg bot">你好！可以問我網站上的預測、數據、戰績或判斷規則。</div>
+      <div class="ast-sug">{SUGGEST.map((s) => <button type="button">{s}</button>)}</div>
+    </div>
+    <form class="ast-form">
+      <input type="text" maxlength="200" placeholder="輸入問題…" aria-label="問題" autocomplete="off" />
+      <button type="submit" aria-label="送出">➤</button>
+    </form>
+  </section>
+</div>
+
+<script>
+  import { prepare, search, ADVICE, ADVICE_REPLY } from '../lib/rag.mjs';
+
+  const root = document.getElementById('ast')!;
+  const fab = root.querySelector('.ast-fab') as HTMLButtonElement;
+  const panel = root.querySelector('.ast-panel') as HTMLElement;
+  const log = root.querySelector('.ast-log') as HTMLElement;
+  const form = root.querySelector('.ast-form') as HTMLFormElement;
+  const input = form.querySelector('input') as HTMLInputElement;
+  const send = form.querySelector('button') as HTMLButtonElement;
+  const { api, index } = root.dataset;
+
+  const toggle = (open: boolean) => {
+    panel.hidden = !open;
+    fab.setAttribute('aria-expanded', String(open));
+    root.classList.toggle('open', open);
+    if (open) input.focus();
+  };
+  fab.addEventListener('click', () => toggle(panel.hidden));
+  root.querySelector('.ast-x')!.addEventListener('click', () => toggle(false));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) toggle(false); });
+
+  const add = (cls: string, text: string) => {
+    const el = document.createElement('div');
+    el.className = `ast-msg ${cls}`;
+    el.textContent = text;
+    log.appendChild(el);
+    log.scrollTop = log.scrollHeight;
+    return el;
+  };
+  const addSources = (el: HTMLElement, sources: { title: string; url: string }[]) => {
+    if (!sources?.length) return;
+    const box = document.createElement('div');
+    box.className = 'ast-src';
+    box.append('出處：');
+    sources.slice(0, 3).forEach((s) => {
+      const a = document.createElement('a');
+      a.href = s.url; a.textContent = s.title;
+      box.appendChild(a);
+    });
+    el.appendChild(box);
+  };
+
+  // 瀏覽器端備援：只列出相關段落
+  let prep: any;
+  const localSearch = async (q: string) => {
+    prep ??= prepare(await fetch(index!).then((r) => r.json()));
+    return search(prep, q, 3);
+  };
+  const fallback = async (el: HTMLElement, q: string, note: string, hits?: any[]) => {
+    hits ??= await localSearch(q).catch(() => []);
+    if (!hits!.length) { el.textContent = '網站資料裡沒有找到相關內容。'; return; }
+    el.textContent = `${note}以下是最相關的資料：`;
+    hits!.forEach((c: any) => {
+      const p = document.createElement('div');
+      p.className = 'ast-snip';
+      p.textContent = c.text.length > 160 ? c.text.slice(0, 160) + '…' : c.text;
+      el.appendChild(p);
+    });
+    addSources(el, hits!);
+  };
+
+  let busy = false;
+  const askQ = async (q: string) => {
+    q = q.trim();
+    if (!q || busy) return;
+    busy = true; send.disabled = true;
+    log.querySelector('.ast-sug')?.remove();
+    add('me', q);
+    input.value = '';
+    const el = add('bot wait', '思考中…');
+    try {
+      if (ADVICE.test(q)) { el.textContent = ADVICE_REPLY; return; }
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 30000);
+      const r = await fetch(`${api}/ask`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ q }), signal: ctl.signal });
+      clearTimeout(timer);
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error ?? r.status);
+      if (d.answer) { el.textContent = d.answer; addSources(el, d.sources); }
+      else await fallback(el, q, d.limited ? '今天的提問次數已用完，' : 'AI 暫時無法回答，', d.sources);
+    } catch {
+      await fallback(el, q, 'AI 暫時連不上，');
+    } finally {
+      el.classList.remove('wait');
+      busy = false; send.disabled = false;
+      log.scrollTop = log.scrollHeight;
+    }
+  };
+  form.addEventListener('submit', (e) => { e.preventDefault(); askQ(input.value); });
+  log.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('.ast-sug button');
+    if (b) askQ(b.textContent ?? '');
+  });
+</script>
+
+<style>
+  .ast-fab { position: fixed; right: 20px; bottom: 20px; z-index: 40; width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--accent); color: var(--bg); display: grid; place-items: center; cursor: pointer; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); transition: transform 0.15s; }
+  .ast-fab:hover { transform: scale(1.06); }
+  .ast-fab:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  .ast.open .ast-fab { transform: rotate(-8deg) scale(0.94); }
+  .ast-panel { position: fixed; right: 20px; bottom: 88px; z-index: 41; width: 360px; height: min(520px, calc(100vh - 120px)); display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 16px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55); overflow: hidden; }
+  .ast-panel[hidden] { display: none; }
+  .ast-panel header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 8px 12px 16px; border-bottom: 1px solid var(--line); background: linear-gradient(160deg, var(--accent-bg), var(--panel) 70%); }
+  .ast-panel header b { display: block; font-size: 16px; }
+  .ast-panel header small { display: block; color: var(--muted); font-size: 12px; }
+  .ast-x { width: 40px; height: 40px; border: 0; background: none; color: var(--muted); font-size: 18px; cursor: pointer; border-radius: 8px; }
+  .ast-x:hover { background: var(--panel-2); color: var(--text); }
+  .ast-log { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .ast-msg { max-width: 88%; padding: 9px 12px; border-radius: 12px; font-size: 14px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .ast-msg.bot { align-self: flex-start; background: var(--panel-2); border-top-left-radius: 4px; }
+  .ast-msg.me { align-self: flex-end; background: var(--accent); color: var(--bg); border-top-right-radius: 4px; font-weight: 500; }
+  .ast-msg.wait { color: var(--muted); }
+  .ast-snip { margin-top: 8px; padding-left: 8px; border-left: 2px solid var(--line-strong); color: var(--muted); font-size: 13px; }
+  .ast-src { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 12px; color: var(--dim); }
+  .ast-src a { color: var(--info); }
+  .ast-sug { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ast-sug button { min-height: 32px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: none; color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+  .ast-sug button:hover { border-color: var(--accent); color: var(--accent); }
+  .ast-form { display: flex; gap: 8px; padding: 10px; border-top: 1px solid var(--line); }
+  .ast-form input { flex: 1; min-width: 0; height: 40px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--text); font: inherit; font-size: 16px; }
+  .ast-form input:focus { outline: none; border-color: var(--accent); }
+  .ast-form button { width: 40px; height: 40px; border-radius: 10px; border: 0; background: var(--accent); color: var(--bg); font-size: 16px; cursor: pointer; }
+  .ast-form button:disabled { opacity: 0.5; cursor: wait; }
+  @media (max-width: 640px) {
+    .ast-fab { right: 14px; bottom: 14px; width: 52px; height: 52px; }
+    .ast-panel { right: 12px; left: 12px; bottom: 76px; width: auto; height: min(70vh, calc(100vh - 100px)); }
+  }
+</style>

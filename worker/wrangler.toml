@@ -1,0 +1,19 @@
+# AI 盤前助理的後端（Cloudflare Workers 免費方案，CLAUDE.md §3.3）
+# 部署：cd worker && npx wrangler deploy
+name = "premarket-assistant"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+INDEX_URL = "https://evelynchou1220-beep.github.io/premarket-radar/assistant-index.json"
+ALLOW_ORIGINS = "https://evelynchou1220-beep.github.io,http://localhost:4321"
+MODEL = "@cf/qwen/qwen3.8-27b"
+FALLBACK_MODEL = "@cf/zai-org/glm-4.7-flash"
+DAILY_LIMIT = "20"
+
+[[kv_namespaces]]
+binding = "LIMIT"
+id = "0fee5c8cdd1341fa838eb5f758fb6445"
