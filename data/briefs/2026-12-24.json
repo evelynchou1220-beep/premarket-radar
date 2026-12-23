@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-24",
+  "createdAt": "2026-12-24T07:45+08:00",
+  "flash": {
+    "headline": "費半 -2.91%，夜盤反彈 2.14%",
+    "tone": "中性",
+    "points": [
+      {
+        "text": "台積電 ADR -2.29%",
+        "impact": "偏空"
+      },
+      {
+        "text": "台指期夜盤 +2.14%",
+        "impact": "偏多"
+      },
+      {
+        "text": "國安基金擴至 1 兆過初審",
+        "impact": "偏多"
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "美 AI 晶片出口管制升級，資金轉向資安、網通與機器人",
+      "point": "費半 12/23 -2.91%、台積電 ADR -2.29%，半導體權值股開盤仍有賣壓；夜盤 +2.14% 部分反彈",
+      "impact": "偏空",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Hd1c4TDVlMVdRbXUzem5VbHNWai1pVnljTHZ4OFlFMGhXdkxmWEx3cHhVOFVucFIyN3RlZnBTSUtLVDhXVFFLaVUyMWllZFk?oc=5"
+    },
+    {
+      "title": "立院通過修正草案初審，國安基金規模擬擴至 1 兆元",
+      "point": "尚未三讀；若擴編落實，大跌時下檔政策資金支撐增強",
+      "impact": "偏多",
+      "source": "公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TSF9BSmItTDN6LThaZW1VZlQzQktCbUx2Mng4Tk14TG9uZkVtY2JhT1dEblJGaDRvQjE5SnN0aTdjSVhFMlhhUFBDYi1nWFk?oc=5"
+    },
+    {
+      "title": "國安基金前九次護盤，處分持股獲利繳庫 664.03 億元",
+      "point": "財政部說明護盤歷史獲利，緩解市場對基金進場虧損的疑慮",
+      "impact": "中性",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSUNzQmlBZDdoUHFpR0E2UmpDSDJHR0RBTl9SY1A5WS1JeTd3dzVsR3VmQno2b2d0ODdHN0JQQm5UNjQ1WDdUUTJvbWVuRGUzMUdNTDFrUEMtQdIBX0FVX3lxTE9vZ0owRy1hTWdTaXFtYzlxNllLdDItTThheTM5b3VoUy13ZTlHdnY5WVJzT0pFczlTUVA3WWktLWVvNDVCMUZrNHVHNUg3aGdVZS14Z2oxZUlKYWh5d3kw?oc=5"
+    }
+  ]
+}
