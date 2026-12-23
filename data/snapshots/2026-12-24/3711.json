@@ -1,6 +1,6 @@
 {
  "news": {
-  "fetchedAt": "2026-12-23T15:42:38.859Z",
+  "fetchedAt": "2026-12-23T21:47:27.573Z",
   "since": "2026-12-23T13:30+08:00",
   "stock": [
    {
@@ -15,6 +15,26 @@
    }
   ],
   "market": [
+   {
+    "title": "國安基金銀彈翻倍至1兆 台股仍重跌失守3萬8",
+    "source": "卡優新聞網",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DX3RMTGxOVVRGb1l5Tko3X3NFQi03eVJaMTQ4UTNTY2xsZUNjcjZzRWhxSWhiNHJGNll5R2k0X0pmM2VPaEFXTklBcHZRemNYS0lzMVhEdjhPdw?oc=5",
+    "time": "2026-12-23T19:14:05.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金前九次護盤 處分持股獲利繳庫數達664.03億元",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSUNzQmlBZDdoUHFpR0E2UmpDSDJHR0RBTl9SY1A5WS1JeTd3dzVsR3VmQno2b2d0ODdHN0JQQm5UNjQ1WDdUUTJvbWVuRGUzMUdNTDFrUEMtQdIBX0FVX3lxTE9vZ0owRy1hTWdTaXFtYzlxNllLdDItTThheTM5b3VoUy13ZTlHdnY5WVJzT0pFczlTUVA3WWktLWVvNDVCMUZrNHVHNUg3aGdVZS14Z2oxZUlKYWh5d3kw?oc=5",
+    "time": "2026-12-23T14:59:26.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": true
+   },
    {
     "title": "晶片股恐現政治折價！美出口管制升級引爆恐慌分析師：止跌只能自然靜待、「減碼拉高現金」保彈性",
     "source": "Yahoo股市",
@@ -56,6 +76,16 @@
     "trusted": false
    },
    {
+    "title": "美晶片出口管制 我電子產品庫存增加 11月工業生產仍增近3成",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOSksyN0RzcV9sVURqNHJxcXFGY0NfcEVwQWdGVUZLWTJITF83Rm5hQnM5Q2c5YklBVTFnVmJzNzR6SFE2bmd6VjhhSGhIbVdlMkRJZXpJeHAyZFJXOEdGdDlHMUdBYnZsV1N5LVY4S1dORGM3T0M0Z1dEZl9nWWpvZVlBU3RPYm9JaWlXdVJfaUJfcVItTXZKZTAzaFhEWU9xMzZaaGRaYVRuRjRSdUEtX19zV2xidEgxajc0S2stMjMyY25tcy04a1I4cy1md3czeWRpWGFOcGRyblhaTHFWR3ItNUVoM3ZRTFMyLUI1NERxRHFWeV9uOGtweHNLOG5ZUzMwR1oyNHZUdG9fN1ZCcG9SMm5MYnVoOGxMVllOckE0VGpYOUNNbmJUdEdjVGtNWlZ4elFCNklqNXEyMExPR3VONnAtdFNDeGtqZlg0b2ZqRmFrSDFTTVNqV3NuMmlLS0kzUmFVbDRMd1ZDcC1nY1M5eUd0UkhsZTU4SXJWellZUkJOejhJQnhhTEt0dw?oc=5",
+    "time": "2026-12-23T12:24:43.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
     "title": "立院通過修正草案初審 國安基金規模擬擴至1兆",
     "source": "公視新聞",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TSF9BSmItTDN6LThaZW1VZlQzQktCbUx2Mng4Tk14TG9uZkVtY2JhT1dEblJGaDRvQjE5SnN0aTdjSVhFMlhhUFBDYi1nWFk?oc=5",
@@ -68,8 +98,8 @@
    {
     "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
     "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlkyaFBSLXV4b2taQXNUcVFoNjBIMGRZaFJMYjlKWW02LUdGQjFjWFBGY0UwbGZuYjlIZnhfczlJbzRUSXNZekFwYi1qalJXVW8tOTJ1Q3NFVi1EYUcwWFljN1lZT1BZNWlncjkyX2dIZzNGeHBIei1YUThQTFhfNG80blYtMlRoTktCTG1DTzc?oc=5",
-    "time": "2026-12-23T11:14:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSERTX3ZQTFdpZUlYZEM2TGhXQXU4eDFfcHlEWFpfM0NuRHA5YTRnMWItZnA3X2ZlYWJQN0pHM05NU3NzSWdzMUJBTmlYRzM0bjZNRTk4Yl9NR3Y3YlI5UzFKVjRUY0ZVU0RFOENDTGdJZ0RncnNQb1l4c2JnSUJ4eV9MZjlmcmdHTXdaZTVOcnE?oc=5",
+    "time": "2026-12-23T10:49:18.000Z",
     "tags": [],
     "trusted": false
    },
@@ -102,36 +132,6 @@
      "國安基金"
     ],
     "trusted": false
-   },
-   {
-    "title": "國安基金加碼初審通過台指期夜盤反彈- 證券",
-    "source": "工商時報",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sdXpRNGtLMmJBM09vbFd6NGZ4M3YzdG9FTFpVcmhSRVp3NTcwOWxMQ2tGU0lscUJJX0J2ZmZ6d1U4ZGFqR083T1UwV25nd2dWZW8tbmtvaHBkTW9sdVlV?oc=5",
-    "time": "2026-12-23T07:46:00.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "國安基金擴至1兆初審過關！銀行融資增至5倍 四大基金備而不用",
-    "source": "民報",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KTzh2bUROSjdZeVV2eEJJTzFKRnZvRUNMTEUzVWZlRnJMS2d5LTJIVEh3NE9IbS0zRDY0TklyS3llSFEyRVlyYU93YVB3NTJpRFdVTFBaWTdSVUFucVJ3ek9oZEQ?oc=5",
-    "time": "2026-12-23T07:33:22.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "立院初審過關！國安基金銀彈擴大至1兆元",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPY2JBczkyT0NjYUo0eUkyVU1IR3hScnE3XzdfbjdXZWxnYTUxVzNtcS15QnhoUUFYRXBMb3g2Wk5KRWkzWVM4R0JQNklQV3doLWNvVnBjdDdscE1YbFd1UjJEaVBOenRhdW9rTGZuV3dMTExrSVAyaUNtbTdZMkp2N0VGZXZuT2ZkVVlFcUtIQUNyVXdzSXlvTDZGRU0tRmQ1TlJlcHdidVE0bW15ZHduM1czVHZSNVdyQVNnMjRlYUp3LTg0RGZZTWN3S2c4ZzVpNjlRUXB4OVhRLUFfbDlTWmJzSldHdU12NjNEVmp0RW9XYmZvUlItTlBLeG9XS0U5NHZ4bEVJZUxoZzVhN0FhUTZmalNxMHAzLVpLTlVvUHhETENGMlp5ZFdB?oc=5",
-    "time": "2026-12-23T07:26:53.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
    }
   ]
  },
@@ -142,16 +142,11 @@
   "basedOn": "2026-12-23",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-23T15:42:38.860Z",
+  "fetchedAt": "2026-12-23T21:47:27.573Z",
   "newsSince": "2026-12-23T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-21）早於台股最後收盤日 2026-12-23",
-   "ADR（2026-12-21）早於台股最後收盤日 2026-12-23"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-21）早於台股最後收盤日 2026-12-23；ADR（2026-12-21）早於台股最後收盤日 2026-12-23。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -5018,9 +5013,9 @@
    "night": {
     "session": "2026-12-23",
     "contract": "臺指期017",
-    "close": 37619,
+    "close": 38162,
     "ref": 37364,
-    "changePct": 0.68
+    "changePct": 2.14
    }
   },
   "foreignFuturesOI": {
@@ -5188,49 +5183,49 @@
    {
     "date": "2026-12-23",
     "foreign": 103.9,
-    "usdtwd": 33.092
+    "usdtwd": 33.041
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-21",
-   "close": 10125.62,
-   "prevClose": 10194.41,
-   "changePct": -0.67,
+   "date": "2026-12-23",
+   "close": 9831.26,
+   "prevClose": 10125.62,
+   "changePct": -2.91,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-21",
-   "close": 25017.28,
-   "prevClose": 24888.18,
-   "changePct": 0.52,
+   "date": "2026-12-23",
+   "close": 25028.96,
+   "prevClose": 25017.28,
+   "changePct": 0.05,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-21",
-   "close": 7349.16,
-   "prevClose": 7301.33,
-   "changePct": 0.66,
+   "date": "2026-12-23",
+   "close": 7378.44,
+   "prevClose": 7349.16,
+   "changePct": 0.4,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-21",
-   "close": 49799.83,
-   "prevClose": 49574.63,
-   "changePct": 0.45,
+   "date": "2026-12-23",
+   "close": 50106.46,
+   "prevClose": 49799.83,
+   "changePct": 0.62,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-21",
-   "close": 17,
-   "prevClose": 17.39,
-   "changePct": -2.24,
+   "date": "2026-12-23",
+   "close": 15.68,
+   "prevClose": 17,
+   "changePct": -7.76,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5252,16 +5247,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-23",
-   "close": 33.07,
+   "close": 33.04,
    "prevClose": 33.02,
-   "changePct": 0.16,
+   "changePct": 0.08,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.113,
-    "to": 33.067,
+    "to": 33.041,
     "fromTime": "2026-12-23 14:00",
-    "toTime": "2026-12-23 23:42",
-    "changePct": -0.14
+    "toTime": "2026-12-24 05:46",
+    "changePct": -0.22
    }
   },
   "taiex": {
@@ -5275,13 +5270,13 @@
  },
  "adr": {
   "symbol": "ASX",
-  "date": "2026-12-21",
-  "close": 32.99,
-  "prevClose": 33.46,
-  "changePct": -1.4,
+  "date": "2026-12-23",
+  "close": 31.45,
+  "prevClose": 32.99,
+  "changePct": -4.67,
   "name": "日月光投控 ADR",
   "ratio": 2,
-  "impliedTwd": 545.5
+  "impliedTwd": 519.6
  },
  "hints": {
   "kline": {
@@ -5334,8 +5329,8 @@
   },
   "txf": {
    "signal": "偏多",
-   "strength": "中",
-   "data": "臺指期017夜盤 37619（+0.68%，相對日盤收盤 37364）",
+   "strength": "強",
+   "data": "臺指期017夜盤 38162（+2.14%，相對日盤收盤 37364）",
    "source": "期交所即時行情，夜盤 2026-12-23"
   },
   "futures_oi": {
@@ -5345,16 +5340,16 @@
    "source": "期交所 OpenAPI，2026-12-22"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-23 晚間的美股收盤（最新為 2026-12-21，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "強",
+   "data": "費半 -2.91%、那指 +0.05%、標普 +0.4%（2026-12-23 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "adr": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-23 晚間的 ADR 收盤（最新為 2026-12-21，已反映在台股收盤）",
-   "source": "Yahoo Finance ASX"
+   "signal": "偏空",
+   "strength": "強",
+   "data": "日月光投控 ADR 31.45 美元（-4.67%，2026-12-23 美股收盤）。ADR 長期有溢價，只看漲跌幅",
+   "source": "Yahoo Finance ASX，2026-12-23"
   },
   "asia": {
    "signal": "偏空",
@@ -5369,10 +5364,10 @@
    "source": "公開資訊觀測站 月營收，2026-11"
   },
   "fx": {
-   "signal": "中性",
-   "strength": null,
-   "data": "台股收盤後新台幣升值 0.14%（美元兌台幣 33.113 → 33.067）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-23 14:00～2026-12-23 23:42"
+   "signal": "偏多",
+   "strength": "弱",
+   "data": "台股收盤後新台幣升值 0.22%（美元兌台幣 33.113 → 33.041）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-23 14:00～2026-12-24 05:46"
   }
  }
 }
