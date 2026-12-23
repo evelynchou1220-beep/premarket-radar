@@ -24,7 +24,6 @@ const fails = checks.filter(([, c]) => !c.pass);
             <p><b>{JUDGE_LABEL[k as keyof typeof JUDGE_LABEL]}</b>：「{c.quote}」<span class="muted">—{c.reason}</span></p>
           ))
         : <p class="muted">全部通過。</p>}
-      <p class="dim">另一個 AI 依固定是非題檢查這份文字（規則 {it.version}），只看當時的資料、不看實際漲跌；只記錄、不修改原文。</p>
     </div>
   </details>
 )}

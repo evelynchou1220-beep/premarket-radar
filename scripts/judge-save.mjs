@@ -4,7 +4,7 @@
 // 評審規則見 .claude/skills/judge/SKILL.md。
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
-export const VERSION = 'v1';
+export const VERSION = 'v2';
 export const CHECKS = { report: ['J1', 'J2', 'J3', 'J4', 'J5'], recap: ['R1', 'R2', 'R3'], brief: ['B1', 'B2'] };
 const OPTIONAL = { brief: ['B3'] }; // B3 只有晨報有盤前快報（flash）時才有
 
