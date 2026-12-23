@@ -1,21 +1,29 @@
 {
  "news": {
-  "fetchedAt": "2026-12-23T09:33:25.146Z",
+  "fetchedAt": "2026-12-23T15:42:25.125Z",
   "since": "2026-12-23T13:30+08:00",
   "stock": [
+   {
+    "title": "2454 聯發科 - 《聯發科》12/23 誰在大買？【臺銀證券】買超700 張居冠 - 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JMUIzVXhBLUJqeUs4TlJmYk84d05kYW9UclVCTTdaQnBPUDZsTjNDZHZPNnRuRVNoa280Zzl4WGVSN0E0TXFyVUk2QW92d1BCeFZZQ3NsbXc?oc=5",
+    "time": "2026-12-23T12:45:54.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "ASIC三雄再遭空襲！聯發科、創意承壓 Google TPU兆元商機迎大考",
+    "source": "聚財網",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44RUhaUzFrcWptalBUNmRjc3VnU3phNU9vcUdaVUwwdld0VVBjbGNZMnpMbmUtQnBEVjhydEcxZVpxRnYxWDAxbWNWQ3M?oc=5",
+    "time": "2026-12-23T10:41:24.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "台積電、聯發科、台光電…定期定額買這6檔龍頭股！PCB女王揭2027年存股攻略：為何金融股先別碰？",
     "source": "今周刊",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa1NJVThpSUU1SkR2SDF6ZlpXZlpOZE5sS2pNOW1RYW5ob21GS1RzZW5uVGZGYVhfenFCVDVXdEkzYVJvN00zSmRZOWVxSmN3bUg1alJ6SWJpTzAyQ2p5cnNvbzNxUzYzQ1BTM1MtRVFVaFFEb2dvR2NtNW9USU1IUQ?oc=5",
     "time": "2026-12-23T08:56:40.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "高股息ETF年終大換股！聯發科、日月光遭獲利了結 超馬芭樂揭法人對2027上半年的行情看法",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxNX2hYNGpOZldxeXlWMk4tUHpMbE9YNXBabGNNSDN3T2V0RUc4Z2Y0Vi1PdW9wMXhZX1J3REt1UEhYc2tWMXNYNHAxWlZGN0E5emtGXzRrVnRKank4ZFYxeGd4N2FFcWtCTEJINUFMb1dTUEp1Z1RUVXdETnJLMWdxRzBsZGRKY0tQQTVBN0pWQU5INHRUSVBkLV9YVHFkTkNaNU1QRVBod3p0MXFrSkNFOHB0cV9YQjF6SThWV0RyLTRWTUg0Sk5UT3dDbTRULV9sa2JteUEtaWlWT0c4Z2UzZ3hVRTRYc2hBbXlUOHM1Yk1XZzVtXzl5aEJvUFpDVk9MQXhXRVdCOWNjeVVzT0JWbDZ6Q2FwVGh1QVlXVERCd19xczNZQVlWYUFWNHhZR3VaWHRUdVdlRmFNOEpnb1ZXUE9IZHNBSWdGeUVLeEszT2N4UHhlaDVESDhFRkt1OU1MSmFKNmtpZkNTT2xEUUs1VTQ1MlJLMFJUSjBrVnFUWDQtSlV0Ni1RRTNkRE5iQ2hhTTVBdzJHVUlrdXI5b0J6TXh3czFqNXhCVDUxQmQ4RXNWRTFwbzdDMTJ4X1haQlFqQjVoN2xmaGQ4dVVZNzdiMDk2SnJaeW5MNmhrcGNEaG1Ia1BJcVpxSlhGVlNONUJyVDFPRERMVTBMWXNmZUd0TVB6Rmg?oc=5",
-    "time": "2026-12-23T08:01:05.000Z",
     "tags": [],
     "trusted": false
    },
@@ -45,6 +53,84 @@
    }
   ],
   "market": [
+   {
+    "title": "晶片股恐現政治折價！美出口管制升級引爆恐慌分析師：止跌只能自然靜待、「減碼拉高現金」保彈性",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOMU9JZEcxNTBJWGs0Ql9iUXFxZzY1aVgtS0swSndPYmtNV1ZxWlUxLTJ1aS1SUFFwZFlIVmkxbEtQTE5ocW4za2dLNzhDU283UnF6TEFXQTBtNXlMT3hiME5SVUJOQ1RKM0djeWlMazFGMzMwTlpvR0twSnJmNjFGeDRZdFdWMkUyN29iU3R2N0RRekU1Zi1LSFN5dGwwSlRKblItZG5Fal9mTWZTNVRXRm1BUjhrWUwxemJmV2tmZkhqRjdGVnVtaVdtdldDenlRd2R4VkRxV2NQSU9pOENsYXY1V2Q2aVl4YlRGN0k3X2NJckxNZTV5Xy1keU9VTkVGSlduOTI1MDBhVjNlbWlCT3JzdzlSeEV3cjdPcS1oZFBuNm9VWklDVjNsQ0dVQi1UbDlYSngzZ2RULXY5Wkp1aElnc0cwVHB4RjRuTVh6eXBHQTJYMF81LWFfQ0VqYlhBVmNxbDNDUHVrOXZzN0NuX0tDaGhzWXZyREtUNnZYTU5sb1RyY2xtZzRZc3pNV1JFT0FieEg4U3kzZnBnUzVKbFcxdUs5NngwajlUQ2RqOWdScTR0SE9rNFgtd0c5cTJUUlR1WG9VTjFLS3ZnMkRNSFp4TlFNd3FsS3J5QktGTlpvTFFKSzhSQVY1ZVRDeVdVdEhsWkt4NXpsdmNRbnJDaGVYWktWUFlaeGEzRi1BV0Z2RTh1dGFKMzdTQ1k?oc=5",
+    "time": "2026-12-23T13:15:00.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金闢謠：9次護盤均獲利 合計繳庫664億",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZXJqWVY4c2lUWXV0aEQzNko0SU5ZZWxJN3N2akRTNkYtWUx0TG5rQWcwTW9pMXpmd1ZhZGFnaTFTSXRuckF5R25iY0Jmc2diZ21nQ1BiZHNVcGlNT2hJ0gFkQVVfeXFMT3JsNl9za0ptVVZ6M0xUc283ZzRxTXVyemFGVzlzRTFpNW9ZQ1p6Uk05VktDbFlrd085cmM5d195NFlXWnhiZFFzbHFxM3Vrd1hHVHBLaXNXc0ZTZ3EtOENNT2t1TQ?oc=5",
+    "time": "2026-12-23T12:47:16.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "【即時新聞】美國通過晶片出口管制法案，輝達(NVDA)重挫4.5%拖累科技股領跌！-川爺講美股",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWEt0bzg2Zkl3Q0JfUWY1dktfLXRqNVYyVWIxR2UyeXU1dlMzSHpOVU9EX0FpaE5YSzNmRTJXZ2ZLV196QklTOVFyVjhoZm9GMElNSTBFaVdOSkZnSmp1RFNNQjNSUWg4WFNwcHZzcFRvUWhSS1hiQUs4MndEd3R6MEpNbw?oc=5",
+    "time": "2026-12-23T12:29:58.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "國安基金首次護盤「5天慘賠92%」？財政部揭帳本：前3次進場獲利186億元",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOUmlTNEY5dlpPVEdKampJY0FJSWctRV80OFRoVGFITHZrazNjZ05veVdIM2JTazNfUG9NSVJnU2FvNDNKbWNVajNWUHkyc3NtV1FDR0hjN3E3QXNRME1xOEFHN0VHZzBRTlZmNks1Y2I5OWQ3U1V6YlRReHJJOVdOR1d3ZUxNVXZHelBCd0xMZlFtb2VvUHEwUnZRX2RqRmtxZmFqbElEbVlITVdUb3d0ZFc0U3VvbHN1b1pXUTFDczkxRmI3YVVQbms2QnNIM3dMSUlqXzJSZ1Bjc3lqaXp0VzBkUWY2VFluR3UtZXJRc3JKeENzcGpOOURJZDVPZnFIYmdmcHE2WmhGWVJjczBhSVJ3RzJWdWRSM1V5WHMyYTZFU2hZaDBZRXVjeFdhbmFRaFhkc0thVVhOWk5iZUJFSHpjYlhyUm91RHZxNndvZWpXdkx5Y1BDb0FTMy1ZU2JUOVQ1VHB4SUNJbS1rVk5IZFMwUzBIUXk4M3hKYnFmcEV6SFdiWmFXeGFENHBOcGNhZHNDQS1OTENRak5BaFJFZUhnazlaYnZyOV9BY0VqcGRaRl91WGloVVNjenZqUVFi?oc=5",
+    "time": "2026-12-23T12:25:59.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "立院通過修正草案初審 國安基金規模擬擴至1兆",
+    "source": "公視新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TSF9BSmItTDN6LThaZW1VZlQzQktCbUx2Mng4Tk14TG9uZkVtY2JhT1dEblJGaDRvQjE5SnN0aTdjSVhFMlhhUFBDYi1nWFk?oc=5",
+    "time": "2026-12-23T11:39:28.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlkyaFBSLXV4b2taQXNUcVFoNjBIMGRZaFJMYjlKWW02LUdGQjFjWFBGY0UwbGZuYjlIZnhfczlJbzRUSXNZekFwYi1qalJXVW8tOTJ1Q3NFVi1EYUcwWFljN1lZT1BZNWlncjkyX2dIZzNGeHBIei1YUThQTFhfNG80blYtMlRoTktCTG1DTzc?oc=5",
+    "time": "2026-12-23T11:14:57.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "葉俊顯：台美關稅談判成果加乘臺灣經濟成長",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQLTRWalJWLUdKVEc5R19mY3piOUlCN3lSSVlhLXBpaGkwUkRpNUxKV2lIeGRZa0g3QUFMbjVNNlBTejhGYm1uallVOFZOQUh6WHNZdXpENFA2ZUFMazVSTDcza1F4d0YtMlV4eUt3Z3lxY0NkaFk3ay1SR0JMejhXc1VUa0hTSGpBU1VJaG5kQTVzTno3YnNZLVdGcHAyWF9JRGtRaVlPNXU0NmRsWllhRFpNUmZqMlJDN2RHXzVQcWYxMzlTNkduc2JzV1g1cGF6NFNmaGVVakFEUkc2UktGbTlnN0ZKQkVVcjVMMS1ZWENiQWV5VHNMS1NfT25oaHlBN3lBZGFGdE83ZnBza1JxYXRkT3dJYUM5eXVqWEgtX1FwZlQxRktlMDlPWVppUzNNSzJmM1dpWkVXUTZJSUdvRw?oc=5",
+    "time": "2026-12-23T09:44:37.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "美AI晶片出口管制升級、資金只會往有效率的地方…資安、網通及機器人",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Hd1c4TDVlMVdRbXUzem5VbHNWai1pVnljTHZ4OFlFMGhXdkxmWEx3cHhVOFVucFIyN3RlZnBTSUtLVDhXVFFLaVUyMWllZFk?oc=5",
+    "time": "2026-12-23T09:39:37.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": true
+   },
    {
     "title": "國安基金護盤「沒人跟」！台股2天狂瀉2249點 1兆元銀彈初審過關",
     "source": "鏡週刊Mirror Media",
@@ -76,72 +162,12 @@
     "trusted": false
    },
    {
-    "title": "美晶片出口管制升級 台股重挫1396點，收37271點",
-    "source": "芋傳媒 TaroNews",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xS0U3Vms2SkxoMnpNLUR0aTFDdXh1THBlRktSOHRVZHd5c1NnbVc5cUJ6NnJnVnRwTGdhZUdTRUVGVnJKQjNaUWZtUmtHSW9l?oc=5",
-    "time": "2026-12-23T07:23:47.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金曾「5天虧92%」？阮清華澄清：全獲利出場",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSHhTdm9HOGNabXQzYXNNN2FSWG55Z3BiMFF0dXVRX1ZMNTdwc05TeV96N2tNZHRKcU84NGFKZGx5X0NkUGNXNDg2TUNLcUdIazUwSldlZ3RaRmhZZHJxcnhMNmJwRkFuNm9GOHl0RXd0TlZzUFBaZjNYVUh3QXZsalZoczN0UlRVQU4yX2xIbTBvS2ZqNjFIeEEweGhVZFNVS0xISjUtblQ0TDF5aFZqM25yWlRuV09CWUFrTUZ6SFN4TXR2eUY1RnhORDhoeFpJWFU2NkhWZmtjU213WjE2c1JjMGdPc0M2Z1hOb3cyZW4zOXdxU212eWt1cEVGbHJUVDFVMHBYNlV3d2dheGI4QXhTbzlZdFRNbDNWd2x4YVV6cFZQQ2x2MkMzbkFSTjg?oc=5",
-    "time": "2026-12-23T07:10:31.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
     "title": "立院初審過關！國安基金銀彈擴大至1兆元",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPY2JBczkyT0NjYUo0eUkyVU1IR3hScnE3XzdfbjdXZWxnYTUxVzNtcS15QnhoUUFYRXBMb3g2Wk5KRWkzWVM4R0JQNklQV3doLWNvVnBjdDdscE1YbFd1UjJEaVBOenRhdW9rTGZuV3dMTExrSVAyaUNtbTdZMkp2N0VGZXZuT2ZkVVlFcUtIQUNyVXdzSXlvTDZGRU0tRmQ1TlJlcHdidVE0bW15ZHduM1czVHZSNVdyQVNnMjRlYUp3LTg0RGZZTWN3S2c4ZzVpNjlRUXB4OVhRLUFfbDlTWmJzSldHdU12NjNEVmp0RW9XYmZvUlItTlBLeG9XS0U5NHZ4bEVJZUxoZzVhN0FhUTZmalNxMHAzLVpLTlVvUHhETENGMlp5ZFdB?oc=5",
-    "time": "2026-12-23T07:09:40.000Z",
+    "time": "2026-12-23T07:26:53.000Z",
     "tags": [
      "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金擴編至 1 兆元！立法院初審通過，有望加碼至 2 兆嗎？第 10 度護盤現況與台股救市全解析｜股市話題",
-    "source": "永豐金證券",
-    "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxQeHVGQThtYjhNdTR5TFdHckprdHpfeTNTN2tVNUlQVUlIanVXMi1LSy1majVvM3NjalA1NHZuc3ltNWtzRkUtU09NSzZXc1duYk5IZlp4bnF6OFVxVHNaM3p3VHh6cVc4aW9mbXhXeV9rZVpmTlhmendwQy1qNDc0d2syNldybDQyV0xIZ2Y2WlVIbmRlUzFXQWNlZ0o2c0R4ZkxrSWpHSmpDMFRwRDZZUjg2MWtLYWU5MENuMzhSMF9IUFdObEI4SEVXX05lQ29iNldJa3FLam9wQ05uX1ZtOXdnMGMwd3VMVl9ld1JUVVMwNUptOHBlZFRHOWZydVBKQ3kzOFZsZnJCbEtaTzVjWWtZN0Rpbzc3VV9FSW5FTFBVR1ppVFNyOHlUQWVXX3NEekdrM1doTXlHMjBkYlBBUjVwRWhQV1ZyU2xPWm44VktrV3c3WEJyQ0ZvMG1PTEJIdGNsQ2dZZWxTS09XeHZfdHM2Y0hlMTVKSG1YNkJHVXl6YTVMTkpzX2tERVlDYkp4azJ6dUt4Mkd3MzlYTWhJTk5pbkh3cUJQaWtjY3NlbWJ2dVNNcWtpZWdZYkNjX1FydjVLQm9lbEtVRklkQ1V2SU16WHZocG1WZlRyVUNWZ2hBcGRCZVBrWDlKemRuZFVZWVhINkM1RUdoVURZQ1hVNE1DWVM0cjZlYTR3QXRCaVRvcmY2d3dablZGMmVZcnp4X3JuQ2ttbHBURHQxODRlcHc3TkxvOUxMZExtWHBuVy1ONWtDWks0dlV4TVFNaHQzQ3RlNXZJTDIwMFpDR0VvLXVZTmxGcVg3VUdaRWp5TmY3NUo3b0NzWV9wWQ?oc=5",
-    "time": "2026-12-23T06:17:59.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金翻倍過關 陳冲重砲轟：不該擴編反該裁撤 主權基金是「石器時代產物」",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNWU1rUnZ2MDhWR2hMVEhwQl9VdXZ6dnU1QXI1WGNFVmZBa29xYXJtd1dZekNnYzVCZUl4akh1dXJOaGRkNzNINFh4XzQ2bWxvUW03ZThtUmhxSUgwY25rWWJKU0JQTS1WSFdua0l3YmFUUEZlT1lJTWxMWWcwZC1aUEVqUDdMdFZJLWw0UFhYOEZLRkVPUzFrbXMtb3JSZ1RpN252dDFBa0F4eE9vT0VKNjNydnJuSGduSGtvTU82ZnZzMHloYi0yeWZuZGlsX1h0aVdQQlphaHFVMGVIQnNuejRnSzZCMUhDNUUxODZRbEx4TDZjeDdTSGJSVzVOOGVQa01uSEtrbURkb09BVjRCNUQ5VW5WbHlVZm4yZTJWU1dXNlgyV3gzR2hBMWhJOER3ZEJHaU9SbnRxZ1BmT1dvUHB3S3RZOWZxdHBqb0Vfd2U4Y3A2SXp5ankxUGNTTGhCdTN4T2w0MjJ0d2d6Q0wwRk9ES0JXSWNKbkYwQXRfNV9IQzF5Mk0xSHZUaXhldHg0WTJqMEtOenBoZmlyNnBCQjhHZGxNYXEyTjZpMGRjX2JNQ2xsM3ZadlJaOXJPV245SDQxVDh6MUhjMnV4SWhzSDh4MTBzZmxURVlPbDkwREM4NmZHalU5RFNjbThCa3lzd3JISlZvNV9CenF6bjBQTHRR?oc=5",
-    "time": "2026-12-23T06:11:15.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金擴編初審傳過關，規模擬增至 1 兆元，能擋住台股跌勢嗎？",
-    "source": "口袋證券",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yMVNlWGdLcjVad1g0SUdicXlPZVdoU21uNk1McHJKbktGWkZNZ3BzRzRjYjZaR05sbTEzNXN1Rko0TE43ekY2MHFJRmN4c19ReTVnWWxjYmx1NzE0NU5JY3pxX0txUQ?oc=5",
-    "time": "2026-12-23T06:08:52.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "美眾院通過晶片出口管制法案！台股下跌129點 台積電開盤價曝光",
-    "source": "四季線上4gTV",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TRlBNbW93X3M0cTBlSzdjQkxIbGpYRFhua3BmZVg4Y0F3OEpYc3p6dG9mTzN1RXZvaHRPQkJVbDdpRmR3OWVMai1NOTM3b2JkTzlnR1lmYw?oc=5",
-    "time": "2026-12-23T05:49:45.000Z",
-    "tags": [
-     "關稅貿易"
     ],
     "trusted": false
    }
@@ -154,16 +180,14 @@
   "basedOn": "2026-12-23",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-23T09:33:25.146Z",
+  "fetchedAt": "2026-12-23T15:42:25.125Z",
   "newsSince": "2026-12-23T13:30+08:00",
   "timingOk": false,
   "stale": [
-   "美股（2026-12-22）早於台股最後收盤日 2026-12-23"
+   "美股（2026-12-21）早於台股最後收盤日 2026-12-23"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-23 借券賣出餘額",
-   "證交所尚未公布 2026-12-23 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-12-22）早於台股最後收盤日 2026-12-23。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
+   "⏰ 時序檢查未通過：美股（2026-12-21）早於台股最後收盤日 2026-12-23。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
    {
@@ -4510,7 +4534,7 @@
    "high": 3595,
    "low": 3575,
    "close": 3580,
-   "volume": 100285
+   "volume": 0
   },
   {
    "time": "09:55",
@@ -4519,7 +4543,7 @@
    "high": 3595,
    "low": 3575,
    "close": 3595,
-   "volume": 103745
+   "volume": 3232367
   },
   {
    "time": "10:00",
@@ -4976,14 +5000,27 @@
   {
    "date": "2026-12-23",
    "foreign": -54,
-   "trust": -640,
+   "trust": -638,
    "dealer": -28,
    "dealerSelf": -27,
    "dealerHedge": -1
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-23",
+  "marginPrev": 10569,
+  "marginToday": 10520,
+  "shortPrev": 31,
+  "shortToday": 26
+ },
+ "lending": {
+  "date": "2026-12-23",
+  "prev": 9245,
+  "today": 9253,
+  "change": 8,
+  "sold": 8,
+  "returned": 0
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 71505078,
@@ -4998,12 +5035,12 @@
  "market": {
   "institutional": {
    "date": "2026-12-23",
-   "foreign": 103.9,
-   "trust": -77.2,
+   "foreign": 104.4,
+   "trust": -95.1,
    "dealer": -58.7,
    "dealerSelf": -35.9,
    "dealerHedge": -22.8,
-   "total": -32
+   "total": -49.5
   },
   "txf": {
    "date": "2026-12-23",
@@ -5018,9 +5055,9 @@
    "night": {
     "session": "2026-12-23",
     "contract": "臺指期017",
-    "close": 37603,
+    "close": 37619,
     "ref": 37364,
-    "changePct": 0.64
+    "changePct": 0.68
    }
   },
   "foreignFuturesOI": {
@@ -5046,9 +5083,9 @@
       "dealerSelf": -1358,
       "dealerHedge": -69963
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 4642,
+     "marginBalance": 373853,
+     "lendingChange": 2792
     },
     {
      "code": "00632R",
@@ -5066,9 +5103,9 @@
       "dealerSelf": -979,
       "dealerHedge": -122385
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 24722,
+     "marginBalance": 256767,
+     "lendingChange": 588
     }
    ]
   },
@@ -5188,41 +5225,41 @@
    {
     "date": "2026-12-23",
     "foreign": 103.9,
-    "usdtwd": 33.11
+    "usdtwd": 33.092
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-22",
-   "close": 9662.64,
-   "prevClose": 10125.62,
-   "changePct": -4.57,
+   "date": "2026-12-21",
+   "close": 10125.62,
+   "prevClose": 10194.41,
+   "changePct": -0.67,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-22",
-   "close": 24745.98,
-   "prevClose": 25017.28,
-   "changePct": -1.08,
+   "date": "2026-12-21",
+   "close": 25017.28,
+   "prevClose": 24888.18,
+   "changePct": 0.52,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-22",
-   "close": 7318.07,
-   "prevClose": 7349.16,
-   "changePct": -0.42,
+   "date": "2026-12-21",
+   "close": 7349.16,
+   "prevClose": 7301.33,
+   "changePct": 0.66,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-22",
-   "close": 49781.23,
-   "prevClose": 49799.83,
-   "changePct": -0.04,
+   "date": "2026-12-21",
+   "close": 49799.83,
+   "prevClose": 49574.63,
+   "changePct": 0.45,
    "label": "道瓊"
   },
   "vix": {
@@ -5252,16 +5289,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-23",
-   "close": 33.08,
+   "close": 33.07,
    "prevClose": 33.02,
-   "changePct": 0.2,
+   "changePct": 0.16,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.113,
-    "to": 33.087,
+    "to": 33.067,
     "fromTime": "2026-12-23 14:00",
-    "toTime": "2026-12-23 17:33",
-    "changePct": -0.08
+    "toTime": "2026-12-23 23:42",
+    "changePct": -0.14
    }
   },
   "taiex": {
@@ -5308,7 +5345,7 @@
   "trust": {
    "signal": "偏空",
    "strength": "強",
-   "data": "2026-12-23 投信賣超 640 張（占成交量 7.3%），連 3 日同向；近 5 日合計賣超 2,390 張",
+   "data": "2026-12-23 投信賣超 638 張（占成交量 7.3%），連 3 日同向；近 5 日合計賣超 2,388 張",
    "source": "證交所 T86，2026-12-23"
   },
   "dealer": {
@@ -5318,15 +5355,15 @@
    "source": "證交所 T86，2026-12-23"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-23 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 10,520 張（-0.46%），融券餘額 26 張",
+   "source": "證交所 MI_MARGN，2026-12-23"
   },
   "txf": {
    "signal": "偏多",
    "strength": "中",
-   "data": "臺指期017夜盤 37603（+0.64%，相對日盤收盤 37364）",
+   "data": "臺指期017夜盤 37619（+0.68%，相對日盤收盤 37364）",
    "source": "期交所即時行情，夜盤 2026-12-23"
   },
   "futures_oi": {
@@ -5338,7 +5375,7 @@
   "us_market": {
    "signal": "缺漏",
    "strength": null,
-   "data": "尚無 2026-12-23 晚間的美股收盤（最新為 2026-12-22，已反映在台股收盤）",
+   "data": "尚無 2026-12-23 晚間的美股收盤（最新為 2026-12-21，已反映在台股收盤）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5356,8 +5393,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.08%（美元兌台幣 33.113 → 33.087）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-23 14:00～2026-12-23 17:33"
+   "data": "台股收盤後新台幣升值 0.14%（美元兌台幣 33.113 → 33.067）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-23 14:00～2026-12-23 23:42"
   }
  }
 }
