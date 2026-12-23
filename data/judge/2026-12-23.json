@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "version": "v1",
-  "judgedAt": "2026-12-22T23:23:48.093Z",
+  "judgedAt": "2026-12-23T09:35:25.445Z",
   "items": {
     "2026-12-23-1303": {
       "kind": "report",
@@ -197,6 +197,26 @@
           "reason": ""
         },
         "B3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "recap-2026-12-23": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
           "pass": true,
           "quote": "",
           "reason": ""
