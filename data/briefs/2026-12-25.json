@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "createdAt": "2026-12-25T07:40+08:00",
+  "flash": {
+    "headline": "夜盤 -0.78%，費半 -0.9%",
+    "tone": "中性",
+    "points": [
+      { "text": "外資昨天買超 253 億", "impact": "偏多" },
+      { "text": "日經、韓股平均 +0.57%", "impact": "偏多" },
+      { "text": "台積電 ADR -0.5%", "impact": "偏空" }
+    ]
+  },
+  "items": [
+    {
+      "title": "國安基金護盤逾月，台股累計仍跌逾 6%",
+      "point": "護盤尚未退場、擴編 1 兆元已過初審，但成效有限，日韓同期表現較強",
+      "impact": "中性",
+      "source": "中央社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laFAyMzBVOXlWRWZYdlQ1MzhpZFI4YVl6enVqbFdzb1hmcTRKMGwyWnJxYThKS2VET2RfREVxTmUxYUxVVWxFblNsUFgtVWwyZ0Y3TU54TkdyMUZZMkE?oc=5"
+    },
+    {
+      "title": "國安基金護盤成效 台股累計仍跌逾 6%",
+      "point": "政策資金提供下檔支撐，但不公布每日買賣，對開盤只給弱偏多",
+      "impact": "偏多",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNm5TVGEtbHFqZlFvTWN6OTJYMGZBalhYOV9MeHpRMG5zaGJyRENHd1hlSmJkMTlZcGRXWE1NYU5Xams5ZXdfX3hYUU56RG42b0tMY1FkX1pZZkF5YXFUaVVma05XazRTRjdseFRBVnJfbEJmNzBLQkJ1dXF5UC1jWNIBX0FVX3lxTE5NVThoMXNabGtBMGV5Q1BoRjh4U242a1dWOWw5VlZ2NXRDbmJCaUxDODFyUGo4czA4bU41RXE3MG5aZ0c4RFhKeHRZal9oVEREb05WcDVWR0JJODdjOHh3?oc=5"
+    },
+    {
+      "title": "國安基金進場，台股相對抗跌",
+      "point": "工商時報指護盤期間台股相對抗跌，政策資金持續在場",
+      "impact": "偏多",
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zemVOTi03Y0VfblNGQk5vNkRvUlI1SlNBM2oxa2VEU3dpUXA4RUhDNFVDZmhjS3FYWkxjQmptX1JoMjdWMkRSMHdJa3VnVXhvODAySXBfMkVZejBMWVNZ?oc=5"
+    }
+  ]
+}
