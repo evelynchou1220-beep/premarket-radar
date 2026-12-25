@@ -1,6 +1,6 @@
 {
  "news": {
-  "fetchedAt": "2026-12-25T09:33:46.138Z",
+  "fetchedAt": "2026-12-25T15:39:04.572Z",
   "since": "2026-12-24T13:30+08:00",
   "stock": [
    {
@@ -21,11 +21,19 @@
    },
    {
     "title": "聖誕夜半日盤 台積電ADR溢價8.5%",
-    "source": "短新聞SHOTNEWS",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MSDRfNDM2SnJPVWRWeGhOMmVLa2cwdTFRRnR1MHBlNThnLXl1cWFpVXZpcHNIMVJ5UUUxaU01eC04cmVnVGpfMUpTS3pGYkxvYy1LVQ?oc=5",
+    "source": "蕃新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mQzFQWXZtZDJwQzJxbVpVbElhZDN2cFVUaGpFYktIaUh0ZzFzZ1EtYmZtWjZJM2hRSENEcGQ4c0V5SHo2ZzVoRUlBMFlUYldBcEE?oc=5",
     "time": "2026-12-24T23:30:00.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNzl1ODBuWmtyRzJVUWFFeUxBb1lJWWhPdTlneE9LUjE3dGlzdmptS0FwRWtVeGRTSURRaHZ1RXhvV3l2SHJubWFqR0hoYktNdFFuZXhUSUhKZ9IBX0FVX3lxTE1UTFNTYjEzcm9UdmJTVm9GX0ctc214MVE1d1I2c0l6T1lBaUJzdnh0OXJnVzlRZkszaDVpTTZEbmF4LVhOOFN0aDRPb1dPX3NKNVhMXy10VFBFMGV1cVJj?oc=5",
+    "time": "2026-12-24T23:00:00.000Z",
+    "tags": [],
+    "trusted": true
    },
    {
     "title": "馬年風向球／ABF啟動超級循環！AI基建引爆PCB、CCL商機",
@@ -34,14 +42,6 @@
     "time": "2026-12-24T19:04:37.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補",
-    "source": "經濟日報",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNzl1ODBuWmtyRzJVUWFFeUxBb1lJWWhPdTlneE9LUjE3dGlzdmptS0FwRWtVeGRTSURRaHZ1RXhvV3l2SHJubWFqR0hoYktNdFFuZXhUSUhKZ9IBX0FVX3lxTE1UTFNTYjEzcm9UdmJTVm9GX0ctc214MVE1d1I2c0l6T1lBaUJzdnh0OXJnVzlRZkszaDVpTTZEbmF4LVhOOFN0aDRPb1dPX3NKNVhMXy10VFBFMGV1cVJj?oc=5",
-    "time": "2026-12-24T13:00:00.000Z",
-    "tags": [],
-    "trusted": true
    },
    {
     "title": "日月光投控：矽品精密工業12/17~24取得廠務工程，計約5.04億元",
@@ -69,6 +69,26 @@
    }
   ],
   "market": [
+   {
+    "title": "美國出口管制出重拳！這中系半導體設備廠慘了 全年DUV微影機只產5台",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPR1Jkb0FGeEJvS3FWREh3V0pMRDZXdERnSW41a0VoczgyTlFwYUFGcE12bG9rOHViSTkwMl9Fd19mcklnUjZ1YlNoaTB3YXBfMkx4VVNNNXVkalJnazlaSlhmdnpHSnNyX2JGTkdvd0ZoN1NLbmcwU0Fzby1sT2d0WWk3UXNTaFpRdk1VSk9PWXBlNld0NTVOZGZKMTBNb3p0RS1FMm9TdVRIWmVmUGNsRUhwMUItWHlUZmRFRG5zSkN6akYwbHc4TmhzVXowVEJaY1FqQm1YWGZSX2cyTXZXZzlia2lkNHQ3b082X0lnYTBvOTc4cS0taVZXeFNWUkcyeFFzN2paOFdBMUxlSmMxSDVVOE9NZzhQbXNiZnFGX2lRUUV3eEd5d3RCR3pZWnFueS1qeWFWTFdnT3c4V3QtLWlmbnVkb0dmdUFsYmxmVFc4MW1JTFVLM1FzeExpWTdZcUMwdFBSd1lBbkJycXNuem1oWlM1cmo4eElyZ1dmZ214ZEpjbG1fQjhKaG90ZnRDNEd4T2wzRjQ4SlFlNV9vejN4eGRnb2JKa1BtdkN3T2dsWnM?oc=5",
+    "time": "2026-12-25T13:15:00.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
+    "time": "2026-12-25T11:23:38.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
    {
     "title": "台股下周慘了？川普簽發「晶片管制」聖誕禮包內行看封關行情：供應鏈緊盯「這反應」 | 李瑋萱 | 新聞",
     "source": "風傳媒",
@@ -166,26 +186,6 @@
      "國安基金"
     ],
     "trusted": false
-   },
-   {
-    "title": "國安基金進場一個多月 台股仍跌6.12％ 金管會：市場表現的反映",
-    "source": "BigGo 財經",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmT1VyR0NXRFBlWkZjVk9ySmhDTFpITTJjWU5RQm5XbzA2Y3RBREY2SVRLNmFsYUhfc2FqMnNlTWQwaWlvS3dDSFZSVEptLVlpa2VqZ1o5bzZsN2RadjRXZnNhUFNfcXpYdzhxYmtjR2dxSEMzaFNIVzFB?oc=5",
-    "time": "2026-12-24T14:35:00.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金護盤成效　台股累計仍跌逾6%",
-    "source": "經濟日報",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNm5TVGEtbHFqZlFvTWN6OTJYMGZBalhYOV9MeHpRMG5zaGJyRENHd1hlSmJkMTlZcGRXWE1NYU5Xams5ZXdfX3hYUU56RG42b0tMY1FkX1pZZkF5YXFUaVVma05XazRTRjdseFRBVnJfbEJmNzBLQkJ1dXF5UC1jWNIBX0FVX3lxTE5NVThoMXNabGtBMGV5Q1BoRjh4U242a1dWOWw5VlZ2NXRDbmJCaUxDODFyUGo4czA4bU41RXE3MG5aZ0c4RFhKeHRZal9oVEREb05WcDVWR0JJODdjOHh3?oc=5",
-    "time": "2026-12-24T13:36:33.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": true
    }
   ]
  },
@@ -200,7 +200,7 @@
    "2026-12-27"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-25T09:33:46.138Z",
+  "fetchedAt": "2026-12-25T15:39:04.572Z",
   "newsSince": "2026-12-24T13:30+08:00",
   "timingOk": false,
   "stale": [
@@ -5301,16 +5301,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-25",
-   "close": 32.98,
+   "close": 32.99,
    "prevClose": 33.05,
-   "changePct": -0.23,
+   "changePct": -0.2,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.041,
-    "to": 32.978,
+    "to": 32.989,
     "fromTime": "2026-12-24 14:00",
-    "toTime": "2026-12-25 17:23",
-    "changePct": -0.19
+    "toTime": "2026-12-25 23:30",
+    "changePct": -0.16
    }
   },
   "taiex": {
@@ -5330,7 +5330,7 @@
   "changePct": -1.78,
   "name": "日月光投控 ADR",
   "ratio": 2,
-  "impliedTwd": 509.4
+  "impliedTwd": 509.5
  },
  "hints": {
   "kline": {
@@ -5420,8 +5420,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.19%（美元兌台幣 33.041 → 32.978）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-24 14:00～2026-12-25 17:23"
+   "data": "台股收盤後新台幣升值 0.16%（美元兌台幣 33.041 → 32.989）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-24 14:00～2026-12-25 23:30"
   }
  }
 }

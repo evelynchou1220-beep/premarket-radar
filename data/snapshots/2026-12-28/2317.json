@@ -1,8 +1,32 @@
 {
  "news": {
-  "fetchedAt": "2026-12-25T09:33:36.857Z",
+  "fetchedAt": "2026-12-25T15:38:55.977Z",
   "since": "2026-12-24T13:30+08:00",
   "stock": [
+   {
+    "title": "【本週復盤】智易先轉強，鴻海、緯創AI交換器股12/28看點-起漲K線",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOEhxRGxFSHc2WVVPWDd6RFRfOXhhSW5xVXFIMzB0M1NIQS1DbnVPVjNSLUpqTTdyZW5CajJRUEJsOXJxa2w4NmI4elYwaTRpV0EySmR6SWxZYWN2VmlFOTdxNUwzd3FFa0JNNXF3cExCYjEyTGViaTJvRVR1emcxdGd0Q2E?oc=5",
+    "time": "2026-12-25T15:26:36.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海股價225元拚量子運算！高盛目標400元1月6日開講，AI外下一個風口嗎？",
+    "source": "vocus.cc",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTHdnb0JEZEpkNE5iZUxGeUZSMnhHTllmVmJ5dGp0Q0c3SDVJTkR0UVl4UkxwUW12ZmFib2EyRFIxcEFCb1pyTFd6OHFfaWlTc2NEZGxydE1xRzFNQ3fSAWNBVV95cUxNb1gxeWY5eGhKYl9nUms3RlcwQ0dJS1NSSXo4ZW40clVVbmtVYVVXSFRyTWUtdXNtSHBmZXdSbkZrSWRlN2phUDh6X1pvd3lsbU5VellYV2otYTZnLVVid1BOOWc?oc=5",
+    "time": "2026-12-25T12:22:05.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "瞄準日本餐飲缺工 致伸攜手鴻海打造45公分走道送餐機器人",
+    "source": "商傳媒 - SUN MEDIA",
+    "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSV94VV9NRkdKd21OYmJqRVM3M1lfM3VoZVZxbzd4LWxuNklFb1E1UGtIREFtOU5LdG5DSVI5VS1tU1pjQWR1SFU3bkZsQlcwUV9KaUxWOVZhcTZ5RUgzMDNTSEs1bThSYUw2Z0RMMk1pX2s0VHp5X3FFaWZodUE3UEFGSl81WWctR005UVpXUW8ydTJZZDU5M210NkFkU3dmNmd2TWNJc0wxbEI0cnFoWVh5N3psVmNNWUNaLTVmSXRja1plaWVPeFlaQW9TaWdLSU96YkFCVlh0eDdUXzhHQUh1QkxRTGgzTHN1N2QwSEZOUGdfQTNBYW1sTkM2X01xUTJTMGlkdmJGa0luWUcxRmlGbnZ2NGZNVU9uZmxHRjRscGczQ0trY3VtNGFJMTZBa0JDT2k2YlJmZ0xrRUEySzZFR0FyVVJiSFo3VFAwY0d6aFRYOThjdC1jMXhBSmtMZ0tPM3h4VHNHQzI2UkQzdVk1a3oyRFNZUlkwYWNlVENvbTd3d0ZtZ3NXOW0tb0VHb1RURm9B?oc=5",
+    "time": "2026-12-25T09:29:11.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "鴻海股價225元休市拚機器人！3天2筆合作2027年量產，AI伺服器外新引擎嗎？",
     "source": "vocus.cc",
@@ -36,6 +60,14 @@
     "trusted": false
    },
    {
+    "title": "OpenAI 最強機器人代理模型 GPT-Ada 問世 鴻海、廣達、緯創可望受惠",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yUHZUY2hEbDJFajI4VWJoRmxBVzd3bldUdWtmd1d1YU14Q1V6b1NoZ25fQ213UFJsa2pfUXFzQ2g0RlFFZ29vUzFiUHc5c1Q4TnpHSktsTUVyQdIBX0FVX3lxTE50dnR0Z20zNGpWVDVFWVRTWkNsWkhPME1WVURtNWZTUlJPY01EYTFyd1FDQWVibzZkc1lEMGNaQ0N4ZTNMV3EwQWpXWGs2aHhJTVZ5WkhIVUFtTHljTHVN?oc=5",
+    "time": "2026-12-24T22:00:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
     "title": "鴻海推進「半人形機器人」 子弟兵廣宇衝刺、軟體夥伴NVIDIA大奧援",
     "source": "DIGITIMES",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHBSU2paVGhNVUdjZTlidGdnUDZTcGJBS05EbDBZVUxxVzAteEV1b3pzbmpQdGhDakxmTk1tT3RVUWVBOWc3QzVyRmx3SkdXYTliVHNHbGNDWDd6U3ZLeXBOUWtfWnpSUGdKbi0tWnA3SWhHUEpla0w5VUNBTDJ0aE9EY25oOE92TDVvczNB?oc=5",
@@ -44,18 +76,18 @@
     "trusted": false
    },
    {
+    "title": "大神專訪4-3》3成持股衝價差！鴻海、廣達、緯創...3檔老AI股性全剖析鍾國忠：記憶體抱「這檔」就夠- 上市櫃",
+    "source": "旺得富理財網",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EN2llYjJnNE9NLUV2N0N5dTZJdDBlcXQ0ckYwV2RackZEOVFDc0liX2xobFZDcV9HTW9zdFktMFZKWVF5bzB0LXh0VWFHR2h5OGhaYklQSDBqRmlPY0JULS1DREpOUUt6M0E?oc=5",
+    "time": "2026-12-24T21:05:21.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
     "title": "高盛揭量子運算四大共識 看好鴻海、信驊",
     "source": "經濟日報",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBza1Fkcm04R1ZkTVo1RTZraktkbEVDS3ZObkxDaGtvUWxjZzdMWjRNeDNDQmJDWjV4Wjk1VmR1OEtDeXFUaERXQXZVZ0N4UFJZQlhvRXlHVG9RZ9IBX0FVX3lxTE4yNVFTcVVCMWN6dGhoQ2hKX0VyVDV0LWxta2tsaHp0TE1LUnF1cVlNNmcxSGZmenluUUhWZ2JPcmEtYkNHbTI3UWluODZsbkZ4WlZkWVhGQTJoNUU4VW53?oc=5",
-    "time": "2026-12-24T15:00:00.000Z",
-    "tags": [],
-    "trusted": true
-   },
-   {
-    "title": "OpenAI 最強機器人代理模型 GPT-Ada 問世 鴻海、廣達、緯創可望受惠",
-    "source": "經濟日報",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yUHZUY2hEbDJFajI4VWJoRmxBVzd3bldUdWtmd1d1YU14Q1V6b1NoZ25fQ213UFJsa2pfUXFzQ2g0RlFFZ29vUzFiUHc5c1Q4TnpHSktsTUVyQdIBX0FVX3lxTE50dnR0Z20zNGpWVDVFWVRTWkNsWkhPME1WVURtNWZTUlJPY01EYTFyd1FDQWVibzZkc1lEMGNaQ0N4ZTNMV3EwQWpXWGs2aHhJTVZ5WkhIVUFtTHljTHVN?oc=5",
-    "time": "2026-12-24T15:00:00.000Z",
+    "time": "2026-12-24T18:00:00.000Z",
     "tags": [],
     "trusted": true
    },
@@ -66,41 +98,29 @@
     "time": "2026-12-24T13:45:00.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "【即時新聞】外資高盛揭示量子運算四大核心共識，點名看好鴻海軟硬體整合佈局",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGpUR0xaY3p6Q0xXQnVERFBTZ1QyRGpEQ3FNU0w2NUdNcnRLd3UyLXplM1dwSXBpQS1XcDh6RVpXZTBLSGxNTjNYOTdaV21UR0RRaVpvYmRpVUJWWmZzal9ZOWp6TDVMR0QzZGVxMHlQQi1NRzRZdWdMT1hPdHo1Rk83cVpiWUZUdUJyR1hKMGk?oc=5",
-    "time": "2026-12-24T12:43:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "鴻海股價225元投信連7買1.25萬張！外資連4賣7,023張，連假後誰贏？",
-    "source": "vocus.cc",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcGxraWkzRm1qMFFETWFCTVRuQ254Si1pR3JmTU05bHBxSWtfY0l0NmdlZ05XTzBUWE0yRHhmY0RxbFdkV09lSW1ERUtLSEJsaTYzZ2FVYUx2Zmg0b3fSAWNBVV95cUxPNFZQaE5rMzlNWkQ4bUpITDdic1UzNDJUT2oxOF95cDVBb3BXcWd3Zm83aUllU0QzZmMwX3BZbU9pRVpob3B0c3l6QWxFcThBQ2IzbWlEUTVhX19HMV9GZk1RMVE?oc=5",
-    "time": "2026-12-24T12:30:37.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "獨家／高雄「鴻海」眼鏡行被逼改名 127家同名店 好挫！",
-    "source": "東森新聞",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MzRjaGVaTXNlWkx4LWZseEFJa0pHV29kbmhfR3ZQS3U3dkNJRk9ac3gyZ2o0VEpkbkxCSVh4ZnFmbDZaM2lGY0RLSElnRXZLRkNGZA?oc=5",
-    "time": "2026-12-24T12:02:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "2317 鴻海 - 貓貓大軍來送上祝福了！ - 股市爆料同學會",
-    "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxLUx3U2xSSW5DVlNoUWxrQlJSenNQTzZMZU1fcGdHbTMzYjNxS1haamQtRE92QkM0a09ZeERQU1RQcGEzZno2TTVPT2NJZHJ0eUZneEpkRW4?oc=5",
-    "time": "2026-12-24T11:44:37.000Z",
-    "tags": [],
-    "trusted": false
    }
   ],
   "market": [
+   {
+    "title": "美國出口管制出重拳！這中系半導體設備廠慘了 全年DUV微影機只產5台",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPR1Jkb0FGeEJvS3FWREh3V0pMRDZXdERnSW41a0VoczgyTlFwYUFGcE12bG9rOHViSTkwMl9Fd19mcklnUjZ1YlNoaTB3YXBfMkx4VVNNNXVkalJnazlaSlhmdnpHSnNyX2JGTkdvd0ZoN1NLbmcwU0Fzby1sT2d0WWk3UXNTaFpRdk1VSk9PWXBlNld0NTVOZGZKMTBNb3p0RS1FMm9TdVRIWmVmUGNsRUhwMUItWHlUZmRFRG5zSkN6akYwbHc4TmhzVXowVEJaY1FqQm1YWGZSX2cyTXZXZzlia2lkNHQ3b082X0lnYTBvOTc4cS0taVZXeFNWUkcyeFFzN2paOFdBMUxlSmMxSDVVOE9NZzhQbXNiZnFGX2lRUUV3eEd5d3RCR3pZWnFueS1qeWFWTFdnT3c4V3QtLWlmbnVkb0dmdUFsYmxmVFc4MW1JTFVLM1FzeExpWTdZcUMwdFBSd1lBbkJycXNuem1oWlM1cmo4eElyZ1dmZ214ZEpjbG1fQjhKaG90ZnRDNEd4T2wzRjQ4SlFlNV9vejN4eGRnb2JKa1BtdkN3T2dsWnM?oc=5",
+    "time": "2026-12-25T13:15:00.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
+    "time": "2026-12-25T11:23:38.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
    {
     "title": "台股下周慘了？川普簽發「晶片管制」聖誕禮包內行看封關行情：供應鏈緊盯「這反應」 | 李瑋萱 | 新聞",
     "source": "風傳媒",
@@ -198,26 +218,6 @@
      "國安基金"
     ],
     "trusted": false
-   },
-   {
-    "title": "國安基金進場一個多月 台股仍跌6.12％ 金管會：市場表現的反映",
-    "source": "BigGo 財經",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmT1VyR0NXRFBlWkZjVk9ySmhDTFpITTJjWU5RQm5XbzA2Y3RBREY2SVRLNmFsYUhfc2FqMnNlTWQwaWlvS3dDSFZSVEptLVlpa2VqZ1o5bzZsN2RadjRXZnNhUFNfcXpYdzhxYmtjR2dxSEMzaFNIVzFB?oc=5",
-    "time": "2026-12-24T14:35:00.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "國安基金護盤成效　台股累計仍跌逾6%",
-    "source": "經濟日報",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNm5TVGEtbHFqZlFvTWN6OTJYMGZBalhYOV9MeHpRMG5zaGJyRENHd1hlSmJkMTlZcGRXWE1NYU5Xams5ZXdfX3hYUU56RG42b0tMY1FkX1pZZkF5YXFUaVVma05XazRTRjdseFRBVnJfbEJmNzBLQkJ1dXF5UC1jWNIBX0FVX3lxTE5NVThoMXNabGtBMGV5Q1BoRjh4U242a1dWOWw5VlZ2NXRDbmJCaUxDODFyUGo4czA4bU41RXE3MG5aZ0c4RFhKeHRZal9oVEREb05WcDVWR0JJODdjOHh3?oc=5",
-    "time": "2026-12-24T13:36:33.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": true
    }
   ]
  },
@@ -232,7 +232,7 @@
    "2026-12-27"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-25T09:33:36.857Z",
+  "fetchedAt": "2026-12-25T15:38:55.977Z",
   "newsSince": "2026-12-24T13:30+08:00",
   "timingOk": false,
   "stale": [
@@ -5325,16 +5325,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-25",
-   "close": 32.98,
+   "close": 32.99,
    "prevClose": 33.05,
-   "changePct": -0.23,
+   "changePct": -0.2,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.041,
-    "to": 32.978,
+    "to": 32.989,
     "fromTime": "2026-12-24 14:00",
-    "toTime": "2026-12-25 17:23",
-    "changePct": -0.19
+    "toTime": "2026-12-25 23:30",
+    "changePct": -0.16
    }
   },
   "taiex": {
@@ -5429,8 +5429,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.19%（美元兌台幣 33.041 → 32.978）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-24 14:00～2026-12-25 17:23"
+   "data": "台股收盤後新台幣升值 0.16%（美元兌台幣 33.041 → 32.989）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-24 14:00～2026-12-25 23:30"
   }
  }
 }
