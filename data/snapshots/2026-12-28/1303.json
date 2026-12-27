@@ -1,29 +1,39 @@
 {
  "news": {
-  "fetchedAt": "2026-12-25T15:39:09.039Z",
+  "fetchedAt": "2026-12-27T21:47:59.327Z",
   "since": "2026-12-24T13:30+08:00",
   "stock": [
    {
-    "title": "南亞(1303) 個股概覽 | 個股 - 股市",
+    "title": "南亞科營收連13月創高股價反崩31%！專家點關鍵：看這指標",
+    "source": "TVBS新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VelluSnZVZmQ5aDEtWGs3V2dXR3daVnFLUDdJSEhUUkp5NUlZRkdFYlMtVGI2X3NuX3dYQlpiWGNCWExpbTVKelNzSXRmTDA?oc=5",
+    "time": "2026-12-27T07:45:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "南亞股價重挫兇手直指0056 法人看指數調節賣壓近尾聲",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcWh2RmtORVpKQkdfX0hyZ2drZlhWSWliMjlxVjM5SXVCR2NKTGhaSFdnajhaOTBiQ1o2ekNUZUt5OFdjS1hRMl8zTnpKQ3NvUVcyVVU3WG9YaGVwRy000gFkQVVfeXFMTXQya19IOVRIRGNndzhGS0pmd1hQc09Db0hJakpUdkU1ckNlVnJTT1QyVDBaNFBJQUlXZ3AyMXkzdVVWanJyb0dlRTFRWVA5UFNxY3J1YjJaX3VvR0dJRVlrOTYzTg?oc=5",
+    "time": "2026-12-27T05:37:09.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "TWA00 加權指數- 記憶體現貨價走弱，南亞科與威剛營運現分歧- 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yelBjeGNXN0VNamlxcExWaWVCWWV2Mkg1VklGT0dsWkNVWG5YUVRwWlNRbDhPNjdwX0k2bGtVOE9WLUoyQkxETEdoQkhZQmRVQ2FJ?oc=5",
-    "time": "2026-12-25T09:15:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzWkZMRjhGZUFIOUJLYlZaMF96a1BJMUpXRHFwTGZZSWRVd2dnN1piN0RYLVR4eGt1ZnhCLW5FWVdPcWo4SmJuVnhUM0xkOVBTYVpVMHRaelc?oc=5",
+    "time": "2026-12-27T04:32:38.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "南亞從350元一度腰斬！超馬芭樂點名2027年「5檔跨年股」 傳產龍頭強勢入列原因曝",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQM0xPeHZ0cXNoMjgyYnR0UmRqTnhBOWNfM1dGQzJsU090WGdjMnh4cDg0THpyQktBem1iM1hfUnh5ZjNQSzBRUEVsOFhoblNSVGhXOVhqV1lXNnJRRXNiMlJ6bnBrTThDSHpGS2JRa0d0Q1phUVZLTUFyakpveE04MHdTOXZkVXFHV3Y2Wms2NnRnY1NQLUpLMkJPMENQazJKOER2SndEb0dveWdXcVdNd2pMbFQ1cXZwOWFzOTZIWE9TbkF6bTNJMWZXbXYxNGxCc2tESk80TFJIVm9vajFpMmRxNzROeGxMM2VvMWowWWNGeFBSSkg3VHlZRjNfOFJLWVRreGdGMmYxN3ppeE5qRThvdGxDVXMtWHFXY3JFN0s1LVQ5VF9PZU5ud3ZaeW5td0N6ejVfWDc1ZWZCWHRJd3dNSHM0ZW1NeUd0VTRuRk5yMjg0UVZMNkltVlY0MW1YNGtVYWFpcS1MZ1o2aTJOdGNzajRXSFRoVWZfZFpycTltV1ZDM1hsMmp4NF9ZeGVxWEF4eE9OREM4dXNZbnBGaDVZNVhLRkoxc1VPWkF0aVBwdjI2cmtKWURVbEw4TjJBamhGUEhmNA?oc=5",
-    "time": "2026-12-25T06:59:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "A股異動丨覆銅板概念股持續走低，南亞新材跌超5%，走出6連跌",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XTGRUR3VTM185bUpqQUVVWWpHbVAwdFNOUEREaUpPZzNGeXN5UzZHWWhRMnhEdmZ1N1dnT0JlLURNczRIMjZaN3hxaTZ6MDhETjBvbTM4c2x0eWlDbkNkX1AzSE9obEJNTEE?oc=5",
-    "time": "2026-12-25T03:01:53.000Z",
+    "title": "明年買欣興還是南亞科？估值殺過頭現轉機！專家示警2027下半年防下殺：內行人早選「它」 - 上市櫃",
+    "source": "旺得富理財網",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjRVJBMk5IRnNsb0dqempVZmdSMGh1ZVNiVFNMX2xUVTNiSVpiVENXQjJXaWtOYWFzN0o1RWczM1g0c2NaTDBmNXRmVkdjak91dk1CTl80NmxIenRPWmhxVXNlc3h2SDQ2elE?oc=5",
+    "time": "2026-12-27T02:18:45.000Z",
     "tags": [],
     "trusted": false
    },
@@ -31,195 +41,185 @@
     "title": "AI鏈發威！南亞營收增80%聯發科拓版圖- 股市爆料同學會",
     "source": "CMoney",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IektVcHY5UW1Xd2EtRE85dUhtMjF0TktzRWVZODBJdHQteDRzN0xVWGc1RWxJSjJvZGZYOFFfY3Z3b0hYMHljbTRuQURQQXZlaTVyb3U4eUE1a3FRdnhjS0xLS2MtZFhnRkh6Q2hkV1M1SlZvTGlYcU13?oc=5",
-    "time": "2026-12-25T00:08:19.000Z",
+    "time": "2026-12-26T16:53:21.000Z",
     "tags": [
      "公司事件"
     ],
     "trusted": false
    },
    {
-    "title": "南亞科(2408) 個股概覽 | 個股 - 股市",
+    "title": "1303 南亞 - 不要怕！ 有威良老師加持 - 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GUmZIUFNMN2ZPMXZ6SlJtREwyckhjYlZiUFBidV9QSXhKWW1qRnF6NUtOMlFaU0NlU0s3Vnpyb2s5SjA4dmV4Rnd3YTJMaXhrUjZ3?oc=5",
-    "time": "2026-12-24T23:08:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHSmNaZGw2bjRwTVEyU1hJNGVqS2M2TmdOd1R2UGk3WUNUZDNVZXA2RXZXUjBhNHVXU1F2dUNwZVk2LWxjTjNmQmpIYVBoblpnZlBZR0swbHA?oc=5",
+    "time": "2026-12-26T16:51:50.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "南亞科連3跌元凶找到了？三大法人提款13.7億元「外資暴砍近萬張」 「這記憶體廠」也遭脫手9205張",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPSUs4UC1aNU1vNzFlMTRjQ20zWFBWZGdEajZWWEFZVnVWVHBlX1hqMEEyZ0NkZGdnSWE0WkxCdUw4ekhpM2Q4V21WMTU1OGxWaDE4bkhPRHUtVUNHS1A4MnhoUkxSQ2NONG5NNHBkTEl2UlEzbGF2bllmZ3JoTExfTWFzZzhNOTk5RmJvRjJ0UEFWbTJQOGxfeHd2bm1uVkYtdU9XN2Q5YWNOQ2Z3LVppT2J1ZVBkRUY2c2c0VldpaFR1OVlQUXhWVXltQ1QxY3BWVHA4dkMwbmNDSC15QklrZ1ZwVUZzZjZidVJ5T21ieWVDbTI0d012eS1MUm9ES25ubjNzNWE2OG1iSWYzWHlrTkp0TDZxYm5lVVJTYlZxSEVkaWlQeDF5T1B3QXhGOWtrM2ZKVnVSdGhEdlZTWFJBM0NkLURmWmhmZEJaek82MXk0NWNoWW01T2dXRDRMV3UyRVdveks3Mk1STmtJNDNZdkk0cFA1MS1XTEVlVGFQc1lPTXE1UTJ0NVZLN3ZhTmotbk1YUXk5clpVVVhOc2hhUHk3YWJsci1vRFV6Nms0bmNOUVVVVHdUYVdiWDBicnlOZVcwbDBYMFk0X1dUWHc?oc=5",
-    "time": "2026-12-24T13:00:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "資本支出暴增至1389億元！外資不買單狂甩「二哥」1.4萬張 南亞科、力積電也難逃大砍刀",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQaXlQM2d2eVNteXRBajlnLWdscVA0YTZRNHpsczQzVFVNdHpjR1ByaHN5NUtxMzJqUVcxa3hyeTVuY19XcFpnN1VQdGdfdXZ2MXdHS0QwOGRkaEhVcW1YeTVLeWRzeGZNNEhoT2lXc20wZmlESmhIbG5nN1NGWlh4eUYzT0FLbW1UOUxVMlhLYkF1U1lQbFNPOVIwQmk2U0dYSzhuZkVqa1FDWDZuRnpxbjEwNVdzWDd0MUNCNUJGUDlCREZ0Z3dHVWRxaDM3TXpOd1Y4ejBpb04tSmNHZVM5Sm92QUN1SG50Nzh4SG5uUGJrcE56NVZieWVoS3J4OS13d01icFlLOXpOcGpKVmNqdTUyY0hhTGlVb2RFTncwXzh0RGNtbmFYdWJSRUZzUEc1YW5DYkFLajNEZGZSV0thSV9iaTlPMS1DOGh2aHZiVjlTeFAwb2dOdw?oc=5",
-    "time": "2026-12-24T12:30:00.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "南亞董事長鄒明仁入選《經濟學人》全球頂尖CEO最後決選10人名單",
-    "source": "信傳媒",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3MjhmbGE5NVVFUHliVEJqRmxaQnJhdVREd3pGS3E4eVZIUEVPTVhUUnl3bjBqM25Ld0xqNmNuYmlsMGR6OWZCNWRmcWVoc0hLbGxXZW9hanRhUQ?oc=5",
-    "time": "2026-12-24T11:40:31.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "1303 南亞 - 今日0056持有南亞降至4.41%排名第三 剩下禮拜一最後一... - 股市爆料同學會",
+    "title": "1303 南亞 - 😃😃😃期待下週『台股』長紅、大家獲利荷包滿滿😃😃！ - 股市爆料同學會",
     "source": "CMoney",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxSUxRaG5ZVnEzczBuTXZfU1F2T0hyMEppVFg2eS1mc1BBRzFhaUZIbjUzMVo5ek1xbXN6ZDlHOU94anFBSkRJMzlGSnNaT0hVNnlLTndVeTI?oc=5",
-    "time": "2026-12-24T10:31:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54SHhiMGMzYXBaaE5ZT1J0VWpNZk5vNjdVZVNIWnlGaElYSmVPX1Q1UkgtbU5oQ3JkOGFfa3hhbGRQRU1CT214cDhLTGNwYmdySmhoSWNNRUM?oc=5",
+    "time": "2026-12-26T15:14:14.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "南亞股價腰斬還能買？第3季每股賺4.9元、6成來自南亞科，專家2027 抱股挑選這幾檔",
-    "source": "風傳媒",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VbU1jSm9GamdVNl9XVHBfb0loVzdaT29mRWxBMGpGQkdTbkFiXzJaUnpDelVLVmhtNERucjU2QTBNQWM3SU1jSVVSVVNLZw?oc=5",
-    "time": "2026-12-24T07:31:00.000Z",
+    "title": "AI題材點火！南亞高階CCL布局獲法人喊250元目標價「這檔金融」遭0056剔除仍難擋外資179億進場奪買超王",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxORVN5aXY2eHNhRFh1LS1PelVKaEJJMnlFaTA1dTlmVm5rdXdVMUh4TTN4SEMzcFRZbWRZN28wZU0wd0U4MnpNTVZDRjFqcGFPNVVVU2c0V2lyTWNYZk4tU0Y5d29pYlRHbU5JcFJOeWtzRHpmc2UzbjM2RVN5MW5hN2tpeGMtSFZodDRsTzF1Z09LbzNsX2Z5eVRzWUdTZGg0UDgxVWYtSlpnQjFxekUtVGlsR2JZbGtfcFM1eXRGUGNWYUdfYmxuQ1VqeFFYMUNMQ2d5Z25GX2RnZlhQOFlYRmFNUHk4RnZVbWgwZUlpY1lVU3ZaWVR1S29KTFBULV9zdFE2blJ0NC1HRWJJMkVjQl9MakRBZmdBcWVLT1cybWNOQ0lNbldNMGFjMklPR1ZFZkNkQzFlaXZKNU5PZWNfek5KaWdGTkRiNEExeTRaSzd5dkRmSndvb1VqakpQaGVCSkFZdXJidnZCR3dHa0FpT01kQllrNVdQZUdXYzB2RDU0ZGMtQWZ0aVNoVENPaTFweENqZ0hlcjFFUEZKT0pFWXJ1d2dMYTRIbHhWQTlnemZPSlhTdVhhaWNKaG1KcVdpZzI3V2Vubll0aU54ekhIaW1kSXJWd0dadEdyVG1nWFd4bmJ3elNqQjhObEx3d1hseGtVNkhwc2NrRzZlY0ZsTmdvb1dHcEI5aVNIblNJUktTVlo4bTE5MVF5dzRjVTNDQ3NwTE5GN1lGS3RCYnRJ?oc=5",
+    "time": "2026-12-26T13:30:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "三立永續博覽會攜手南亞SAYA 5隻寶特瓶製成導覽員工作服| 永續ESG",
-    "source": "三立新聞",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aelZIejd0ckRSbGxGcmJWcmJYOGlYakx5Mzl0Zm9VZzZGZ3ZyaEk0MjFueWJyVHFiaThheXoyTGw1dU1qNFNyMQ?oc=5",
-    "time": "2026-12-24T06:45:42.000Z",
+    "title": "大家愛買的南亞 平安夜收紅後市曝",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS3pkcHltVjJaWlJadDVWajFFX3VjVDNfZ3MteW5VVWIzZERFTGRDMGxBTWw5RWNsNFg2c2M2MHlTNWVXV2tFTXJuWi1QNFpEcjFJYW82YjRVLTFsdEZyREZPM2k1MjIwME9EUU5vd2xYQ2F5SV9hUWpxc1A1bWM0UVVOMnhmLXQtSnRJQUR1OWxQLUEza21NNVhtU3NFd2dJazRNWEkySkFXNE1fNUcteGFOb2p1RFczRThObDNIdzYzcmVSMTdOdTdVaGUtaHR3UVl6VGNHUHV4RFI1VXlBMTdiemZZRUNiUnR3SHdKYlBkQk13NGt1UE43Zm5hTzRzSEhjdFVYcEg?oc=5",
+    "time": "2026-12-26T12:05:00.000Z",
     "tags": [],
     "trusted": false
    },
    {
-    "title": "【即時新聞】南亞台股大漲中逆勢走低，十一月營收年增逾八成創新高",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN1B1V2JjTmJ0ZVRQaU00VWxyWmJCS0lZVUVTWHhubVhOeVVxd3JmWlRlMUlQMGNDODBsV2JELXR5d0NaMlpsSzJxOHFscGg0UTJ2Y3dycmQwQzdKMjA4WTYyNENwSlBpamJ1bUtncUo3OEh6Z1ZkSnByaG1BdmM4QUJfWGI4R21WbGVKQU9UTHo?oc=5",
-    "time": "2026-12-24T05:43:22.000Z",
+    "title": "手握台化108萬張、南亞87萬張！領股息比看病還賺？長庚一年現金股利進帳53億",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxObE4zZzVhNmZRYjN2anFORXdCWnl5Y2xNTXROSFZCZ0YtWUZDcEl5bkN5NmVjNzVOOWc1ZmpnTVJERUQxNnhkOE4tVzRjeXoxSnRYYVVSM1V3MXVXbXA1dkFiV1lmaXd3N0lOenIwTzJZNk9VTFpYMW9Xb1ZIc2FRVFpJSDZPLThWU3k0TmQ3SVBuQVpjc01ybWpRMm0zdHJsbEJhNDU3eDBBcmY3UmItZlVESDJ3VzZReGlnaDV5bTRtb1JyeS1keF9ZUGNwYmpiR29YMm9kREVJM2VPMjBFZXVTT1dybXJJeHFHRHVfVlJqYXJ2bU5iRGNuMVVYc3FZRC1hVHZvb014a1FrMENZMmRscmEzTUZONFdOWWhjT1BjNDdyWXJGODFCYWk1aF9YZnZmSWZiWXFkdF9tMDlXMmc1ZkhGZE9CQ1RzVkNqTHowbGNOSUJLUVV3Z3ZJX3BWOWhkMy16SU1xSFdER0pTZDQ3Y2FEUWxfOWp6UFNVY3R5bVpmYkZ6LUFDdU1RQnpvYmp1cGJzT0d3U0wwSmZrNDVhQmVGXzVadE9JUFJQSllkMjNWZ1hFQ0tR?oc=5",
+    "time": "2026-12-26T09:50:00.000Z",
     "tags": [
      "公司事件"
     ],
+    "trusted": false
+   },
+   {
+    "title": "美加大晶片管制打亂紅鏈擴產腳步 記憶體台廠景氣陰霾消退",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YR0xHVlQxMTVrblYzdmNqWjdGUlN0YzNWTklUcmpIV2ZYQkJ1eV81OFA0dmowcjQ3VTZQMnVMY3NwUDd1TUxjc3ZfaHZ1UGxXX2pqSXFvOGZ6d9IBX0FVX3lxTFBOZzB4NFFPTGVjNTdWX1VZdUJ6T1QyVS13RXBhX2gweVpuRW11SVlxUjJMU29PNEtJRlpIcVpxWEFFOTRBY3NDNHhGRnFNYzVpeXM0SWttYjdUbTBhdWtr?oc=5",
+    "time": "2026-12-26T08:00:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "下週一旺宏，群創，友達，力積電，華邦電，南亞科，走勢",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WYUFWYlBpZmEwaGoySnJRX2E1UE5rcDVOdFYxSGxSQWdzQW1fblhhWXRfWVNNVXRBQmtSUWV2aDg2Uk5kejdtTEcyZW9yVXZaVXlxYzQwSUE?oc=5",
+    "time": "2026-12-26T00:10:57.000Z",
+    "tags": [],
     "trusted": false
    }
   ],
   "market": [
    {
-    "title": "美國出口管制出重拳！這中系半導體設備廠慘了 全年DUV微影機只產5台",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPR1Jkb0FGeEJvS3FWREh3V0pMRDZXdERnSW41a0VoczgyTlFwYUFGcE12bG9rOHViSTkwMl9Fd19mcklnUjZ1YlNoaTB3YXBfMkx4VVNNNXVkalJnazlaSlhmdnpHSnNyX2JGTkdvd0ZoN1NLbmcwU0Fzby1sT2d0WWk3UXNTaFpRdk1VSk9PWXBlNld0NTVOZGZKMTBNb3p0RS1FMm9TdVRIWmVmUGNsRUhwMUItWHlUZmRFRG5zSkN6akYwbHc4TmhzVXowVEJaY1FqQm1YWGZSX2cyTXZXZzlia2lkNHQ3b082X0lnYTBvOTc4cS0taVZXeFNWUkcyeFFzN2paOFdBMUxlSmMxSDVVOE9NZzhQbXNiZnFGX2lRUUV3eEd5d3RCR3pZWnFueS1qeWFWTFdnT3c4V3QtLWlmbnVkb0dmdUFsYmxmVFc4MW1JTFVLM1FzeExpWTdZcUMwdFBSd1lBbkJycXNuem1oWlM1cmo4eElyZ1dmZ214ZEpjbG1fQjhKaG90ZnRDNEd4T2wzRjQ4SlFlNV9vejN4eGRnb2JKa1BtdkN3T2dsWnM?oc=5",
-    "time": "2026-12-25T13:15:00.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
-    "time": "2026-12-25T11:23:38.000Z",
-    "tags": [
-     "關稅貿易"
-    ],
-    "trusted": false
-   },
-   {
-    "title": "台股下周慘了？川普簽發「晶片管制」聖誕禮包內行看封關行情：供應鏈緊盯「這反應」 | 李瑋萱 | 新聞",
-    "source": "風傳媒",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kNnY1TlNzMm05X0NaLV83Wkxqam5oYU13Mkxqdlh3WjVxMkIyLWdtUlQzSktzbVFCOGlaOWdRdC1zVVNFSEd4Y25iY3F2QQ?oc=5",
-    "time": "2026-12-25T01:49:00.000Z",
+    "title": "台股封關倒數 法人：跨年資金行情受矚目",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByWnduYnFYbTRWSWlVWlIzQzVWWXJJWWRwQTlRMHY5N3NnNUlSd0RMLThxaTRmTHBla0djNHNhYVhiZk1kMVhaMWZjZzQzRHQtZDZqTGxB0gFbQVVfeXFMTS1ScnpoRUxEZlRsMV8tODZhdTJRcGxBdVQ5ZGctZDBLTVhpSDM2blhKSUNlSmdWcXNGcGlyZkpGZjlLRmdRZndiTHE5amZ5NENXMnctZmhBUkY0VQ?oc=5",
+    "time": "2026-12-27T21:30:00.000Z",
     "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "國安基金護盤核心股市場風向球 富邦金、國泰金等受關注 | 市場焦點 | 證券",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U2pzbDNTcmcxWHRkTW5yOTlmYi0zRERHWDRhRWVOUVVkelJwMy1PVkFhUGdCR2RFcXhqOUxyQWRWNkd4Q1QxWEpQeFZsS1JfVFNlYThOMkc3UQ?oc=5",
+    "time": "2026-12-27T17:08:15.000Z",
+    "tags": [
+     "國安基金"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "台股還能V轉？國安基金銀彈翻倍 郭哲榮點名飆股「五虎將」",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQY3cxcTRkTkp5bVdZX1RQTzd1MFo3S0c0MjZYSjNLYmxCTnRtbDc4aFVZcUdYekRJelU0YzVkMk9scGkxYzNJMDVSM1B4QVdrOEFiczh5cXM4ZkxpSkVhN3Z2ZU1BMUkwdlB6Z29CRU81ZlFGS216c0ViNWpqMUJxNlFsMXNnVWxLbGk5QkFfWVU2NG16Mjhvd2tvTktOUV93T0pLamhIcUgyYWMtYVJhUHNIU1V1SVZhOHZFVWpLY3ZCY1BwQm1kYkp3WkM5UlpOekRmZmI2TWd2XzJSVE9TWDNUWjdJRDZDbk9pMXotV1NFU0xwTnFzRTBaYTZpeHVBNlg4UUkzSzZNLXZKRHcyOG5SaGg0eUNSRzU0RUh5QkNlVTBwaU44RWlXNWx0YWZ1TUFJQkM1T2lyT1FDcTRRUHI5bFBYWjFTU2RHTWJXZlZ5d3MzV1V2NW5PWFFUVkEtZEhYT1BlRllvSUVB?oc=5",
+    "time": "2026-12-27T15:06:00.000Z",
+    "tags": [
+     "國安基金"
+    ],
     "trusted": false
    },
    {
-    "title": "美股標普500週漲1.8% 半導體板塊受出口管制逆勢重挫4.4%",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOR1llTTd5MTdRZjNyNTN0TklZYWpHSnRUWHJMQzJRRUxZOGwyRDQ5eWgtV0tDUWlUNUxhcnI3Wl80MVVIZWFLeDNuUVU0VUdQRmN5Yk94dVhoMU1uak5EUmY5dk80SjhuOXprTkZ1RVpVUmpJbUpCUjd2c0NKaWdwcHFDMjAxZlEzUnVTWkVYUDk1SUk2OU1GV0RmcV9ydnBUTC1xRGprT0FGNUZCY1psMG95M1d5WlJ0TktsWXFFRTl5WGczWlI4d0trbjM0dHJhbXhySHJ6MUFueHZ4enFLWXA3QWhnUHlZY3RyY2NvLS04cFUzcTdjMm5rOEJSbzZHVkNaWGw2amU2UUtSa2dOVkNkU1VZWUlab25LTHVMTlhwV3BzMHJFWEd4cVVFNHRJbGdOLWFmX3otQWtDUTM3elVJN3ZZUG5KOG1vTmx3OFR6MzhnZEpWSA?oc=5",
-    "time": "2026-12-24T23:46:11.000Z",
+    "title": "台股注意！美出口管制法案將升級郭明錤曝明年1月新變數| EBC 東森新聞",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmhjU0VjeDlkazY1R0lIRmwzTkNrUzJBRVNrbVQ2TVEyUlFTOEhjYmRRUkE5eGNFbEVMWDVZM2ZVbHZNeVd3MUZta0w5M0I1Nkp4cUwzajlBaXl3dkVPc2tNT3R6TERLNF9ON3NMamxkRE1ERzRwRUFyUkZTamlxeQ?oc=5",
+    "time": "2026-12-27T14:01:57.000Z",
     "tags": [
      "關稅貿易"
     ],
     "trusted": false
    },
    {
-    "title": "川普痛批聯準會升息荒謬 市場押注明年1月再升息機率逾86%",
+    "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
     "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPbW5JXzlRWHJoWHB2QjF6bk9FSnYybnBqcVB1NzhjOUNqeGRGUGtyTWRUakZ4VGRUWExyam1nLUZlZUFPWnBxMVl0VXdoVzZoemNPdFBhZVd5aUkwMko0aVRuOXFpWWY4MGM2b1RNajlZQ3lOWTV0dnllZ19RWDg5enVVYThiUEp1VzNaMWJCMTUxT1NDRzl1X1V2U3QzYUlIbHRiekpoaWpYQ1JjYWJ6REdBc1dUXzZlXy02QVBrVXZ5X0s3TkQyT3lkVHdyM1R2X1RBdmJWelVZRlhMVDFlZ2hnd0JfRG5icjI5TDR5TjRmbW1KZmRveWxuSTg0Q1FWQzJCOWxYd19MOFBCT1MyNDN2NkpFTzAyV29sU0tjcHJqdEJOMHJzT0ZGcUJmb0xiM1BlNVlkM014d0RNcUJ4ZXhiSzVNVWtCT0FuMDVVcUZOQ1ViOEtLRGNNYnAzZmRFemJ4UzN6aXExTnVwdktVbUxfOG5BWWI0cngtU3lSd04?oc=5",
-    "time": "2026-12-24T23:00:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQdmlJRU1sYlRIM3FTbHB6LTZTMjkwY1otUlZHTUdzWXUyRWVBd1ptSnhpMzU4dE5pSkNlQmRpQmk4MVlxblJZLV9FbUdQX0ZldERwRlE3ZW44QWVxaVBCWnJOQ3lGLTIzSmQ0VlpvSHF4SGhWc2xIMldaNktrY0UwSkdPTkhmMUFxTjc0SlIxSTcySXVUNVlxaTJiOWxvQ0FoeHdTNzNMS0U0TlpRNXZGd2FMU0g1b25qRy15Z3RsT19ZSFZPdXNOUjQ3aWFSVzdUbHRHWE9kcWRRM0ZzcE12Mms0c05rMlVOWGRIbHRnUXFydy1oRVlqSjVxdHU3NGZPV3FEaVB1b2JST0I4MFJCQ092bkUyRENucHAzWWs2ZmN3TTJPZzhGbHN5SG00bTZDTFREN1BFWE02NTVNSlQtVEt3SFFsZ3B0aW1aQjl0Q1dyX3A2ajZjekZQVGt2SndiZjlOTA?oc=5",
+    "time": "2026-12-27T13:50:02.000Z",
     "tags": [
      "利率"
     ],
     "trusted": false
    },
    {
-    "title": "才延長貿易休戰！川普證實將簽署晶片出口管制新法 北京嗆堅決反制",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOV3ROZ1pZN3hTWkEtczZfNjVyNUpyTjdIcWNNR2lXYTR0NEZXZGs2X1RDNDh2Qk1aNWxibjY3dnd6UDBYYjlRSkwyRUVncm5zWllIdmNmc1NTMmk1SEFidWtpNUZKU0lpNFdEZXJXNzFwd3N6eU05bDZtc1VmSmNxdi15bGk2YjlLS3B1VVZwNzVaWmUyQkV6WTdoVnpIMGdUWmNwN1JBanZGc09FZERfY2UycUQxSDJCbnBOd1I4TmJlM01lMkI1b1l5YmFYZWRVdnN2MHNTVmNpZXloU1lpNTBTa0lIWld3b1owS1F0bTNaTnVuV1F6WVlLUDNLWHRBdzRjbWxfZDV3bmhZUGpVRXNPcVEwNVpuV19uc04tQUpVM2hMOWItVFo2aTJaaG9FWjlDTnpZS2JVRjZxNi1oU1k2TFVuY29saXpNeGlTS2tGc3ZRTWJvRWV1VUM1RjVHOEQwSERZQ1dVdUNkOG03dGJFSjN0VlBtbTYza1dnRzZlN0VMSURIOWlkdDVRZDBzVk83NU4yb1VuSEVaYXVseWtuVmdqc1BrZV9HYWg0SGw1VjdOVVpSSUpR?oc=5",
-    "time": "2026-12-24T22:54:47.000Z",
+    "title": "台股注意！美出口管制法案將升級 郭明錤曝明年1月新變數",
+    "source": "東森新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zNi1yb25FeHhsR1hBenA0VnltVjhRSzhBMjh4SjQ0MWxWa3M3T25SUHNjQUpwYnpMTmNXVnEwaXNjeGRkMjNHdDdtdWNfR1QtYllvZDlhcw?oc=5",
+    "time": "2026-12-27T13:34:00.000Z",
     "tags": [
      "關稅貿易"
     ],
     "trusted": false
    },
    {
-    "title": "國安基金護盤陷苦戰",
-    "source": "UDN",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9saHh6dWRVSVFGR2ZVUUxjN3lHNVJpNzVHcGlUaWUyd0w2d2hwa2hUNTg5UFotd0dlUlR4UXEzT25CQ3ZRM3F1ZF9RaWh3b2wt0gFWQVVfeXFMT01yZVBNaFNqVUxxTVdnQ240ajlWajhUakcxRk9faVl3aE12U21fczVXZDZlVXg0TXNFQS1pQWJXc1NUTm5nZGxldnB5blpnSUdkTmN4QUE?oc=5",
-    "time": "2026-12-24T20:13:12.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "國安基金進場 台股相對抗跌",
-    "source": "中時新聞網",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NHJQUGNYUnRuSEMxTXY0ckFDODZ4Z1RjWjJtXzcydy1vQ3BuVUJ6VmkzYU5FOHI0d2RYT2w3RnhsQ21Qa0g2WTlSc2l6cVh3YVp4a3RDWWVfdm1hcm56VDRuR2IzQ3MteUVr?oc=5",
-    "time": "2026-12-24T20:10:00.000Z",
-    "tags": [
-     "國安基金"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "川普打破沉默！表態將簽AI晶片出口管制法案 坦言恐引發貿易戰",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNWFFtcWp5YmVVVzI0NnZuM2szb2Z4bFN3ZGpaWG9TaTJ1cFNIc0hEdFVLNXBvSzJIRnBRRWlxanBfMklHaURTWTZkQ0VBamp0WkpncGJGbjhvU1h2NFg3dVhsNUd4NjgtTVpCUEt1QUJtbnNpNkhhTHdxcTBjQ1VTcTBHMl8tRHZYV2JfektvN3VXdVp0X2wwTm5JaUJNTzdHOFNSakYyY3VnNUlYaGVHdkVtaDFxTl9JQk10dG54ZlJrelVDVkN5enZISzJwVm9HMGdqRTRnaGZ0Tmc3VXllTkpHRW1jdTlLLW1Fc2U4a3A2OTJHM0N0MXdSbHBxNmROZ0hxU0ljdXRfV2FJbVNkbkl2d0U3T2MzNlNybGFyNHVtZHRITGtCbHZRam5EWHRvNHRmX2ZEZFpheGJGMU83SWpOMWtJNGNSXzY2RVZ0NmJBb1VaenNHbkZacGxuWWxLcXJ3QjZ1NlVhUk12bkxsbGNmYVJHazloczVTbFhlOEZyd3FNa0NhUGFHYnRMb3JaM2ZzM08taVE?oc=5",
-    "time": "2026-12-24T20:00:06.000Z",
+    "title": "美國出口管制再升級！郭明錤示警「台股2大未爆彈」 明年1月恐還有新變數 | TVBS",
+    "source": "LINE TODAY",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0xlR2RfODJLUlNleWJma0l3RWVpeWRmc2QzS3VyRGZSU3ZKbUhGVVVZYzZNbW83SFhOOG1RQld4UVB0cjhMQUduZ2lTR3dFZUZIVk5uOUtnNW45cUNDcTN4bGtIMy1rRkI1eVB1eHEyTkZadFh6X0tYZldYRkFKdg?oc=5",
+    "time": "2026-12-27T11:37:13.000Z",
     "tags": [
      "關稅貿易"
     ],
     "trusted": false
    },
    {
-    "title": "國安基金進場台股相對抗跌- 日報",
-    "source": "工商時報",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zemVOTi03Y0VfblNGQk5vNkRvUlI1SlNBM2oxa2VEU3dpUXA4RUhDNFVDZmhjS3FYWkxjQmptX1JoMjdWMkRSMHdJa3VnVXhvODAySXBfMkVZejBMWVNZ?oc=5",
-    "time": "2026-12-24T19:00:00.000Z",
+    "title": "美國出口管制再升級！郭明錤示警「台股2大未爆彈」 明年1月恐還有新變數",
+    "source": "TVBS新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11WFpxSm15NTFTNU1CU1c4UHlGWmhxQWdyNDd2TDZBZ0lHUmZzVU90TTJJekhOcHJwZTNGYVFMYVRacm1Jd3V2b2l6ZUZIdVk?oc=5",
+    "time": "2026-12-27T11:07:00.000Z",
     "tags": [
-     "國安基金"
-    ],
-    "trusted": true
-   },
-   {
-    "title": "國安基金也救不起台股？金管會揭護盤2個月「跌了這麼多」 東亞這兩國反漲",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQQTN3YVFkZHZ2dWtsYS1xZUg0Q0dBNGFjMTBpcVNLZjhlWlB4MHlMTUVkcG1haERUVjliZ1NNd1FaMnFXMm1LUUwxZ2owVkVFSWlOeWJja3NtMkc4a05fWVNDWklKN3RlZDJ3Z1BOdTZoTndSa29mZk02ekNQVEw2NVUxNzAyNGo1UkttV2FTVmpPM2VlOHlQYm1lZlIyNFNJNUQ3YVdCelFrR3E5b1lXUkxPYUNPaURFeE9nb2xLNTlueHhLd0tEOUw1N01BbXQ2eW5zX3pXMjZmcHE0blhTdlVCeHZjcVA1TFZlTXdCSTRFMF9xMWFvU1RIRTFWMmxjd1JYajlSMVQ0eWV6NWNnWlh5a1Rma05VQ3lVdE5rZWxJd1BHRldPMnlkM002XzVITThQbkpnN0dXMlVwWElJcDhQV2dOVGpYUm1qTnJsQ3RDN19PRHBmRGVReTJiY2RDSEFRUDlIUU1pWUJLVm1heXphWlh2T0ZTV3FRaFBaSzl2RlMxSTg0eWpKZFNwRC1KNk95UzVDU1BDRWJ0cTQwYlRUZmJQeUlqZTgyeWQ3eGxKRXYtcDhhYndESzFVOUQ0?oc=5",
-    "time": "2026-12-24T16:21:37.000Z",
-    "tags": [
-     "國安基金"
+     "關稅貿易"
     ],
     "trusted": false
    },
    {
-    "title": "國安基金只拉台積電不夠？他提議「直接點火ETF」 網一面倒喊：買到溢價散戶追更高套更慘",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPT1JkbVNSaGFKcUFtRWdxSmdva2xEa2hHUkRuOUVQWEU4cjlWRWNiVUF5M1hZTUM4bmw0VmFLR3pqemhKd3A2QW1MZEQ5Wm9rRFdMRklnMWhRTC1yRVRXSUNyWUtvUnVBSVZoc1pUd2pzalBHTUNxUk82UkhISUx5R3F1N0JXRzJiUmJOR2xPbF9fR3VDaHlOU0lXUUFWQ0ZmamptUW1hZ3BFTzd5WEM3WTUtMFZIMjVjRHhfa3BIZEVvZWI4bWZLaTR5NnRial9qM0EwY0MtUWJxRWlCMUFCMUowalJyWHBDZUIzWmdqR25oQk1PMkk3cHpFNkdtOXE2UXdnMHAyLS00dWh1aTZpTEZnRDV5ZnNLNnBORWdmRXNxdFFtZjFFVmh6cHpwcHJjWkoxT3IxdEwwZHVBT3AtZ1ZJMDBVUWtLODFLNGkzMUJQUFMzbVczWW5lUEo1d2tOWXZFZVVrRGlFc3ND?oc=5",
-    "time": "2026-12-24T15:15:00.000Z",
+    "title": "郭明錤示警台股2大未爆彈　美中AI晶片管制變數升高",
+    "source": "ETtoday財經雲",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIaGVxbkxYc29UU1ZlbjFCRXU2b2hENUgydDl6WXFiaDlwRXRKV2dQM1hqdFVBVzFnNU40SU95MDNWZzh5VWRpYTV1b3BjTEdyckHSAVBBVV95cUxPNmpjb1otZl9TNlpiTTdtT3N4YkZIMzMweS0zNGxNU3RQY1A1dUtubUNDRkZfWC10VGdwSWtnZlp0OS05WHVfYUlDVHZIUFpHOA?oc=5",
+    "time": "2026-12-27T07:45:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力",
+    "source": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UaGJWOUd6QV9wXzE4dTBJa2lLSlZVaWpLaXJ2VnlRRC1VcThORXJNRjJPYk9uUkdqZDVYT1U3b1ZuME41UC1LeHJvdTRHQVpaSDh4dHQ0eW5oaktvRDJn0gFkQVVfeXFMUE40eXFaMTVPR3dzUVgwTFJDVHZhUGRfTUdrcWozWmN1dEJxU1J1YmU3dTkwWUczdlQ3Q3VGNUxLZVltdUlzMGI4QVdhMGdaS09uRUFnMkduNVVyVjhFTDV1WDB0Zw?oc=5",
+    "time": "2026-12-27T03:20:00.000Z",
     "tags": [
-     "國安基金"
+     "利率"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "美出口管制趨嚴！2027年AI伺服器出貨年增下調至最低28％、後年剩8％",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPWTZjQmtRSXVRQ2g0bXA4akNiYlZXaXlqUENkUXdDX0tnVGNvRDVEOVBxLVA0MGpacmRqLUtaUkswZk1QbE1QeEZUY2VtbkxJYmRUUmo4NktZMnFVWWVHVjdiOWExWE4teVNiTUJiSkZ6WThGN0lCZFo3c1ZkaGZOWlVOam8zcUhFSkNZempGTjVSQmpTUldrUXc3NnE0NU5pMkhtaGgzellEWlJYbU44bkZHa0wyRWtEMHFvN3FUS3VGR3AwZnp5QVk5aFlOaXQzQllQV1JiQktIcU9HUWcyWEx4RWdmWEJPcVFScFc5SUI1NjFSanZpLXg0WkdnMS00aEd0akp2Mmd4Rndoa0wyS3pKZjJoa2czc3ZuOFlpQzBEYnc0WE5ncDkxRDRmbElOd2xjUEFGRVNTRVcweENNX3FVSHo0czJEZWRMQ2RoelJuS0FER1k0Y21kS3oyRFdVUS1xY2dQbXpiSHBaV1BjRHpoWW03aThZTEhiUmdB?oc=5",
+    "time": "2026-12-26T23:58:09.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMigAdBVV95cUxOQkEyMTZJZ3hXZEpUcXpoY2NyZnBqVjNCVmNBSFlQclExWXJkeVYxX05iVUhKTzBzUmlQbXRrclFyRTIxUW9MZXhRY0lJejRjNW1xNnp2b3M1cHpmZVdzUHQ4QkJJd3pIRWJ3aldKZnhJaDFMNWhESDhDVUpzcmJhQUp0OVRNdkFjTkVfWTVrLTc1b1pxZE1FZlV1RGM3elQyREMxY1UwZ2pmTkhXOEZyckFfYlpCQXpNVnFuaHRtMlhRbXlMRDhTSkhaOVc0cVk0bG5rRmJqM3NGaHd4XzRQQkNtWUhTNjhoc1lnVk5INVNVNnQwdXYwbUZOSkoyU1ltQnpUaXo3QTN0UWFqQ0NYU25hU3Vwc0szelJLeXhIdEVuc0JNVVZTcW9pQmtWMDUwb0o5T3NDWWo2ODBTNEFLcVU4RzVYVTE1anVMMzBLMWNoRFFNWjU4VGpYRWF2bGxFYUlDQ1FwSmpHbGJfcU10STNROXRnWng3bEJvWkNvVFZkWmNaYmZXclBKV24yZXAyNGozNVBKc0VieGxpQ2tVZ1N1MWp0RGVnTkxMZi1zX0s5Wl8xdDctX3M0VXBIZjUzQk55cHpGUEw4S25RbGpMVnJDYlZCV3B6emNDX2FUUHdLZEZmdFNPN0gtLWJoSmRwT1U5VEFoR3Z0ZDJsNDI3NDJ0TDdxMnVwOXlGMFI2TTQzOUlQZUJXZUgxQTFieTgxTmZMMFE3LTBLNlkyXy1WeW8ybHVMWVh1bVRIcXdzRENjaThSOGJpbURvR2dFX0ZQQXZ1VkhJc2Iwdlowem9hSWgwSnNPaENUMGZGQzhJRGRGVjdKLWhERHVyd3JLZnhSLUNkeHhyU3FjbS13WmVFQ3AwanladjNycUtDQW1GZHp0bUVFV3FyTjJ0NzVqOW5kelRpLXBudS1Ea0hTZ3c4NFF1TV9lQWRtdXVFRGV3X1RWVDY1MVhjVG00MWJ0QmxZVjBHRHRCZFVQWkI1LXEzUzRsMnotNVRRdnZqLUJacW16a0o3ekU4QUhnbmV1YzZIaDJMcmRMaU1GUkJEUEV1b0xpWnEwa3hOc2lXRWZRVVFBbXRMemp0NUdKVlV6VnpWNWE1d0hoLTA2VnV1ZWdJSlh4eVcwWEF2RWZpWXN4dmlhMHV2cDBhc2tpeGR2blNUeG1NN2dpQzBocC1uZTZMbA?oc=5",
+    "time": "2026-12-26T11:47:27.000Z",
+    "tags": [
+     "利率"
     ],
     "trusted": false
    }
@@ -236,16 +236,11 @@
    "2026-12-27"
   ],
   "isTech": true,
-  "fetchedAt": "2026-12-25T15:39:09.039Z",
+  "fetchedAt": "2026-12-27T21:47:59.327Z",
   "newsSince": "2026-12-24T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "尚無 2026-12-24 晚間的台指期夜盤"
-  ],
-  "warnings": [
-   "台指期取得失敗：Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "⏰ 時序檢查未通過：尚無 2026-12-24 晚間的台指期夜盤。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -5107,7 +5102,24 @@
    "dealerHedge": 6.2,
    "total": 223.8
   },
-  "txf": null,
+  "txf": {
+   "date": "2026-12-24",
+   "contract": "臺指期017",
+   "day": {
+    "session": "2026-12-24",
+    "contract": "臺指期017",
+    "close": 38306,
+    "ref": 37364,
+    "changePct": 2.52
+   },
+   "night": {
+    "session": "2026-12-24",
+    "contract": "臺指期017",
+    "close": 37988,
+    "ref": 38287,
+    "changePct": -0.78
+   }
+  },
   "foreignFuturesOI": {
    "date": "2026-12-24",
    "net": -99484
@@ -5312,10 +5324,10 @@
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-23",
-   "close": 15.68,
-   "prevClose": 17.35,
-   "changePct": -9.63,
+   "date": "2026-12-24",
+   "close": 14.82,
+   "prevClose": 15.68,
+   "changePct": -5.48,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5336,17 +5348,17 @@
   },
   "usdtwd": {
    "symbol": "TWD=X",
-   "date": "2026-12-25",
-   "close": 32.99,
+   "date": "2026-12-27",
+   "close": 33.02,
    "prevClose": 33.05,
-   "changePct": -0.2,
+   "changePct": -0.11,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.041,
-    "to": 32.989,
+    "to": 32.983,
     "fromTime": "2026-12-24 14:00",
-    "toTime": "2026-12-25 23:30",
-    "changePct": -0.16
+    "toTime": "2026-12-26 05:00",
+    "changePct": -0.18
    }
   },
   "taiex": {
@@ -5409,10 +5421,10 @@
    "source": "證交所 MI_MARGN，2026-12-24"
   },
   "txf": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "期交所資料取得失敗",
-   "source": "期交所即時行情"
+   "signal": "偏空",
+   "strength": "中",
+   "data": "臺指期017夜盤 37988（-0.78%，相對日盤收盤 38287）",
+   "source": "期交所即時行情，夜盤 2026-12-24"
   },
   "futures_oi": {
    "signal": "偏空",
@@ -5441,8 +5453,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0.16%（美元兌台幣 33.041 → 32.989）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-24 14:00～2026-12-25 23:30"
+   "data": "台股收盤後新台幣升值 0.18%（美元兌台幣 33.041 → 32.983）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-24 14:00～2026-12-26 05:00"
   }
  }
 }
