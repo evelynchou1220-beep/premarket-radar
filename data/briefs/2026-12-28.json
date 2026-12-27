@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-28",
+  "createdAt": "2026-12-28T07:45+08:00",
+  "flash": {
+    "headline": "夜盤 -0.78%，費半 -0.9%",
+    "tone": "偏空",
+    "points": [
+      {
+        "text": "外資 12/24 買超 253 億",
+        "impact": "偏多"
+      },
+      {
+        "text": "日經 -0.61%、KOSPI +0.44%",
+        "impact": "中性"
+      },
+      {
+        "text": "外資期貨淨空單 9.9 萬口",
+        "impact": "偏空"
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "國安基金護盤核心股成市場風向球",
+      "point": "護盤自 11/9 起進入第 10 次、尚未退場，政策資金提供下檔承接，開盤只給弱偏多",
+      "impact": "偏多",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U2pzbDNTcmcxWHRkTW5yOTlmYi0zRERHWDRhRWVOUVVkelJwMy1PVkFhUGdCR2RFcXhqOUxyQWRWNkd4Q1QxWEpQeFZsS1JfVFNlYThOMkc3UQ?oc=5"
+    },
+    {
+      "title": "美國會通過最嚴晶片管制法案",
+      "point": "川普簽署期限為 2027/1/1，半導體族群連假後面臨管制變數",
+      "impact": "偏空",
+      "source": "中央社",
+      "url": "https://cna.com.tw/news/aopl/202612220084.aspx"
+    },
+    {
+      "title": "台股封關倒數 法人：跨年資金行情受矚目",
+      "point": "年底封關前資金面是焦點，大盤 12/24 收 38,040 點（+2.06%）",
+      "impact": "中性",
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByWnduYnFYbTRWSWlVWlIzQzVWWXJJWWRwQTlRMHY5N3NnNUlSd0RMLThxaTRmTHBla0djNHNhYVhiZk1kMVhaMWZjZzQzRHQtZDZqTGxB0gFbQVVfeXFMTS1ScnpoRUxEZlRsMV8tODZhdTJRcGxBdVQ5ZGctZDBLTVhpSDM2blhKSUNlSmdWcXNGcGlyZkpGZjlLRmdRZndiTHE5amZ5NENXMnctZmhBUkY0VQ?oc=5"
+    }
+  ]
+}
