@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "version": "v2",
-  "judgedAt": "2026-12-27T23:23:33.847Z",
+  "judgedAt": "2026-12-28T09:34:49.367Z",
   "items": {
     "2026-12-28-1303": {
       "kind": "report",
@@ -200,6 +200,26 @@
           "pass": true,
           "quote": "",
           "reason": "不確定：外資 12/24 買超 253 億無資料可核對；其餘數字與方向一致"
+        }
+      }
+    },
+    "recap-2026-12-28": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：watch 的法案名稱、川普簽署、1/10 到期來自新聞內文，無法核對；其餘數字皆對得上"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
         }
       }
     }
