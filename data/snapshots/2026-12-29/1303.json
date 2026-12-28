@@ -1,28 +1,106 @@
 {
  "news": {
-  "fetchedAt": "2026-12-28T09:33:40.198Z",
+  "fetchedAt": "2026-12-28T23:22:34.475Z",
   "since": "2026-12-28T13:30+08:00",
   "stock": [
+   {
+    "title": "目標價1表看》台光電、南亞、欣興、華通...6家PCB誰能強力買？大咖投顧評它：明年EPS年增934％",
+    "source": "旺得富理財網",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvSnlKaTlpd0Etc1dFS3lDeHhHamt4QUtoOF9fOGFXRGczTzZ5M0JuN1hBaHNmUmkwcktQVjdmMWNzbHVDdWdyS0YyajZxVHdDam55N0xkSFhYcnNTVWJwRVgxQ3lkSGl6VlE?oc=5",
+    "time": "2026-12-28T21:39:46.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股大震盪失守3萬8！國家隊重金護盤4檔金融股「南亞、正新強勢入列」最新掃貨榜出爐- 上市櫃",
+    "source": "旺得富理財網",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxR1Yxd00tQlpPMmh4enR4X3NTQ3I1WTB1T1Z2NDNyQi1PZ0ttYTRVX2N3dlh5Z05Ub2VNZE9mVkVIc3cyTkV2M0ZTMUxQS3BYSU1PZmdVUmEyR1g5ZzdoS3BDa2wzU29Vc3c?oc=5",
+    "time": "2026-12-28T10:29:19.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "1303 南亞 - 黑暗終究迎來曙光- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRckc2STZYbV82ZjBRYlZWbkhrbkdvMlo1ZTI5dl92WWJlQU1fUmhaTHd6YjVrdjk4YUFSc0k0b3dJX0w5OHBPcmFQV1BPZklXVUEtZnhUQWg?oc=5",
+    "time": "2026-12-28T10:06:45.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "南亞科:公告本公司取得機器設備",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14dHpnTnd2Z2o5YW5QZE5sUjNIeTA0eW5OM1ozdW5XbldlSEpCWWlvSUNyMkZlWV9sU3k4M0pYdjdjbU91LUFFZTlQVDYzbHM?oc=5",
+    "time": "2026-12-28T09:06:21.000Z",
+    "tags": [],
+    "trusted": true
+   },
    {
     "title": "記憶體臉色泛綠！DRAM雙雄走勢分歧「南亞科守平盤」 群聯逆勢漲逾2%、宜鼎卻摔4%",
     "source": "Yahoo股市",
     "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxOOHRYNWg2S3pIN200YXE3RmFoWG03MUFERGxyaHVSbVpMeTFXS0NnQlU5aXVPSUdrY0FOUDBDTE5wZG52RjBDa2dpNlJTUkNfcDJOSzN5T0tGYnJISDRPTExybk43NVdibWxfLTdELWtQTFQ1TXRPVmdGa3BGVVpjaGUyRl9qa0xpZWJqeUVqdmhiT1E5X191UzAxXzYtdzhJZGVERmxwV1pMSWF5bmN6MHA5emhIQ1dIS3c3NFgyOUx1RTNJNkFXU1JxTXp5bDkxWmpkT0xRdzlVVGlBVnR3Rkh6SU9zSERoa2gtYmVJZE9UQlo5VHFGdTdEaUxwQkFQUUUzY3dqYWgxcTE0TXp0Nm00TFl2SkxXUWt3c1hnUTh1bnlvTUtvaDJaT2xHSno4aDhaZkd5Q0ttUnlIZHhCc3NwVmVhb3ZrR0tocXI5a25rVFdUMUVrZVZadW9FalQ5Z2pIcDhJV2hQRFRiMDdNckxGRGE4TlZRbjNuZDJyUmZwZUxkTWtQYkloQUxlUzQyR2U4SHRBU0JNWWUtb1FocnNMQThiWUljZlNsTFFZTFFLWDloYU5lVHpKMEhGQkc1ZUtUaA?oc=5",
-    "time": "2026-12-28T07:20:00.000Z",
+    "time": "2026-12-28T07:27:42.000Z",
     "tags": [],
     "trusted": false
    }
   ],
   "market": [
    {
-    "title": "美國擴大晶片出口管制有利台積電，威盛與祥碩盤中一度觸及跌停-財經焦點情報站",
-    "source": "CMoney投資網誌",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWmxsbVpvVlB1b1dHN0NONnFTSmJ3UE5fYkJNbEJBeEdvLW9QazIzMEJVd2x0bVpIRng4Qjh2OUNfaWJadHhkMks5bXdDcFlaVFpDMGR2c2trR3l2WTFveXg2R3FkY3J6ajVaUW1wMUY0ZEwwM2hsdUFNZWpDV2pySGJ3?oc=5",
-    "time": "2026-12-28T07:07:28.000Z",
+    "title": "美股期指早盤走跌 科技股受晶片禁令與聯準會紀要雙重壓抑",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPcXdlRVlKNjlKWWpHdXhEOXExcFptREhFTEgxcHdnODF5TkFzcmt5bVNkYmJYLTRIcnNDb3N0NjhCbllsRGZnMGctcXVwYjRLZU91a21uaDJnaVBXQVp5OFVBcXo0X0xYTWlSQVJoeTlYMDFYRzE4RnZUUkYyTnhPcWVKWmMzNnVTaVVXeXJmX2tWNW90N3k0QlZxeFNyWmJfNGhmWGJjWGpLUGo3X29jNndET1lOa0U1WmE3WjQ0d3ZqcU1wZDRzSFN3QXFhY2ZZd0VSUzk5YUVMQ2F2Y3RDZlRnTEx1N1doQ1paemdNT3hRbDRORTItTVJjVnF3YURkTHJpOGlGZ2ZfWDctVTNjNEFvSUZnb0xDZk8tMkt6MENBN1VvaFg5RW9JQnZ3bTVIbV84bWFoN1dlanZzNS1YNHg5Y1U1YW44cThfSzNyWGdoTDN0Wll6Z0ZiMF9nekhmdi1pRUthb2dpa1B3Y3BPQWozaGcyX3NLV24tMVFHQ2hmNTRndURrR3EydGU4YlY3U0FQcw?oc=5",
+    "time": "2026-12-28T22:57:41.000Z",
     "tags": [
      "關稅貿易",
-     "風險事件"
+     "利率"
     ],
     "trusted": false
+   },
+   {
+    "title": "台股量能探一個月低點 法人：短線觀盤留意三大變數",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LaTJiSTd2YnRRUG11dXlOM0xuendWNlZUSUhNdm5OZ3Rpd2dpTVBOdlJFdkNaazdlc2djTWVLVkI0bmJsNnE1eEJ0QlJhMjlYTWktT1dQMklPQdIBX0FVX3lxTE5wMm9BMzhKV0ZRaTZwbFVzTFZlcTBmMDA4SXM4UXMyZ2N0VXNpMklaNnYzdmNQRzFxMWctczlvTXBMWE1HM3hqRTE1MXlnWlZMTVoxcU9IZGM5YXBHcGhJ?oc=5",
+    "time": "2026-12-28T19:01:44.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "台股震盪收黑 成交值今年次低",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFZ3Fud2xvd2Z2eHJsR0ZMNGZ2VHo5WkY3NnVPM1dJT2N3dWVhRENjUUk5WXRhODN1MElkWmhDR1Q5N2RLRTdLTGNacjh3aEVHdW1iWjhKTzQtdHFYQUtfeVV0Y0wzZDFKWjgtUjdXUEpUZ9IBVkFVX3lxTFBDcF9GYXJvdHZUdUk5VnVTbEpLZk03a2tkMFcwYlhCb09PUFl1bkkwT2gyYXR6UU1xTTRRVHZVN011a2dxN0M0NGFwdE83UHBzdFh6VVBR?oc=5",
+    "time": "2026-12-28T16:00:00.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "晶片股遭遇拋售潮！川普放行「晶片出口管制法案」成法 NVIDIA 黑井晶片對華禁售震撼市場",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWxNeFpBN25SNXFFUUxUY2Y2T2R5RDRyVmd3bWUxb08xb0wtM1dZaGdHSlV5SE5KNUppcFdLV0hpM05IWG9yZHU5SGJBdlV2SXpXX1dXWU1oNnJQaS1IZmRHc01FX0RYOWNoRnFhbnlIRXgxNDlFYk9MQ09yQkNvMkVVYWVvb1lwSFdEdTd3?oc=5",
+    "time": "2026-12-28T10:33:57.000Z",
+    "tags": [
+     "關稅貿易"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股急殺 832 點收跌 169 點失守 3.8 萬！12/28 盤後整理＋熱門股瑞祺電營收年增 40% 漲停創高",
+    "source": "vocus.cc",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zNzFhOEdQdzdmRmR6bFVwQmdQcUNsY1dleTFsUEwyOXZzS0pXWkxPQzNxbDdRUFZLOVg1MWJCT2xzdXg2aDB6QXUyLTRySUgxMklnS21GZElRdUdUaWZXc0Vxd2lvaFVuT0xFQ281cHFuSmZaODFwdNIBeEFVX3lxTE9zNzFhOEdQdzdmRmR6bFVwQmdQcUNsY1dleTFsUEwyOXZzS0pXWkxPQzNxbDdRUFZLOVg1MWJCT2xzdXg2aDB6QXUyLTRySUgxMklnS21GZElRdUdUaWZXc0Vxd2lvaFVuT0xFQ281cHFuSmZaODFwdA?oc=5",
+    "time": "2026-12-28T07:23:04.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "台股快要沒人玩？量能再探低 三大法人買超26億元",
+    "source": "UDN",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIa1ZWUnBReDY5TDlaQVhNdTRxRU9oVkRuVm5oYnFJME5ONEtYRkcxLTFpZm92a2ZJWmU5eG9YQ1RPWjJqZ2d2QVdtZE52S25f0gFWQVVfeXFMTmRHc3E0WWp5RnJqY0pVUk9kdUhQQUYwcW1Ga3ZHbEZEQW5qdnJyQU1VQ0pFb3ZtTU1nQ0p5YnRCVVFDLWpscnhHUnhIV3IxQXhhRTRYOEE?oc=5",
+    "time": "2026-12-28T07:05:46.000Z",
+    "tags": [],
+    "trusted": true
    }
   ]
  },
@@ -33,16 +111,14 @@
   "basedOn": "2026-12-28",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-28T09:33:40.198Z",
+  "fetchedAt": "2026-12-28T23:22:34.475Z",
   "newsSince": "2026-12-28T13:30+08:00",
   "timingOk": false,
   "stale": [
-   "美股（2026-12-24）早於台股最後收盤日 2026-12-28"
+   "尚無 2026-12-28 晚間的台指期夜盤"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-28 借券賣出餘額",
-   "證交所尚未公布 2026-12-28 融資融券",
-   "⏰ 時序檢查未通過：美股（2026-12-24）早於台股最後收盤日 2026-12-28。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
+   "⏰ 時序檢查未通過：尚無 2026-12-28 晚間的台指期夜盤。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
    {
@@ -4871,14 +4947,27 @@
   {
    "date": "2026-12-28",
    "foreign": 415,
-   "trust": -2090,
+   "trust": -2143,
    "dealer": -17,
    "dealerSelf": -89,
    "dealerHedge": 72
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-28",
+  "marginPrev": 36377,
+  "marginToday": 36335,
+  "shortPrev": 1115,
+  "shortToday": 1014
+ },
+ "lending": {
+  "date": "2026-12-28",
+  "prev": 207766,
+  "today": 207442,
+  "change": -324,
+  "sold": 144,
+  "returned": 468
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 38133516,
@@ -4893,34 +4982,17 @@
  "market": {
   "institutional": {
    "date": "2026-12-28",
-   "foreign": 14.7,
-   "trust": 17.9,
+   "foreign": 17.1,
+   "trust": 23.4,
    "dealer": -6.3,
    "dealerSelf": -3.5,
    "dealerHedge": -2.8,
-   "total": 26.3
+   "total": 34.2
   },
-  "txf": {
-   "date": "2026-12-28",
-   "contract": "臺指期017",
-   "day": {
-    "session": "2026-12-28",
-    "contract": "臺指期017",
-    "close": 37980,
-    "ref": 38287,
-    "changePct": -0.8
-   },
-   "night": {
-    "session": "2026-12-28",
-    "contract": "臺指期017",
-    "close": 37777,
-    "ref": 37983,
-    "changePct": -0.54
-   }
-  },
+  "txf": null,
   "foreignFuturesOI": {
-   "date": "2026-12-24",
-   "net": -99484
+   "date": "2026-12-28",
+   "net": -98632
   },
   "leveraged": {
    "date": "2026-12-28",
@@ -4941,9 +5013,9 @@
       "dealerSelf": -150,
       "dealerHedge": 27226
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 104,
+     "marginBalance": 368663,
+     "lendingChange": 150
     },
     {
      "code": "00632R",
@@ -4961,28 +5033,28 @@
       "dealerSelf": 753,
       "dealerHedge": -1239
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 1488,
+     "marginBalance": 232651,
+     "lendingChange": 169
     }
    ]
   },
   "options": {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "foreign": {
-    "callOI": 13242,
-    "callValue": 687023,
-    "putOI": -261,
-    "putValue": 12914
+    "callOI": 9749,
+    "callValue": 419697,
+    "putOI": -25,
+    "putValue": 21505
    },
    "dealer": {
-    "callOI": 5797,
-    "callValue": 572233,
-    "putOI": -3571,
-    "putValue": 166600
+    "callOI": 6917,
+    "callValue": 556551,
+    "putOI": -3419,
+    "putValue": 152152
    },
-   "putCallOIRatio": 59.95,
-   "putCallVolumeRatio": 125.24
+   "putCallOIRatio": 44.2,
+   "putCallVolumeRatio": 82.19
   },
   "flows": [
    {
@@ -5083,49 +5155,49 @@
    {
     "date": "2026-12-28",
     "foreign": 14.7,
-    "usdtwd": 33.045
+    "usdtwd": null
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-24",
-   "close": 9743.25,
-   "prevClose": 9831.27,
-   "changePct": -0.9,
+   "date": "2026-12-28",
+   "close": 9825.07,
+   "prevClose": 9743.25,
+   "changePct": 0.84,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-24",
-   "close": 25187.15,
-   "prevClose": 25028.96,
-   "changePct": 0.63,
+   "date": "2026-12-28",
+   "close": 25090.63,
+   "prevClose": 25187.15,
+   "changePct": -0.38,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-24",
-   "close": 7430.93,
-   "prevClose": 7378.44,
-   "changePct": 0.71,
+   "date": "2026-12-28",
+   "close": 7418.97,
+   "prevClose": 7430.93,
+   "changePct": -0.16,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-24",
-   "close": 50539.15,
-   "prevClose": 50106.46,
-   "changePct": 0.86,
+   "date": "2026-12-28",
+   "close": 50481.92,
+   "prevClose": 50539.15,
+   "changePct": -0.11,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-24",
-   "close": 14.82,
-   "prevClose": 15.68,
-   "changePct": -5.48,
+   "date": "2026-12-28",
+   "close": 15.43,
+   "prevClose": 14.82,
+   "changePct": 4.12,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5147,16 +5219,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-28",
-   "close": 33.04,
+   "close": 33.06,
    "prevClose": 33.05,
-   "changePct": -0.03,
+   "changePct": 0.02,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.044,
-    "to": 33.044,
+    "to": 33.06,
     "fromTime": "2026-12-28 14:00",
-    "toTime": "2026-12-28 17:33",
-    "changePct": 0
+    "toTime": "2026-12-29 07:19",
+    "changePct": 0.05
    }
   },
   "taiex": {
@@ -5203,7 +5275,7 @@
   "trust": {
    "signal": "偏空",
    "strength": "強",
-   "data": "2026-12-28 投信賣超 2,090 張（占成交量 4.2%），連 3 日同向；近 5 日合計賣超 102,205 張",
+   "data": "2026-12-28 投信賣超 2,143 張（占成交量 4.3%），連 3 日同向；近 5 日合計賣超 102,258 張",
    "source": "證交所 T86，2026-12-28"
   },
   "dealer": {
@@ -5213,27 +5285,27 @@
    "source": "證交所 T86，2026-12-28"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-28 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 36,335 張（-0.12%），融券餘額 1,014 張",
+   "source": "證交所 MI_MARGN，2026-12-28"
   },
   "txf": {
-   "signal": "偏空",
-   "strength": "中",
-   "data": "臺指期017夜盤 37777（-0.54%，相對日盤收盤 37983）",
-   "source": "期交所即時行情，夜盤 2026-12-28"
+   "signal": "缺漏",
+   "strength": null,
+   "data": "期交所資料取得失敗",
+   "source": "期交所即時行情"
   },
   "futures_oi": {
    "signal": "偏空",
    "strength": "中",
-   "data": "外資台指期淨空單 99,484 口",
-   "source": "期交所 OpenAPI，2026-12-24"
+   "data": "外資台指期淨空單 98,632 口",
+   "source": "期交所 OpenAPI，2026-12-28"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-28 晚間的美股收盤（最新為 2026-12-24，已反映在台股收盤）",
+   "signal": "偏多",
+   "strength": "弱",
+   "data": "費半 +0.84%、那指 -0.38%、標普 -0.16%（2026-12-28 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "asia": {
@@ -5251,8 +5323,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣升值 0%（美元兌台幣 33.044 → 33.044）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-28 14:00～2026-12-28 17:33"
+   "data": "台股收盤後新台幣貶值 0.05%（美元兌台幣 33.044 → 33.06）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-28 14:00～2026-12-29 07:19"
   }
  }
 }
