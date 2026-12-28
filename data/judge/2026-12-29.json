@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-29",
+  "version": "v2",
+  "judgedAt": "2026-12-28T23:26:00.462Z",
+  "items": {
+    "2026-12-29-1303": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-29-2308": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-29-2317": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "黑 K，實體 -0.44%…收紅 K 代表尾盤買盤占優",
+          "reason": "資料是黑 K，理由卻寫收紅 K，描述與資料矛盾"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-29-2330": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-29-2454": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "KD 死亡交叉）。指標過熱，回檔風險增加",
+          "reason": "RSI 43.8、KD 在中性偏低，並非過熱，理由與資料不符"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "2026-12-29-3711": {
+      "kind": "report",
+      "checks": {
+        "J1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "J4": {
+          "pass": false,
+          "quote": "黑 K，實體 -0.59%…收紅 K 代表尾盤買盤占優",
+          "reason": "資料是黑 K，理由卻寫收紅 K；另 RSI 43.6 卻寫指標過熱"
+        },
+        "J5": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "brief-2026-12-29": {
+      "kind": "brief",
+      "checks": {
+        "B1": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "B3": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：外資買超 17.1 億無法在檢查包核對"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-29",
+  "createdAt": "2026-12-29T07:24+08:00",
+  "flash": {
+    "headline": "加權 -0.45%，費半 +0.84%",
+    "tone": "中性",
+    "points": [
+      {
+        "text": "日經、韓股平均 -1.27%",
+        "impact": "偏空"
+      },
+      {
+        "text": "外資 12/28 買超 17.1 億",
+        "impact": "偏多"
+      },
+      {
+        "text": "外資期貨淨空單 9.9 萬口",
+        "impact": "偏空"
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "國安基金護盤逾月，台股同期跌逾 6%",
+      "point": "第 10 次護盤尚未退場，政策資金提供下檔承接，開盤只給弱偏多",
+      "impact": "偏多",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612240353.aspx"
+    },
+    {
+      "title": "台股 12/28 量能探一個月低點，加權收 37,870 點",
+      "point": "成交值為今年次低，追價意願不足，反彈力道有限",
+      "impact": "偏空",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LaTJiSTd2YnRRUG11dXlOM0xuendWNlZUSUhNdm5OZ3Rpd2dpTVBOdlJFdkNaazdlc2djTWVLVkI0bmJsNnE1eEJ0QlJhMjlYTWktT1dQMklPQdIBX0FVX3lxTE5wMm9BMzhKV0ZRaTZwbFVzTFZlcTBmMDA4SXM4UXMyZ2N0VXNpMklaNnYzdmNQRzFxMWctczlvTXBMWE1HM3hqRTE1MXlnWlZMTVoxcU9IZGM5YXBHcGhJ?oc=5"
+    },
+    {
+      "title": "美股期指早盤走跌，科技股受晶片禁令與聯準會紀要壓抑",
+      "point": "Yahoo股市報導期指走弱，但費半 12/28 收 +0.84%，影響待開盤確認",
+      "impact": "偏空",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPcXdlRVlKNjlKWWpHdXhEOXExcFptREhFTEgxcHdnODF5TkFzcmt5bVNkYmJYLTRIcnNDb3N0NjhCbllsRGZnMGctcXVwYjRLZU91a21uaDJnaVBXQVp5OFVBcXo0X0xYTWlSQVJoeTlYMDFYRzE4RnZUUkYyTnhPcWVKWmMzNnVTaVVXeXJmX2tWNW90N3k0QlZxeFNyWmJfNGhmWGJjWGpLUGo3X29jNndET1lOa0U1WmE3WjQ0d3ZqcU1wZDRzSFN3QXFhY2ZZd0VSUzk5YUVMQ2F2Y3RDZlRnTEx1N1doQ1paemdNT3hRbDRORTItTVJjVnF3YURkTHJpOGlGZ2ZfWDctVTNjNEFvSUZnb0xDZk8tMkt6MENBN1VvaFg5RW9JQnZ3bTVIbV84bWFoN1dlanZzNS1YNHg5Y1U1YW44cThfSzNyWGdoTDN0Wll6Z0ZiMF9nekhmdi1pRUthb2dpa1B3Y3BPQWozaGcyX3NLV24tMVFHQ2hmNTRndURrR3EydGU4YlY3U0FQcw?oc=5"
+    },
+    {
+      "title": "00929 換股 16 進 16 出，台積電入列、鴻海遭刪",
+      "point": "被動資金調整：鴻海面臨賣壓，台積電受惠買盤",
+      "impact": "中性",
+      "source": "中央社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uMTU4MTJzSm00elF1emNFNGhTSU9VT0VJS0FmTXFkTjVNQnNialMyclV6aDk5VHJCYkVOUWFVbFVILVJoTXJrV21jRHpIQ2loTEswRXlDLUVRZHNDTFE?oc=5"
+    },
+    {
+      "title": "台達電砸 131 億加碼泰國，啟動 AI 產能布局",
+      "point": "AI 伺服器電源產能 2027 年 10 月量產，中長期偏多，開盤影響有限",
+      "impact": "偏多",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wQmFnMGtUS0xxZmFSeEpNcXc3X2p3bTNaN3FaZ3ZyYmJhWl9rdjE3aHRheWRDMDIzaElkVGtXVjRJQ05ha3R2ZjdIcWVrSHZBNWxKQmdULVc?oc=5"
+    }
+  ]
+}
