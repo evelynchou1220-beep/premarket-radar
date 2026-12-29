@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-30",
+  "createdAt": "2026-12-30T07:50+08:00",
+  "flash": {
+    "headline": "費半 -1.94%，夜盤 -0.95%",
+    "tone": "偏空",
+    "points": [
+      {
+        "text": "台積電 ADR -1.56%",
+        "impact": "偏空"
+      },
+      {
+        "text": "日經、韓股平均 +1.64%",
+        "impact": "偏多"
+      },
+      {
+        "text": "外資 12/29 買超 224.4 億",
+        "impact": "偏多"
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "國安基金第 10 次護盤仍未退場，11/9 至 12/23 台股跌 6.12%",
+      "point": "政策資金提供下檔承接，但護盤逾月仍跌，開盤只給弱偏多",
+      "impact": "偏多",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612240353.aspx"
+    },
+    {
+      "title": "瑞銀：美半導體設備股跌過頭，出口管制衝擊恐一年後才浮現",
+      "point": "晶片出口管制法案待川普 1/1 前決定，半導體股消息面仍有變數",
+      "impact": "中性",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GRmREbEtkTEJMcHBrTFAySE1tRDdmZk5kNXRaNVB4cElrckF3RmdaUG1jWTd0U3hualRtNFFCRHVHZlg5SklJMW1oS1V1am1UQXA0ZnE0X2RQSElR0gFiQVVfeXFMUFhnaW94ajJla2dfUllVdTVhTzNsX3I2QUk5MTZXMTMtcTY0X1NEdXRhT2tZRm9PVlI2V18wV09ieFFQN21hUFNqT0k5MFIwclVuZXFYcU5ZaWtlMXpRZXdtV3c?oc=5"
+    },
+    {
+      "title": "聯準會主席沃什終止前瞻指引，保留利率快速轉向空間",
+      "point": "12/9 已升息 1 碼，政策路徑不確定，對盤前方向無新增指引",
+      "impact": "中性",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPWDlMTVFZaWU5QzJfaHp0NWlmUTRFcjI1MjFQQkl2dEFHY2xkN3ZnUUptNXNUYlhNc2NLU0pkMjFiYmJ1VUlxcDh4Y3ZxOC1KOHd3RFp6ZmcxcFpFbE9GMi1MU25ObUtUTWY1Z1dicEpZRFc4UzgydUtROGloQkk1TDAwMjQzSEhvV2xxeGFydl94dHBMNC1PMUdyRzk1RW11ZWI3RHlmSVBlTllQSWhQZUZqM05JUU1sU290MkNYYVJieXZ2WFBHX1BfZU1QMmJIMVhVVU1ZRG5mVE43SHJoTm03LUVwcDZWOHdLQmhHc21VU0o0RHhmRjZZTGYwcmtFcUl0Rnh6REEtSXo1bEd2RnY1N1JkTjEyaDdtQzZlZnE0U1pjcEdmZTU3Z0QwQ3d4cG5PTkVUU2w3Zjh2U1RYTmlRek9RWWJpZ2dZNlJtS0g5YjhHb0p0dkZXemprOE9tSURSTXhyc1J5cl9wY2FuSEI0MlNtanVEQ21sNVhQdWFMZkVvMDh1V25R?oc=5"
+    },
+    {
+      "title": "鴻海加碼投資越南 122 億元",
+      "point": "屬中長期布局，對今日開盤影響有限，鴻海 12/29 收 229",
+      "impact": "偏多",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0xMeW41d0VWemhPU2xtYldfYW5rNjV1WDFHVjFHbVRLWk5kYXdtWFlTdTVKSVB6a09oUkU3RTVmSlh0cDg0QjByLVVQM1VGTnBVZFN4bXptdU9aYXlsTHBVdGJCODlnVUFCQTNHRUZ4V2ptOWZlQUpOQnhJclhrUNIBX0FVX3lxTE9ZUnJtbktKWTJDTkY3aHB4azFFN3lDUUZkZklQNnBhNmVHWEhhQlp0Wk5GNFJmd3BFSERMa1pRN2JiOFkzTVRudXAtQUN6Yzl0RnZmUmdFUU4xSnpyT0Rj?oc=5"
+    }
+  ]
+}
