@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "version": "v2",
-  "judgedAt": "2026-12-28T23:26:00.462Z",
+  "judgedAt": "2026-12-29T09:35:01.945Z",
   "items": {
     "2026-12-29-1303": {
       "kind": "report",
@@ -200,6 +200,26 @@
           "pass": true,
           "quote": "",
           "reason": "不確定：外資買超 17.1 億無法在檢查包核對"
+        }
+      }
+    },
+    "recap-2026-12-29": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：開盤價、盤中高點、成交約 5,272 億屬快照外數字，無法核對；其餘數字皆對得上"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
         }
       }
     }
