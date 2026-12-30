@@ -1,8 +1,16 @@
 {
  "news": {
-  "fetchedAt": "2026-12-30T09:33:31.193Z",
+  "fetchedAt": "2026-12-30T15:59:21.006Z",
   "since": "2026-12-30T13:30+08:00",
   "stock": [
+   {
+    "title": "《半導體》日月光投控旗下矽品 斥資10.98億元取得設備",
+    "source": "富聯網",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVdfVkd4emhZQWxiMEg1cGRHVjdWV0tpVE5Xc2d5NC1zYmFCQUJiZVB0dHRSRnFRazh5S2ktbDdaSkxheUNqYWoyVDdaNG5XdHBwQXBwUUJad1EtbXdqYXpYMGU2MVdqSzhQN1g0cS1QYndYTm5ZdkZsV2p4QmJVWHBIWXFKQXF4?oc=5",
+    "time": "2026-12-30T09:11:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "聯電ADR轉折價 台積電ADR跌1.6%",
     "source": "Yahoo新聞",
@@ -10,6 +18,14 @@
     "time": "2026-12-30T07:00:00.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "元大台灣50 - 持股 - ETF",
+    "source": "MoneyDJ理財網",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZWc4TUQtaXFoYmFMUzYyUWhUUy1EZWpzNkpkb1ZzVldZb3Uza1hqX0Y5cnFETm0xV2E3MzdpN2I2a1R2WDBza3ZPNUMzcy0ycnhHWXRDbWloeU5sNjVuUFNYYU5scVVYMG1SOEgtTTduN25N?oc=5",
+    "time": "2026-12-30T06:11:57.000Z",
+    "tags": [],
+    "trusted": true
    },
    {
     "title": "輝達助攻封測商機大爆發！日月光先進封測營收拚翻倍 京元電明年營收估大增45％",
@@ -22,7 +38,18 @@
     "trusted": false
    }
   ],
-  "market": []
+  "market": [
+   {
+    "title": "美股盤前／台積電ADR強彈逾2％重返350美元！輝達、博通齊揚 市場緊盯聯準會升息訊號",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT3lRbHRycWpyY2h3eXlVckNBdTUtZjRWQzByUmk1d1E5UGRZbndGY2s4NHdVVzB6V05KRXVqTDVoZFhNUmxlaHNpX0ZNWnRrRjk4eFQ0cWVrdnhEbGlFcFpjWFBOX1hDQlI5ajNwbjd6eTc4WGZNdDNDUmhvUTZFUm1EVHN4MVBBZVg1T2YtbmJzcjdHTXZYUWw5SjlxTkFvNm1TdEV2cGpQbTlFaW9TTUd3UlVMQVRHamx4d0lRTk03WjZ0eWpQaUZyQmVZSHExRHRQdF84al9BZFVqZ2NQRmlsTTk2aE9OQzNudWNlaEwxOXZWNGUzNzdaVEFaQVhBV1F2SFdXdU85WTRXNGpfMEhOUEdxQVBJRG40Vk8yZWdVeG5WT1VqbnVoeXJ4M0FvQjlwcWk1MjBIUGNScS1Kb2VRempnTGVrLTB3RGRtWmc5RFplcl9QMi1B?oc=5",
+    "time": "2026-12-30T14:19:00.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   }
+  ]
  },
  "meta": {
   "code": "3711",
@@ -31,7 +58,7 @@
   "basedOn": "2026-12-30",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-30T09:33:31.193Z",
+  "fetchedAt": "2026-12-30T15:59:21.006Z",
   "newsSince": "2026-12-30T13:30+08:00",
   "timingOk": false,
   "stale": [
@@ -39,8 +66,6 @@
    "ADR（2026-12-29）早於台股最後收盤日 2026-12-30"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-30 借券賣出餘額",
-   "證交所尚未公布 2026-12-30 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-29）早於台股最後收盤日 2026-12-30；ADR（2026-12-29）早於台股最後收盤日 2026-12-30。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4901,8 +4926,21 @@
    "dealerHedge": 229
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-30",
+  "marginPrev": 9682,
+  "marginToday": 9747,
+  "shortPrev": 90,
+  "shortToday": 83
+ },
+ "lending": {
+  "date": "2026-12-30",
+  "prev": 30027,
+  "today": 29937,
+  "change": -90,
+  "sold": 0,
+  "returned": 90
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 95029729,
@@ -4918,11 +4956,11 @@
   "institutional": {
    "date": "2026-12-30",
    "foreign": -164.4,
-   "trust": 14.9,
+   "trust": 19.6,
    "dealer": 64,
    "dealerSelf": 66.2,
    "dealerHedge": -2.1,
-   "total": -85.4
+   "total": -80.8
   },
   "txf": {
    "date": "2026-12-30",
@@ -4937,9 +4975,9 @@
    "night": {
     "session": "2026-12-30",
     "contract": "臺指期017",
-    "close": 39108,
+    "close": 38633,
     "ref": 39190,
-    "changePct": -0.21
+    "changePct": -1.42
    }
   },
   "foreignFuturesOI": {
@@ -4965,9 +5003,9 @@
       "dealerSelf": 289,
       "dealerHedge": 5291
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 3331,
+     "marginBalance": 370698,
+     "lendingChange": 300
     },
     {
      "code": "00632R",
@@ -4985,9 +5023,9 @@
       "dealerSelf": -602,
       "dealerHedge": 5478
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -1076,
+     "marginBalance": 209291,
+     "lendingChange": 2423
     }
    ]
   },
@@ -5107,7 +5145,7 @@
    {
     "date": "2026-12-30",
     "foreign": -164.4,
-    "usdtwd": 33.079
+    "usdtwd": 33.065
    }
   ]
  },
@@ -5171,16 +5209,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-30",
-   "close": 33.08,
+   "close": 33.06,
    "prevClose": 33.06,
-   "changePct": 0.06,
+   "changePct": 0.01,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.026,
-    "to": 33.079,
+    "to": 33.065,
     "fromTime": "2026-12-30 14:00",
-    "toTime": "2026-12-30 17:33",
-    "changePct": 0.16
+    "toTime": "2026-12-30 23:57",
+    "changePct": 0.12
    }
   },
   "taiex": {
@@ -5200,7 +5238,7 @@
   "changePct": -0.77,
   "name": "日月光投控 ADR",
   "ratio": 2,
-  "impliedTwd": 510.3
+  "impliedTwd": 510
  },
  "hints": {
   "kline": {
@@ -5246,15 +5284,15 @@
    "source": "證交所 T86，2026-12-30"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-30 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 9,747 張（+0.67%），融券餘額 83 張",
+   "source": "證交所 MI_MARGN，2026-12-30"
   },
   "txf": {
    "signal": "偏空",
-   "strength": "弱",
-   "data": "臺指期017夜盤 39108（-0.21%，相對日盤收盤 39190）",
+   "strength": "強",
+   "data": "臺指期017夜盤 38633（-1.42%，相對日盤收盤 39190）",
    "source": "期交所即時行情，夜盤 2026-12-30"
   },
   "futures_oi": {
@@ -5290,8 +5328,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 33.026 → 33.079）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 17:33"
+   "data": "台股收盤後新台幣貶值 0.12%（美元兌台幣 33.026 → 33.065）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 23:57"
   }
  }
 }

@@ -1,8 +1,58 @@
 {
  "news": {
-  "fetchedAt": "2026-12-30T09:33:22.310Z",
+  "fetchedAt": "2026-12-30T15:59:11.581Z",
   "since": "2026-12-30T13:30+08:00",
   "stock": [
+   {
+    "title": "2317 鴻海 - 0056 +1,280，00929 -1,578 - 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Gb055aUY0dDJFeDZCYnBVNlI4VVg3YkwtNVpneGdYN0JFdGR3UjNFRTlMNXFtNXFoa2cyUWF2OUt3Y3ByNzNMQTN2dFZjaE9TYWdPOGhTWjk?oc=5",
+    "time": "2026-12-30T12:45:22.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "2317 鴻海 - 這些近期炒短線用的鴻海，1月份會出掉- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnSzYtT1VLY3hDZ2ZBNkZsWS1RaldCYmJjb0ZLQjc2aWFNZ3ZobjFrOGk4ZnZVQkZUZ0hkcVVwM0hpUWh0VDZxemRtaDFSREUxSXZ6MEhxN0g?oc=5",
+    "time": "2026-12-30T12:28:52.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "鴻海4.19億美元投審會過關！矽谷設AI RACK實驗室，股價225.5元怎麼看？",
+    "source": "vocus.cc",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yWC1sVFlrQjgtVXNTczk5ZGFLWUFmWEYtb3Z2YW1iZS1CalNtYnZQeE5MVVZKcGc4aloyTmJKdHBxMzFDcE1BQ01KYUJMa1k0OUhRS2ZfRmpnUTh2VUHSAWNBVV95cUxPdjFhYVN4dFl3NC16eERvaHNZX1Jfa2lHcGNGX0FIX21FOURJN0lFRHJsMjg3N3hlU2FDMFUzUlBHemdXQW1ZM0J2eGxEVVVPanZaeGZUNHdRZEhyaTU0RHI2dTg?oc=5",
+    "time": "2026-12-30T11:34:14.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yR3E1bWNzcXZ6bVFJNE1SZUtPbUNVSmltdHc1d0hMZUJXX2JDSTB5aG1qR0I3YW10dWRFX0h6TjJ1SkFqODFPTldUcWZGamM?oc=5",
+    "time": "2026-12-30T11:26:39.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "經部：核准輝達增資台灣15億開發商辦鴻海布局美國越南| 產經",
+    "source": "中央社 CNA",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91V1RzcXZQZGpSeTM1MjNXYVN5aF94NVBSN201UkxUTVNsankydTI2d1VEMUxvbXp5QmhHOWVsSTdUOGoxZFg2U3pSNDR1LUFxZTIzQmNqdWt4S2dlclE?oc=5",
+    "time": "2026-12-30T10:35:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": true
+   },
+   {
+    "title": "2317 鴻海 - 外資押在鴻海的105萬張籌碼，準備一起跨年了！ - 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uWjR3U2Jaak9wMWRxWHYwTDJtMVpsQk53amZvRVpTM1ZRMjJfMGZRZ1ZwYkVHdWJtVXdfcUFrWGYzN1dReUtObTAxdE1PSWlPbF9qV3Bzcjc?oc=5",
+    "time": "2026-12-30T09:30:57.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "2027 CSP 概念股有哪些？ CSP 是什麼？四大雲端巨頭資本支出衝 7,400 億美元，鴻海、廣達、緯穎等概念股搶代工商機",
     "source": "永豐金證券",
@@ -12,13 +62,11 @@
     "trusted": false
    },
    {
-    "title": "鴻海11月營收狂飆49％、前11月突破10兆！緯創砸逾百億擴產又獲ETF青睞 外資卻示警1風險",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOR2JWQ093UjJXaGRPb2xBaXdqMkRIZ2VxZkpxZGVwblhhdkFtYmEwTUpUYmFQQ0hHa2pCRk9FV3gxM0JxcllSX01xcnZNVUc4OU9JVTgwZkVVRGI3WDlNZzhFVVlZeF9pdGpkWEo3WXNVSUxDUGJpV2U5QThTVTdIUjFLRHhYeWVZcmxSWjdlY2VTcGsyc214bk83ckNuNmVFMzFSQWhVOGxyeHFjVjRNQklEYU1ac2JMbWFDVExpbzU3MXdRaUtjTWNDdVM5YmRzSmxnQU4tOVB1d2h0WVR3Slc0aDB6RmVtR1h1M2xLR3BYbFdpRVhwU3JENXpWY0tRbHVPMkZ0U2VMclFzYmpfY0xpb0FXOXZUMXBKUEdvQkc5QWxOSnJ6Z0VkOFhycjVsVzVaeFc0a2dQem9TZ1B0SHo2eENPRk9iWkJrWlE3cFZrQ3JlUGphM2dqMURyazZnLTJ1cEQ2MDlLOW1QUUtpRHgxSW94WFpjX3dJNTJ1VDZiSGV1R0NEeXZVenU5UUt1WmJmTUpnOGdPQ25uanE4MUR4UjVNQjc4Qjl6MGpoOVhhb0dZNmlzb3ZENGhfTnNaSGg2alhhdmlQU2tmc2xkUVNobHRpcjFiMnBkR0xwUFhBZ00?oc=5",
-    "time": "2026-12-30T07:50:05.000Z",
-    "tags": [
-     "公司事件"
-    ],
+    "title": "2317 鴻海 - 如果沒有小鵝老師，鴻海恐怕連第二名都沒有- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44Rk5vbDZtY2lBVUxZejRVc19HenNFUHdIdW9yLTcxT2hFb0N2aENCb09VMGNHNW5yOENQZjdUZEk1NjM1UTFHeUdtaTd4UmpMTkwxMWo5NDg?oc=5",
+    "time": "2026-12-30T08:59:08.000Z",
+    "tags": [],
     "trusted": false
    },
    {
@@ -28,9 +76,38 @@
     "time": "2026-12-30T07:48:40.000Z",
     "tags": [],
     "trusted": false
+   },
+   {
+    "title": "鴻海11月營收狂飆49％、前11月突破10兆！緯創砸逾百億擴產又獲ETF青睞 外資卻示警1風險",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOR2JWQ093UjJXaGRPb2xBaXdqMkRIZ2VxZkpxZGVwblhhdkFtYmEwTUpUYmFQQ0hHa2pCRk9FV3gxM0JxcllSX01xcnZNVUc4OU9JVTgwZkVVRGI3WDlNZzhFVVlZeF9pdGpkWEo3WXNVSUxDUGJpV2U5QThTVTdIUjFLRHhYeWVZcmxSWjdlY2VTcGsyc214bk83ckNuNmVFMzFSQWhVOGxyeHFjVjRNQklEYU1ac2JMbWFDVExpbzU3MXdRaUtjTWNDdVM5YmRzSmxnQU4tOVB1d2h0WVR3Slc0aDB6RmVtR1h1M2xLR3BYbFdpRVhwU3JENXpWY0tRbHVPMkZ0U2VMclFzYmpfY0xpb0FXOXZUMXBKUEdvQkc5QWxOSnJ6Z0VkOFhycjVsVzVaeFc0a2dQem9TZ1B0SHo2eENPRk9iWkJrWlE3cFZrQ3JlUGphM2dqMURyazZnLTJ1cEQ2MDlLOW1QUUtpRHgxSW94WFpjX3dJNTJ1VDZiSGV1R0NEeXZVenU5UUt1WmJmTUpnOGdPQ25uanE4MUR4UjVNQjc4Qjl6MGpoOVhhb0dZNmlzb3ZENGhfTnNaSGg2alhhdmlQU2tmc2xkUVNobHRpcjFiMnBkR0xwUFhBZ00?oc=5",
+    "time": "2026-12-30T07:37:00.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
+    "title": "三大法人買賣超 – 外資買超(2454)聯發科、(2317)鴻海，投信買超(8299)群聯、(3653)健策，法人合計買超378.42億元",
+    "source": "永豐金證券",
+    "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOSDNpckkzLXpnUU0wNzVmVG1oSm9ET0dBYmVzR0hNNnJrZ2hLcmJ4NDk1ekEwcDJEWGJfQWRCdjdtdE5idmhoYUtWbVVSYWw4RGpwWnZDQ1VTa2tMdnlRb0FTai0tSjYwZzAyZWcyMFlfQ2xGUENXSFJNVHhBM29ETUVja1dlSXR2eEx1blAwcXdkSUwzN3dROHhORGk3eVR0a1RUUFpiRmFlYmt1ZE5tTkJYbFI3U1MzN3d4LWZyb3BoRE9vM25wdXZiOHZIcHVaczY0SGNWOTZLRmh0c20tTEdkOWhVdkhMVER4T19UMVRGUjNtbERCUHF3TTZ5WTNaT3pNaHREd0ViXzNISWhqQ25rU20tdF9mN0dESjZXUHNxQ0V0cE5NZzFPY1F6V280dlBrMlFUZnNOOWtRLWRSNnV1dGtMSnhnLXdQcnlaTHp4WGZ5OUwtazkyUUJqcXFwTkM0cGFoeUU0d29aTGhaM0xaVDI3bDMwWVB0N2x4WW84Tk9YT2pqRk9aa0FTUmw0alM2ZmVGV3hYb0d3VEluaUEtdkdVSUFuMXpqbGlpbnJfN05yVTZoUDRvU3plOEUySzVsWmNZZ2h1UXdraDhJUHEybkFUY25IWVdRU3JISm1Pb3hDRXY5M295dWticmVFcDU2TW53YUtzZldtZEs4TjN4ZFROODRLenBNQS10NVBrMy0weS1MU01hcWRPeEN0ZktzTi1iZ1l3clZSQnpFMnBxdzRrMVYtNk5ta2x3RFZBMHBWbE9r?oc=5",
+    "time": "2026-12-30T07:30:51.000Z",
+    "tags": [],
+    "trusted": false
    }
   ],
-  "market": []
+  "market": [
+   {
+    "title": "美股盤前／台積電ADR強彈逾2％重返350美元！輝達、博通齊揚 市場緊盯聯準會升息訊號",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT3lRbHRycWpyY2h3eXlVckNBdTUtZjRWQzByUmk1d1E5UGRZbndGY2s4NHdVVzB6V05KRXVqTDVoZFhNUmxlaHNpX0ZNWnRrRjk4eFQ0cWVrdnhEbGlFcFpjWFBOX1hDQlI5ajNwbjd6eTc4WGZNdDNDUmhvUTZFUm1EVHN4MVBBZVg1T2YtbmJzcjdHTXZYUWw5SjlxTkFvNm1TdEV2cGpQbTlFaW9TTUd3UlVMQVRHamx4d0lRTk03WjZ0eWpQaUZyQmVZSHExRHRQdF84al9BZFVqZ2NQRmlsTTk2aE9OQzNudWNlaEwxOXZWNGUzNzdaVEFaQVhBV1F2SFdXdU85WTRXNGpfMEhOUEdxQVBJRG40Vk8yZWdVeG5WT1VqbnVoeXJ4M0FvQjlwcWk1MjBIUGNScS1Kb2VRempnTGVrLTB3RGRtWmc5RFplcl9QMi1B?oc=5",
+    "time": "2026-12-30T14:19:00.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   }
+  ]
  },
  "meta": {
   "code": "2317",
@@ -39,15 +116,13 @@
   "basedOn": "2026-12-30",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-30T09:33:22.310Z",
+  "fetchedAt": "2026-12-30T15:59:11.581Z",
   "newsSince": "2026-12-30T13:30+08:00",
   "timingOk": false,
   "stale": [
    "美股（2026-12-29）早於台股最後收盤日 2026-12-30"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-30 借券賣出餘額",
-   "證交所尚未公布 2026-12-30 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-29）早於台股最後收盤日 2026-12-30。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4900,8 +4975,21 @@
    "dealerHedge": 71
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-30",
+  "marginPrev": 41372,
+  "marginToday": 41762,
+  "shortPrev": 617,
+  "shortToday": 552
+ },
+ "lending": {
+  "date": "2026-12-30",
+  "prev": 85052,
+  "today": 85052,
+  "change": 0,
+  "sold": 0,
+  "returned": 0
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 1260797140,
@@ -4917,11 +5005,11 @@
   "institutional": {
    "date": "2026-12-30",
    "foreign": -164.4,
-   "trust": 14.9,
+   "trust": 19.6,
    "dealer": 64,
    "dealerSelf": 66.2,
    "dealerHedge": -2.1,
-   "total": -85.4
+   "total": -80.8
   },
   "txf": {
    "date": "2026-12-30",
@@ -4936,9 +5024,9 @@
    "night": {
     "session": "2026-12-30",
     "contract": "臺指期017",
-    "close": 39108,
+    "close": 38633,
     "ref": 39190,
-    "changePct": -0.21
+    "changePct": -1.42
    }
   },
   "foreignFuturesOI": {
@@ -4964,9 +5052,9 @@
       "dealerSelf": 289,
       "dealerHedge": 5291
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 3331,
+     "marginBalance": 370698,
+     "lendingChange": 300
     },
     {
      "code": "00632R",
@@ -4984,9 +5072,9 @@
       "dealerSelf": -602,
       "dealerHedge": 5478
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -1076,
+     "marginBalance": 209291,
+     "lendingChange": 2423
     }
    ]
   },
@@ -5106,7 +5194,7 @@
    {
     "date": "2026-12-30",
     "foreign": -164.4,
-    "usdtwd": 33.079
+    "usdtwd": 33.065
    }
   ]
  },
@@ -5170,16 +5258,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-30",
-   "close": 33.08,
+   "close": 33.06,
    "prevClose": 33.06,
-   "changePct": 0.06,
+   "changePct": 0.01,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.026,
-    "to": 33.079,
+    "to": 33.065,
     "fromTime": "2026-12-30 14:00",
-    "toTime": "2026-12-30 17:33",
-    "changePct": 0.16
+    "toTime": "2026-12-30 23:57",
+    "changePct": 0.12
    }
   },
   "taiex": {
@@ -5236,15 +5324,15 @@
    "source": "證交所 T86，2026-12-30"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-30 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 41,762 張（+0.94%），融券餘額 552 張",
+   "source": "證交所 MI_MARGN，2026-12-30"
   },
   "txf": {
    "signal": "偏空",
-   "strength": "弱",
-   "data": "臺指期017夜盤 39108（-0.21%，相對日盤收盤 39190）",
+   "strength": "強",
+   "data": "臺指期017夜盤 38633（-1.42%，相對日盤收盤 39190）",
    "source": "期交所即時行情，夜盤 2026-12-30"
   },
   "futures_oi": {
@@ -5274,8 +5362,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 33.026 → 33.079）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 17:33"
+   "data": "台股收盤後新台幣貶值 0.12%（美元兌台幣 33.026 → 33.065）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 23:57"
   }
  }
 }

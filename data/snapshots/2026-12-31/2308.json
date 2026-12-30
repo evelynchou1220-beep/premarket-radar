@@ -1,8 +1,48 @@
 {
  "news": {
-  "fetchedAt": "2026-12-30T09:33:26.605Z",
+  "fetchedAt": "2026-12-30T15:59:16.300Z",
   "since": "2026-12-30T13:30+08:00",
   "stock": [
+   {
+    "title": "【即時新聞】台達電受惠AWS算力漲價約10%，上調今年資本支出至700億元！",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjNfYnlJamoxZll4TXdKSGlVYTROXzg4eUF5bE1ZMUVpR0U2QVBFRzlrcTdENGRQOXl5Tkp6N29LSnJoZi1UVFVEX0o5MEZVMHpDTm91WG5yNnh0ZHJmZVNQaEtQMW92Mno0akJLTTVGWmhjV0Z2TUM1UXRTSGJJdDd1MGlpU1R5NGxfVFY5NnU?oc=5",
+    "time": "2026-12-30T14:42:13.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "今日台股ETF 2026/12/30",
+    "source": "vocus.cc",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MVE1wWU5OOWJ4U05POHNMU01iRG0yTFdhT1NKd1B6UVh3U3o1QS1Mc09qWmo0R3J3S2hEODZWeEplb3BKcUxEOGRPWnNyajhTcy1oWGNHd2ozTUJTYlHSAWNBVV95cUxPLWtNMDFaOGRQR2pQTjVfNS16N3E5NGNCdVZ2TW0xeHZLbkpldmRLZjBTYjd1eUUwS2xzdm5ZN2pGblRUdXVLMU5fZ0xYM0dnNWh0NlNxVTYwSzhuWnFrM2dqcVU?oc=5",
+    "time": "2026-12-30T13:13:51.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "2308 台達電- 2027 AI重點在ASIC 與電力瓶頸- 股市爆料同學會",
+    "source": "CMoney",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhU21lSmdZT0dBaEF1N0w4Nm1nc2NlY2VIbTN2X1hrLUN6VG01cmZEM3RYNHNsVjlzQnZDYm5DNExDUk9XT0E5bnZ2ODM3dDJJVVpsV3dGLW4?oc=5",
+    "time": "2026-12-30T11:42:50.000Z",
+    "tags": [],
+    "trusted": false
+   },
+   {
+    "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
+    "source": "鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yR3E1bWNzcXZ6bVFJNE1SZUtPbUNVSmltdHc1d0hMZUJXX2JDSTB5aG1qR0I3YW10dWRFX0h6TjJ1SkFqODFPTldUcWZGamM?oc=5",
+    "time": "2026-12-30T11:26:39.000Z",
+    "tags": [],
+    "trusted": true
+   },
+   {
+    "title": "【即時新聞】台達電(2308)盤中遇壓下跌近1%，台股大盤量縮急凍跌破五千億關卡",
+    "source": "CMoney投資網誌",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbW94LXJpaE1Zb3JHMkJ0cWhlUl85YXI1QlJqZzRwVTlReTBYQk80WHFLcV9XSi1LN1U2RVE3V1RtQ1B2cEJCd2FmVzdvSG1iLTdsLXBnbXNUTUJzWmRqcU4tZUhCYXBWdVdyQ05pd3ZiWFdrQ3hlVlZNbWFsSDN4MjhaUEtpN3J2TmxPSU03MDk?oc=5",
+    "time": "2026-12-30T09:43:34.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "《投信買超7-7》台達電(105)、宏正(101)",
     "source": "富聯網",
@@ -10,17 +50,20 @@
     "time": "2026-12-30T07:48:00.000Z",
     "tags": [],
     "trusted": false
-   },
-   {
-    "title": "台股開低走高！尾盤狂拉逾300點 終場重返39K、台積電漲35元",
-    "source": "台視新聞網",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQMGdKSnlqV2lvdDItZTNZdFRzaU1OYUotbEcteHhRcUVralliSURIMDlRNzk4dnR0ajBXZUVLOVl1aXQzaHhhUlU2NG9XUkRmVi1ZdmEzbw?oc=5",
-    "time": "2026-12-30T05:32:31.000Z",
-    "tags": [],
-    "trusted": false
    }
   ],
-  "market": []
+  "market": [
+   {
+    "title": "美股盤前／台積電ADR強彈逾2％重返350美元！輝達、博通齊揚 市場緊盯聯準會升息訊號",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOT3lRbHRycWpyY2h3eXlVckNBdTUtZjRWQzByUmk1d1E5UGRZbndGY2s4NHdVVzB6V05KRXVqTDVoZFhNUmxlaHNpX0ZNWnRrRjk4eFQ0cWVrdnhEbGlFcFpjWFBOX1hDQlI5ajNwbjd6eTc4WGZNdDNDUmhvUTZFUm1EVHN4MVBBZVg1T2YtbmJzcjdHTXZYUWw5SjlxTkFvNm1TdEV2cGpQbTlFaW9TTUd3UlVMQVRHamx4d0lRTk03WjZ0eWpQaUZyQmVZSHExRHRQdF84al9BZFVqZ2NQRmlsTTk2aE9OQzNudWNlaEwxOXZWNGUzNzdaVEFaQVhBV1F2SFdXdU85WTRXNGpfMEhOUEdxQVBJRG40Vk8yZWdVeG5WT1VqbnVoeXJ4M0FvQjlwcWk1MjBIUGNScS1Kb2VRempnTGVrLTB3RGRtWmc5RFplcl9QMi1B?oc=5",
+    "time": "2026-12-30T14:19:00.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   }
+  ]
  },
  "meta": {
   "code": "2308",
@@ -29,15 +72,13 @@
   "basedOn": "2026-12-30",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-30T09:33:26.605Z",
+  "fetchedAt": "2026-12-30T15:59:16.300Z",
   "newsSince": "2026-12-30T13:30+08:00",
   "timingOk": false,
   "stale": [
    "美股（2026-12-29）早於台股最後收盤日 2026-12-30"
   ],
   "warnings": [
-   "證交所尚未公布 2026-12-30 借券賣出餘額",
-   "證交所尚未公布 2026-12-30 融資融券",
    "⏰ 時序檢查未通過：美股（2026-12-29）早於台股最後收盤日 2026-12-30。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
   ],
   "sources": [
@@ -4898,8 +4939,21 @@
    "dealerHedge": 11
   }
  ],
- "margin": null,
- "lending": null,
+ "margin": {
+  "date": "2026-12-30",
+  "marginPrev": 8784,
+  "marginToday": 8814,
+  "shortPrev": 82,
+  "shortToday": 78
+ },
+ "lending": {
+  "date": "2026-12-30",
+  "prev": 10586,
+  "today": 10492,
+  "change": -94,
+  "sold": 0,
+  "returned": 94
+ },
  "revenue": {
   "month": "2026-11",
   "revenue": 71958955,
@@ -4915,11 +4969,11 @@
   "institutional": {
    "date": "2026-12-30",
    "foreign": -164.4,
-   "trust": 14.9,
+   "trust": 19.6,
    "dealer": 64,
    "dealerSelf": 66.2,
    "dealerHedge": -2.1,
-   "total": -85.4
+   "total": -80.8
   },
   "txf": {
    "date": "2026-12-30",
@@ -4934,9 +4988,9 @@
    "night": {
     "session": "2026-12-30",
     "contract": "臺指期017",
-    "close": 39108,
+    "close": 38633,
     "ref": 39190,
-    "changePct": -0.21
+    "changePct": -1.42
    }
   },
   "foreignFuturesOI": {
@@ -4962,9 +5016,9 @@
       "dealerSelf": 289,
       "dealerHedge": 5291
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": 3331,
+     "marginBalance": 370698,
+     "lendingChange": 300
     },
     {
      "code": "00632R",
@@ -4982,9 +5036,9 @@
       "dealerSelf": -602,
       "dealerHedge": 5478
      },
-     "marginChange": null,
-     "marginBalance": null,
-     "lendingChange": null
+     "marginChange": -1076,
+     "marginBalance": 209291,
+     "lendingChange": 2423
     }
    ]
   },
@@ -5104,7 +5158,7 @@
    {
     "date": "2026-12-30",
     "foreign": -164.4,
-    "usdtwd": 33.079
+    "usdtwd": 33.065
    }
   ]
  },
@@ -5168,16 +5222,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-30",
-   "close": 33.08,
+   "close": 33.06,
    "prevClose": 33.06,
-   "changePct": 0.06,
+   "changePct": 0.01,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.026,
-    "to": 33.079,
+    "to": 33.065,
     "fromTime": "2026-12-30 14:00",
-    "toTime": "2026-12-30 17:33",
-    "changePct": 0.16
+    "toTime": "2026-12-30 23:57",
+    "changePct": 0.12
    }
   },
   "taiex": {
@@ -5234,15 +5288,15 @@
    "source": "證交所 T86，2026-12-30"
   },
   "margin": {
-   "signal": "缺漏",
+   "signal": "中性",
    "strength": null,
-   "data": "證交所尚未公布 2026-12-30 融資融券資料",
-   "source": "證交所 MI_MARGN"
+   "data": "融資餘額 8,814 張（+0.34%），融券餘額 78 張",
+   "source": "證交所 MI_MARGN，2026-12-30"
   },
   "txf": {
    "signal": "偏空",
-   "strength": "弱",
-   "data": "臺指期017夜盤 39108（-0.21%，相對日盤收盤 39190）",
+   "strength": "強",
+   "data": "臺指期017夜盤 38633（-1.42%，相對日盤收盤 39190）",
    "source": "期交所即時行情，夜盤 2026-12-30"
   },
   "futures_oi": {
@@ -5272,8 +5326,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.16%（美元兌台幣 33.026 → 33.079）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 17:33"
+   "data": "台股收盤後新台幣貶值 0.12%（美元兌台幣 33.026 → 33.065）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 23:57"
   }
  }
 }
