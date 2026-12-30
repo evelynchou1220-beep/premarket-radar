@@ -1,8 +1,16 @@
 {
  "news": {
-  "fetchedAt": "2026-12-30T15:59:01.236Z",
+  "fetchedAt": "2026-12-30T21:47:26.481Z",
   "since": "2026-12-30T13:30+08:00",
   "stock": [
+   {
+    "title": "2026年十大熱門台股榜 台積電5連霸",
+    "source": "自由時報",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PeVA5NEtIU2d0cDRobExEbVFqQWNMS3RvdHQ1Y0p1aVEwVnJWOWpQNlUwNVRGM2pRYzFrREtaenc5SjlGWDVrVkZKUzg5ZVM2M1NCQXBGTF8?oc=5",
+    "time": "2026-12-30T21:30:00.000Z",
+    "tags": [],
+    "trusted": false
+   },
    {
     "title": "【即時新聞】台積電尾盤急拉領軍！台股大盤翻紅上漲301.47點，成交量急凍創近期新低",
     "source": "CMoney投資網誌",
@@ -27,6 +35,14 @@
     "tags": [
      "利率"
     ],
+    "trusted": false
+   },
+   {
+    "title": "獨家／台積電太狂！晶圓3廠尾牙祭夢幻卡司 河智媛領軍4大韓援女神尬舞",
+    "source": "Yahoo新聞",
+    "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQelNYVnhJQzF4QmNXNmx0LVc5TVphbElhTFZkY016aGlFTHJyNmx5dXFBR3dMWWVnR3VIMTRjd05SWUpIYjB4WjZjRjJuakE2VWR5VmlLS1U0T2V4bEZtaG1BWXdSN0YydFJsbWlMWFRTVDJJNHFKMzRGOWZmb2kzYmgwLVB5LXVrd2tONXpMY2JYU0dSdjBBU1FXdXd0RjdkOG82TXRjZkFkbkhtVXlrUzRFbzA0RnBBZHBlYmpEcENWa0U4cmNBUko0cWU1WG9kRU8yQ0F0S3NzSTZnYTE1cHlXei13akRneXIzQUdYckFLVDBQRXd5VlRTN0cwc2dHOVYzdEk1cFhudDV3bVZyM3U3M0JZZEphOVNTbXgyVW1WWVlEVkVGb3dqY29hMnZOX2thRDNVZGNZcXNzVmhZZlpCdDhtRkhuS0dPcTF3dW1UX2kwUGpCT2VxSThudnNnMjNBLVpWdG1vc0pHSExya3JTaldyakNvbUtfbjdtcF8tcjJiQmV1YmNGeU5LUHpLZW5UenhkS0k1RzJ0OHdfWEhmZmJpLVYzYVdQWlBaVG9XcVpMdkE?oc=5",
+    "time": "2026-12-30T13:49:00.000Z",
+    "tags": [],
     "trusted": false
    },
    {
@@ -70,39 +86,35 @@
     "trusted": true
    },
    {
+    "title": "美股異動︱台積電盤前升1.8% 機構稱其全年營收可望達1760億美元，同比增長約44%",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95RGhRRU16WmZnRHZ2Z040ZXNIbHU0S1FXYmpyclAyemgwS1pBd3V4SnBIVTlsZGFvbldkb3ZnczVxREhwZ09JcVRUV1c1amJTaUFieTZpdHJIT1hKOXZuUkFlcFUtZlNKTXc?oc=5",
+    "time": "2026-12-30T09:08:46.000Z",
+    "tags": [
+     "公司事件"
+    ],
+    "trusted": false
+   },
+   {
     "title": "台積電又上榜！外媒點名2027「3大半導體猛將」：AI晶片業務可望成長逾一倍",
     "source": "財訊",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02WmYwZFUyRG9reW0xNWxJR2tCaDNfU09IYWhESGhzNzg0bVN6LTJRVWZJend4bC05UFZ5aVRwYnNfeC05eGVqWjVldkNEM08zTnM0ZjU3NmgwU1I2bzVubXRTY25SSHNtYUlZTG1CdXBJMk9wLVhuSkIzcw?oc=5",
     "time": "2026-12-30T08:53:39.000Z",
     "tags": [],
     "trusted": true
-   },
-   {
-    "title": "台積電現在能買嗎？外媒喊「絕佳進場時機」關鍵在這天",
-    "source": "Yahoo股市",
-    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOMkF6Nm1fdU84VWNrTnl0czNNYWlPMndDRnRoLWdnT3V2MUFoNGhQSjVMZGthT2t5bHBJMjlRajZMWDFuWUpPc3hYRDlQQl94a1RLTXVuVTlybU51NjduZjhCcXpBYkxSV3c1TlE3Q3RQOHQ1TmNEWklSdmhTNmpfZEd6eDJpdWVGNkhJZUxrc0RKUDh0bG5SNjRHRGRZM0R0VU5zYzQ5TjRUYUI1cjY5bWhiOXZ5LXlnYU5VeHlxaGsxZzZvOHlhZTU5ZXZiNjRud3Q2eEl2anRtdHdiYjZjWVUxNEkwYzhydkk3UlhpbXZNYTEzYV9iQThUMEVtZ0hPN0FsRFE1aDY0RGVDV21ic3pjYWRSbXhpdEtSZzJXNl9Uc2hQR1F1RFRkT2QwQU41QmZUODRkNkpNSHJrNUdTNy0yZDdfNGRSOHJGamdkcVZ0WTVvU3lxSWJyU21uOUUyLTUwQTZTSQ?oc=5",
-    "time": "2026-12-30T08:37:52.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "Google 晶片產量傳將追平輝達（NVDA），台積電的訂單會怎麼變？",
-    "source": "口袋證券",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zN1VLenNpUk9laHdXMzJOWTQxbHkwN25wVXFMa3JMWDkwbi02TmJDTTZmR0gtVExEU1NUdng2cUZwNlZiMlF1b09jTjJIREdWSkh5a0N5clBibTlya1BFQUR4ajQxUQ?oc=5",
-    "time": "2026-12-30T07:30:50.000Z",
-    "tags": [],
-    "trusted": false
-   },
-   {
-    "title": "台積電尾盤拉升 全天貢獻大盤約280點、欣興同步走強",
-    "source": "UDN",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWZ20tYkxUU2h5TjU4SHhHQkNSQW42WDRMUTg4WExTUXp5eEthbUkxV1Q3OHdXa0ZVb3N2UjNnNkxHcXpsSlF1YTF0WVhRSUFG0gFWQVVfeXFMUEF4SVNiN0lBV090RXRzZEowUUN6SnB5RlhxVS03UW5tYmt4SUtobmNDRXloOWk3VFpEWjVXZ045eTBBdmxhVDVIS2tLazd6LVFWUWloVGc?oc=5",
-    "time": "2026-12-30T07:03:08.000Z",
-    "tags": [],
-    "trusted": true
    }
   ],
   "market": [
+   {
+    "title": "聯準會升息推升美元走強 川普政府力拚製造業回流面臨兩難",
+    "source": "Yahoo股市",
+    "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPMU1yVnA3Qi1FcUlwY0ZhQURYUDZINXNGcXB0WnNHVjRZRHdPX0tUTmtzR3BaWmo2ZDhTN2diRFRfbm5EeTlxY0hJMlJIMWoxM1ZFNmc3dFBPbXBQRzdGMG8tTWdKRFBZTXJKTEFEeHRSTDVoT3ZyS1ZmRmVuRHJ5UEp0eVQ3WS04M2dhSWw1bjhVZGZZSi02WHpmb3JpcWJNbHZwVFdVazJZcWJ3QnNfTlhDb09YazBZbldxMEtWQ2N6UjRHbTJFdzdhQlNlSTBpbkcyTjRBVWtTWEJGQUlqT3BlRThpV2N5UnRkdE4zZzJMQkdfMjFwb1ZwbnMxMUZSYk9IQWNGVjZrMlotV0RHNUZTRFpQSVIwYkNxeFgwM0pqb2o0Uy0yS1EzSHVsN205LVQzNHhXOE9SMXZndm1SalBzMkVTekpnWkg0UUVxQ0RTUGowZ2N1a09KTVZwbU5SWGJLLWwwREozSktuWlp6WGM5bEozTTdoTjM3QnVEdW1MN0NneWhDOFV5RzZiZE5vTEtBVw?oc=5",
+    "time": "2026-12-30T16:36:12.000Z",
+    "tags": [
+     "利率"
+    ],
+    "trusted": false
+   },
    {
     "title": "美股盤前／台積電ADR強彈逾2％重返350美元！輝達、博通齊揚 市場緊盯聯準會升息訊號",
     "source": "Yahoo股市",
@@ -112,6 +124,14 @@
      "利率"
     ],
     "trusted": false
+   },
+   {
+    "title": "多頭氣盛 台指期夜盤黑翻紅",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vaGk1YUpHSnlaWDJaOE9LYWdFbTlrdW9XaUhEbF8xeTRKSGRvc0xuMV9pSVVtR0tfSE95MTJtOUwzSFVCY0JQZVFEa3VEY3hKRXJyNjBYOFBGTzDSAWBBVV95cUxPYjhGck9TcExRRXB0Vnh1cllWYVhUM3ZvZjRnTC1kNURsZDNiTVlsV1lUSVJ1eWpJbzY1dG92a1hTc1BHZ2ljVEJ2eTdGS2ZVbWxxeVlmTlNMc01uTm1WVmc?oc=5",
+    "time": "2026-12-30T13:03:36.000Z",
+    "tags": [],
+    "trusted": true
    }
   ]
  },
@@ -122,16 +142,11 @@
   "basedOn": "2026-12-30",
   "closedDays": [],
   "isTech": true,
-  "fetchedAt": "2026-12-30T15:59:01.236Z",
+  "fetchedAt": "2026-12-30T21:47:26.481Z",
   "newsSince": "2026-12-30T13:30+08:00",
-  "timingOk": false,
-  "stale": [
-   "美股（2026-12-29）早於台股最後收盤日 2026-12-30",
-   "ADR（2026-12-29）早於台股最後收盤日 2026-12-30"
-  ],
-  "warnings": [
-   "⏰ 時序檢查未通過：美股（2026-12-29）早於台股最後收盤日 2026-12-30；ADR（2026-12-29）早於台股最後收盤日 2026-12-30。請在台灣時間 05:00 之後（美股收盤、夜盤結束）再執行。"
-  ],
+  "timingOk": true,
+  "stale": [],
+  "warnings": [],
   "sources": [
    {
     "name": "證交所 STOCK_DAY（股票名稱）",
@@ -5039,9 +5054,9 @@
    "night": {
     "session": "2026-12-30",
     "contract": "臺指期017",
-    "close": 38633,
+    "close": 38470,
     "ref": 39190,
-    "changePct": -1.42
+    "changePct": -1.84
    }
   },
   "foreignFuturesOI": {
@@ -5209,49 +5224,49 @@
    {
     "date": "2026-12-30",
     "foreign": -164.4,
-    "usdtwd": 33.065
+    "usdtwd": 33.042
    }
   ]
  },
  "global": {
   "sox": {
    "symbol": "^SOX",
-   "date": "2026-12-29",
-   "close": 9634.8,
-   "prevClose": 9825.07,
-   "changePct": -1.94,
+   "date": "2026-12-30",
+   "close": 9491.35,
+   "prevClose": 9634.8,
+   "changePct": -1.49,
    "label": "費城半導體"
   },
   "nasdaq": {
    "symbol": "^IXIC",
-   "date": "2026-12-29",
-   "close": 24936.33,
-   "prevClose": 25090.63,
-   "changePct": -0.61,
+   "date": "2026-12-30",
+   "close": 24729.82,
+   "prevClose": 24936.33,
+   "changePct": -0.83,
    "label": "那斯達克"
   },
   "sp500": {
    "symbol": "^GSPC",
-   "date": "2026-12-29",
-   "close": 7393.4,
-   "prevClose": 7418.97,
-   "changePct": -0.34,
+   "date": "2026-12-30",
+   "close": 7331.44,
+   "prevClose": 7393.4,
+   "changePct": -0.84,
    "label": "標普 500"
   },
   "dow": {
    "symbol": "^DJI",
-   "date": "2026-12-29",
-   "close": 50455.94,
-   "prevClose": 50481.92,
-   "changePct": -0.05,
+   "date": "2026-12-30",
+   "close": 49962.51,
+   "prevClose": 50455.94,
+   "changePct": -0.98,
    "label": "道瓊"
   },
   "vix": {
    "symbol": "^VIX",
-   "date": "2026-12-29",
-   "close": 15.55,
-   "prevClose": 15.43,
-   "changePct": 0.78,
+   "date": "2026-12-30",
+   "close": 16.82,
+   "prevClose": 15.55,
+   "changePct": 8.17,
    "label": "VIX 恐慌指數"
   },
   "nikkei": {
@@ -5273,16 +5288,16 @@
   "usdtwd": {
    "symbol": "TWD=X",
    "date": "2026-12-30",
-   "close": 33.06,
+   "close": 33.04,
    "prevClose": 33.06,
-   "changePct": 0.01,
+   "changePct": -0.06,
    "label": "美元／新台幣",
    "afterClose": {
     "from": 33.026,
-    "to": 33.065,
+    "to": 33.042,
     "fromTime": "2026-12-30 14:00",
-    "toTime": "2026-12-30 23:57",
-    "changePct": 0.12
+    "toTime": "2026-12-31 05:47",
+    "changePct": 0.05
    }
   },
   "taiex": {
@@ -5296,13 +5311,13 @@
  },
  "adr": {
   "symbol": "TSM",
-  "date": "2026-12-29",
-  "close": 342.59,
-  "prevClose": 348.03,
-  "changePct": -1.56,
+  "date": "2026-12-30",
+  "close": 341.38,
+  "prevClose": 342.59,
+  "changePct": -0.35,
   "name": "台積電 ADR",
   "ratio": 5,
-  "impliedTwd": 2265.2
+  "impliedTwd": 2255.8
  },
  "hints": {
   "kline": {
@@ -5356,7 +5371,7 @@
   "txf": {
    "signal": "偏空",
    "strength": "強",
-   "data": "臺指期017夜盤 38633（-1.42%，相對日盤收盤 39190）",
+   "data": "臺指期017夜盤 38470（-1.84%，相對日盤收盤 39190）",
    "source": "期交所即時行情，夜盤 2026-12-30"
   },
   "futures_oi": {
@@ -5366,16 +5381,16 @@
    "source": "期交所 OpenAPI，2026-12-29"
   },
   "us_market": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-30 晚間的美股收盤（最新為 2026-12-29，已反映在台股收盤）",
+   "signal": "偏空",
+   "strength": "中",
+   "data": "費半 -1.49%、那指 -0.83%、標普 -0.84%（2026-12-30 美股收盤；以費半判斷）",
    "source": "Yahoo Finance"
   },
   "adr": {
-   "signal": "缺漏",
-   "strength": null,
-   "data": "尚無 2026-12-30 晚間的 ADR 收盤（最新為 2026-12-29，已反映在台股收盤）",
-   "source": "Yahoo Finance TSM"
+   "signal": "偏空",
+   "strength": "弱",
+   "data": "台積電 ADR 341.38 美元（-0.35%，2026-12-30 美股收盤）。ADR 長期有溢價，只看漲跌幅",
+   "source": "Yahoo Finance TSM，2026-12-30"
   },
   "asia": {
    "signal": "中性",
@@ -5392,8 +5407,8 @@
   "fx": {
    "signal": "中性",
    "strength": null,
-   "data": "台股收盤後新台幣貶值 0.12%（美元兌台幣 33.026 → 33.065）",
-   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-30 23:57"
+   "data": "台股收盤後新台幣貶值 0.05%（美元兌台幣 33.026 → 33.042）",
+   "source": "Yahoo Finance TWD=X 每小時報價，2026-12-30 14:00～2026-12-31 05:47"
   }
  }
 }
