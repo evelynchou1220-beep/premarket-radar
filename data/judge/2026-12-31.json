@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "version": "v2",
-  "judgedAt": "2026-12-30T23:22:48.549Z",
+  "judgedAt": "2026-12-31T09:35:22.182Z",
   "items": {
     "2026-12-31-1303": {
       "kind": "report",
@@ -197,6 +197,26 @@
           "reason": ""
         },
         "B3": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        }
+      }
+    },
+    "recap-2026-12-31": {
+      "kind": "recap",
+      "checks": {
+        "R1": {
+          "pass": true,
+          "quote": "",
+          "reason": "不確定：全年漲 9,871.67 點與 34.08% 僅能由新聞標題約略核對（9,871 點、34.1%），其餘數字均對得上"
+        },
+        "R2": {
+          "pass": true,
+          "quote": "",
+          "reason": ""
+        },
+        "R3": {
           "pass": true,
           "quote": "",
           "reason": ""
